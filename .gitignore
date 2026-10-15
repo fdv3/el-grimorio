@@ -4,3 +4,9 @@
 
 # macOS
 .DS_Store
+
+# VS Code: local configuration
+.vscode/settings.json
+
+# Exported builds
+/builds/
