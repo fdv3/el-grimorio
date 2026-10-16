@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Examine"
+msgstr "Examinar"
+
+msgid "Use"
+msgstr "Usar"
+
+msgid "Cast spell"
+msgstr "Lanzar hechizo"
+
+msgid "There is nothing remarkable about this object."
+msgstr "No hay nada destacable en este objeto."
+
+msgid "You cannot do that with this object."
+msgstr "No puedes hacer eso con este objeto."
