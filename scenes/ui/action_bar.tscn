@@ -1,0 +1,199 @@
+[gd_scene format=3 uid="uid://dc5mr1ypo4w4s"]
+
+[ext_resource type="Script" uid="uid://duknj43knasop" path="res://scripts/ui/action_bar.gd" id="1_05t8j"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c4dkk"]
+bg_color = Color(0.1254902, 0.14117648, 0.16862746, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dxf4g"]
+bg_color = Color(0.1882353, 0.20392157, 0.23137255, 1)
+
+[node name="ActionBar" type="Control" unique_id=438013448]
+layout_mode = 3
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("1_05t8j")
+
+[node name="Layout" type="VBoxContainer" parent="." unique_id=579515183]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -190.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 4
+
+[node name="MessageBar" type="PanelContainer" parent="Layout" unique_id=1458061717]
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_c4dkk")
+
+[node name="MessageLabel" type="Label" parent="Layout/MessageBar" unique_id=1433516016]
+layout_mode = 2
+text = "Examinar → Puerta de la celda"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BottomBar" type="PanelContainer" parent="Layout" unique_id=1328520645]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_dxf4g")
+
+[node name="BottomPanel" type="HBoxContainer" parent="Layout/BottomBar" unique_id=1912188551]
+layout_mode = 2
+
+[node name="Navigation" type="Control" parent="Layout/BottomBar/BottomPanel" unique_id=933065324]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+
+[node name="NavigationLabel" type="Label" parent="Layout/BottomBar/BottomPanel/Navigation" unique_id=315880342]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "MOVIMIENTO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CompassImage" type="TextureRect" parent="Layout/BottomBar/BottomPanel/Navigation" unique_id=1264998345]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Actions" type="Control" parent="Layout/BottomBar/BottomPanel" unique_id=2040332949]
+custom_minimum_size = Vector2(500, 150)
+layout_mode = 2
+
+[node name="ActionGrid" type="GridContainer" parent="Layout/BottomBar/BottomPanel/Actions" unique_id=1502726462]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 3
+
+[node name="ExamineButton" type="Button" parent="Layout/BottomBar/BottomPanel/Actions/ActionGrid" unique_id=1252089131]
+auto_translate_mode = 1
+custom_minimum_size = Vector2(110, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_default_cursor_shape = 2
+text = "Examine"
+
+[node name="UseButton" type="Button" parent="Layout/BottomBar/BottomPanel/Actions/ActionGrid" unique_id=670536098]
+auto_translate_mode = 1
+custom_minimum_size = Vector2(110, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_default_cursor_shape = 2
+text = "Use"
+
+[node name="TakeButton" type="Button" parent="Layout/BottomBar/BottomPanel/Actions/ActionGrid" unique_id=655575284]
+auto_translate_mode = 1
+custom_minimum_size = Vector2(110, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_default_cursor_shape = 2
+text = "Take"
+
+[node name="CastSpellButton" type="Button" parent="Layout/BottomBar/BottomPanel/Actions/ActionGrid" unique_id=1271459069]
+auto_translate_mode = 1
+custom_minimum_size = Vector2(110, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_default_cursor_shape = 2
+text = "Cast spell"
+
+[node name="OpenButton" type="Button" parent="Layout/BottomBar/BottomPanel/Actions/ActionGrid" unique_id=2101776029]
+auto_translate_mode = 1
+custom_minimum_size = Vector2(110, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_default_cursor_shape = 2
+text = "Open"
+
+[node name="CloseButton" type="Button" parent="Layout/BottomBar/BottomPanel/Actions/ActionGrid" unique_id=539314701]
+auto_translate_mode = 1
+custom_minimum_size = Vector2(110, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_default_cursor_shape = 2
+text = "Close"
+
+[node name="PushButton" type="Button" parent="Layout/BottomBar/BottomPanel/Actions/ActionGrid" unique_id=670833345]
+auto_translate_mode = 1
+custom_minimum_size = Vector2(110, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_default_cursor_shape = 2
+text = "Push"
+
+[node name="PullButton" type="Button" parent="Layout/BottomBar/BottomPanel/Actions/ActionGrid" unique_id=1646750898]
+auto_translate_mode = 1
+custom_minimum_size = Vector2(110, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_default_cursor_shape = 2
+text = "Pull"
+
+[node name="TalkButton" type="Button" parent="Layout/BottomBar/BottomPanel/Actions/ActionGrid" unique_id=1923567104]
+auto_translate_mode = 1
+custom_minimum_size = Vector2(110, 36)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_default_cursor_shape = 2
+text = "Talk to"
+
+[node name="Inventory" type="Control" parent="Layout/BottomBar/BottomPanel" unique_id=538652478]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="InventoryLabel" type="Label" parent="Layout/BottomBar/BottomPanel/Inventory" unique_id=1985087055]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "INVENTARIO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HUD" type="Control" parent="Layout/BottomBar/BottomPanel" unique_id=1338510721]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HUDLabel" type="Label" parent="Layout/BottomBar/BottomPanel/HUD" unique_id=1347467761]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "ESENCIA / HUMANIDAD"
+horizontal_alignment = 1
+vertical_alignment = 1

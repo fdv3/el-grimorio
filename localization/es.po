@@ -22,6 +22,15 @@ msgstr "Cerrar"
 msgid "Cast spell"
 msgstr "Lanzar hechizo"
 
+msgid "Push"
+msgstr "Empujar"
+
+msgid "Pull"
+msgstr "Tirar de"
+
+msgid "Talk to"
+msgstr "Hablar con"
+
 msgid "There is nothing remarkable about this object."
 msgstr "No hay nada destacable en este objeto."
 
@@ -36,3 +45,12 @@ msgstr "No puedes abrir este objeto."
 
 msgid "You cannot close this object."
 msgstr "No puedes cerrar este objeto."
+
+msgid "You cannot push this object."
+msgstr "No puedes empujar este objeto."
+
+msgid "You cannot pull this object."
+msgstr "No puedes tirar de este objeto."
+
+msgid "You cannot talk to this object."
+msgstr "No puedes hablar con este objeto."

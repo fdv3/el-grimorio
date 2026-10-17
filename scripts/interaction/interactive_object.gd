@@ -2,7 +2,7 @@ class_name InteractiveObject extends Area2D
 
 signal object_mouse_entered(object: InteractiveObject)
 signal object_mouse_exited(object: InteractiveObject)
-signal object_right_clicked(object: InteractiveObject)
+signal object_left_clicked(object: InteractiveObject)
 
 @export var object_name: String = ""
 @export var is_active: bool = true:
@@ -15,6 +15,9 @@ signal object_right_clicked(object: InteractiveObject)
 @export var open_text_key: String = ""
 @export var close_text_key: String = ""
 @export var cast_spell_text_key: String = ""
+@export var push_text_key: String = ""
+@export var pull_text_key: String = ""
+@export var talk_to_text_key: String = ""
 
 func examine() -> String:
   if examine_text_key.is_empty():
@@ -46,6 +49,21 @@ func cast_spell() -> String:
     return tr("You cannot do that with this object.")
   return tr(cast_spell_text_key)
 
+func push() -> String:
+  if cast_spell_text_key.is_empty():
+    return tr("You cannot push this object.")
+  return tr(push_text_key)
+
+func pull() -> String:
+  if cast_spell_text_key.is_empty():
+    return tr("You cannot pull this object.")
+  return tr(pull_text_key)
+
+func talk_to() -> String:
+  if cast_spell_text_key.is_empty():
+    return tr("You cannot talk to this object.")
+  return tr(talk_to_text_key)
+
 func _on_mouse_entered() -> void:
   object_mouse_entered.emit(self)
   print("Ratón sobre: ", object_name)
@@ -56,6 +74,6 @@ func _on_mouse_exited() -> void:
 
 func _on_input_event(viewport: Node, event: InputEvent, shape_idx: int) -> void:
   if event is InputEventMouseButton:
-    if event.button_index == MOUSE_BUTTON_RIGHT and event.pressed:
-      print("Clic derecho sobre: ", object_name)
-      object_right_clicked.emit(self)
+    if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
+      print("Clic sobre: ", object_name)
+      object_left_clicked.emit(self)
