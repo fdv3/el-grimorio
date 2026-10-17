@@ -10,6 +10,15 @@ msgstr "Examinar"
 msgid "Use"
 msgstr "Usar"
 
+msgid "Take"
+msgstr "Coger"
+
+msgid "Open"
+msgstr "Abrir"
+
+msgid "Close"
+msgstr "Cerrar"
+
 msgid "Cast spell"
 msgstr "Lanzar hechizo"
 
@@ -18,3 +27,12 @@ msgstr "No hay nada destacable en este objeto."
 
 msgid "You cannot do that with this object."
 msgstr "No puedes hacer eso con este objeto."
+
+msgid "You cannot take this object."
+msgstr "No puedes coger este objeto."
+
+msgid "You cannot open this object."
+msgstr "No puedes abrir este objeto."
+
+msgid "You cannot close this object."
+msgstr "No puedes cerrar este objeto."

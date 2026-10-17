@@ -11,6 +11,9 @@ signal object_right_clicked(object: InteractiveObject)
     input_pickable = value
 @export var examine_text_key: String = ""
 @export var use_text_key: String = ""
+@export var take_text_key: String = ""
+@export var open_text_key: String = ""
+@export var close_text_key: String = ""
 @export var cast_spell_text_key: String = ""
 
 func examine() -> String:
@@ -22,6 +25,21 @@ func use() -> String:
   if use_text_key.is_empty():
     return tr("You cannot do that with this object.")
   return tr(use_text_key)
+
+func take() -> String:
+  if take_text_key.is_empty():
+    return tr("You cannot take this object.")
+  return tr(take_text_key)
+
+func open() -> String:
+  if open_text_key.is_empty():
+    return tr("You cannot open this object.")
+  return tr(open_text_key)
+
+func close() -> String:
+  if close_text_key.is_empty():
+    return tr("You cannot close this object.")
+  return tr(close_text_key)
 
 func cast_spell() -> String:
   if cast_spell_text_key.is_empty():
