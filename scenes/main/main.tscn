@@ -20,11 +20,12 @@ script = ExtResource("1_hyk8p")
 script = ExtResource("3_k2fmo")
 
 [connection signal="action_selected" from="UI/ActionBar" to="InteractionManager" method="_on_action_bar_action_selected"]
-[connection signal="object_left_clicked" from="GameContainer/PrisonCell/ViewBehindBars/Interactables/TestInteractable" to="InteractionManager" method="_on_object_left_clicked"]
-[connection signal="object_mouse_entered" from="GameContainer/PrisonCell/ViewBehindBars/Interactables/TestInteractable" to="InteractionManager" method="_on_object_mouse_entered"]
-[connection signal="object_mouse_exited" from="GameContainer/PrisonCell/ViewBehindBars/Interactables/TestInteractable" to="InteractionManager" method="_on_object_mouse_exited"]
-[connection signal="object_left_clicked" from="GameContainer/PrisonCell/ViewBehindBars/Interactables/TestInteractable2" to="InteractionManager" method="_on_object_left_clicked"]
-[connection signal="object_mouse_entered" from="GameContainer/PrisonCell/ViewBehindBars/Interactables/TestInteractable2" to="InteractionManager" method="_on_object_mouse_entered"]
-[connection signal="object_mouse_exited" from="GameContainer/PrisonCell/ViewBehindBars/Interactables/TestInteractable2" to="InteractionManager" method="_on_object_mouse_exited"]
+[connection signal="object_left_clicked" from="GameContainer/PrisonCell/ViewBehindBars/InteractiveObjects/TestInteractable" to="InteractionManager" method="_on_object_left_clicked"]
+[connection signal="object_mouse_entered" from="GameContainer/PrisonCell/ViewBehindBars/InteractiveObjects/TestInteractable" to="InteractionManager" method="_on_object_mouse_entered"]
+[connection signal="object_mouse_exited" from="GameContainer/PrisonCell/ViewBehindBars/InteractiveObjects/TestInteractable" to="InteractionManager" method="_on_object_mouse_exited"]
+[connection signal="object_left_clicked" from="GameContainer/PrisonCell/ViewBehindBars/InteractiveObjects/TestInteractable2" to="InteractionManager" method="_on_object_left_clicked"]
+[connection signal="object_mouse_entered" from="GameContainer/PrisonCell/ViewBehindBars/InteractiveObjects/TestInteractable2" to="InteractionManager" method="_on_object_mouse_entered"]
+[connection signal="object_mouse_exited" from="GameContainer/PrisonCell/ViewBehindBars/InteractiveObjects/TestInteractable2" to="InteractionManager" method="_on_object_mouse_exited"]
 
+[editable path="UI/ActionBar"]
 [editable path="GameContainer/PrisonCell"]

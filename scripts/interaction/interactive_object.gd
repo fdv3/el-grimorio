@@ -1,4 +1,5 @@
-class_name InteractiveObject extends Area2D
+class_name InteractiveObject
+extends Area2D
 
 signal object_mouse_entered(object: InteractiveObject)
 signal object_mouse_exited(object: InteractiveObject)
@@ -77,3 +78,4 @@ func _on_input_event(viewport: Node, event: InputEvent, shape_idx: int) -> void:
     if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
       print("Clic sobre: ", object_name)
       object_left_clicked.emit(self)
+      get_viewport().set_input_as_handled() # Sets the input as handled to avoid it is propagated to the nodes above.

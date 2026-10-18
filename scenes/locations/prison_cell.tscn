@@ -14,22 +14,22 @@ size = Vector2(200, 120)
 
 [node name="Background" type="Node2D" parent="ViewBehindBars" unique_id=144070674]
 
-[node name="Interactables" type="Node2D" parent="ViewBehindBars" unique_id=2110665811]
+[node name="InteractiveObjects" type="Node2D" parent="ViewBehindBars" unique_id=2110665811]
 
-[node name="TestInteractable" type="Area2D" parent="ViewBehindBars/Interactables" unique_id=203311673]
+[node name="TestInteractable" type="Area2D" parent="ViewBehindBars/InteractiveObjects" unique_id=203311673]
 position = Vector2(500, 540)
 script = ExtResource("1_n0cmr")
 object_name = "Puerta de prueba"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="ViewBehindBars/Interactables/TestInteractable" unique_id=951213422]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ViewBehindBars/InteractiveObjects/TestInteractable" unique_id=951213422]
 shape = SubResource("RectangleShape2D_4d264")
 
-[node name="TestInteractable2" type="Area2D" parent="ViewBehindBars/Interactables" unique_id=631193028]
+[node name="TestInteractable2" type="Area2D" parent="ViewBehindBars/InteractiveObjects" unique_id=631193028]
 position = Vector2(700, 540)
 script = ExtResource("1_n0cmr")
 object_name = "Libro de prueba"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="ViewBehindBars/Interactables/TestInteractable2" unique_id=308766512]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ViewBehindBars/InteractiveObjects/TestInteractable2" unique_id=308766512]
 shape = SubResource("RectangleShape2D_ocqv0")
 
 [node name="ViewBeyondBars" type="Node2D" parent="." unique_id=581179596]
@@ -37,11 +37,11 @@ visible = false
 
 [node name="Background" type="Node2D" parent="ViewBeyondBars" unique_id=741365192]
 
-[node name="Interactables" type="Node2D" parent="ViewBeyondBars" unique_id=1471782359]
+[node name="InteractiveObjects" type="Node2D" parent="ViewBeyondBars" unique_id=1471782359]
 
-[connection signal="input_event" from="ViewBehindBars/Interactables/TestInteractable" to="ViewBehindBars/Interactables/TestInteractable" method="_on_input_event"]
-[connection signal="mouse_entered" from="ViewBehindBars/Interactables/TestInteractable" to="ViewBehindBars/Interactables/TestInteractable" method="_on_mouse_entered"]
-[connection signal="mouse_exited" from="ViewBehindBars/Interactables/TestInteractable" to="ViewBehindBars/Interactables/TestInteractable" method="_on_mouse_exited"]
-[connection signal="input_event" from="ViewBehindBars/Interactables/TestInteractable2" to="ViewBehindBars/Interactables/TestInteractable2" method="_on_input_event"]
-[connection signal="mouse_entered" from="ViewBehindBars/Interactables/TestInteractable2" to="ViewBehindBars/Interactables/TestInteractable2" method="_on_mouse_entered"]
-[connection signal="mouse_exited" from="ViewBehindBars/Interactables/TestInteractable2" to="ViewBehindBars/Interactables/TestInteractable2" method="_on_mouse_exited"]
+[connection signal="input_event" from="ViewBehindBars/InteractiveObjects/TestInteractable" to="ViewBehindBars/InteractiveObjects/TestInteractable" method="_on_input_event"]
+[connection signal="mouse_entered" from="ViewBehindBars/InteractiveObjects/TestInteractable" to="ViewBehindBars/InteractiveObjects/TestInteractable" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="ViewBehindBars/InteractiveObjects/TestInteractable" to="ViewBehindBars/InteractiveObjects/TestInteractable" method="_on_mouse_exited"]
+[connection signal="input_event" from="ViewBehindBars/InteractiveObjects/TestInteractable2" to="ViewBehindBars/InteractiveObjects/TestInteractable2" method="_on_input_event"]
+[connection signal="mouse_entered" from="ViewBehindBars/InteractiveObjects/TestInteractable2" to="ViewBehindBars/InteractiveObjects/TestInteractable2" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="ViewBehindBars/InteractiveObjects/TestInteractable2" to="ViewBehindBars/InteractiveObjects/TestInteractable2" method="_on_mouse_exited"]

@@ -1,42 +1,63 @@
+class_name InteractionManager
 extends Node
 
 @onready var action_bar: Control = get_node("../UI/ActionBar")
 var hovered_object: InteractiveObject = null
+var selected_action: String = ""
 
 func _on_object_mouse_entered(object: InteractiveObject) -> void:
   hovered_object = object
-  print("InteractionManager: Objeto seleccionado: ", object.object_name)
+  _update_message()
 
 func _on_object_mouse_exited(object: InteractiveObject) -> void:
   if hovered_object == object:
     hovered_object = null
-  print("InteractionManager: Cursor fuera de: ", object.object_name)
-  print("InteractionManager: Objeto actualmente seleccionado: ",
-  hovered_object.object_name if hovered_object != null else "ninguno")
+  _update_message()
 
 func _on_object_left_clicked(object: InteractiveObject) -> void:
-  print("InteractionManager: Clic recibido por el gestor: ", object.object_name)
+  if selected_action.is_empty():
+    return
+  var result: String = ""
+
+  match selected_action:
+    GameConstants.ACTION_EXAMINE:
+      result = object.examine()
+    GameConstants.ACTION_USE:
+      result = object.use()
+    GameConstants.ACTION_TAKE:
+      result = object.take()
+    GameConstants.ACTION_OPEN:
+      result = object.open()
+    GameConstants.ACTION_CLOSE:
+      result = object.close()
+    GameConstants.ACTION_CAST_SPELL:
+      result = object.cast_spell()
+    GameConstants.ACTION_PUSH:
+      result = object.push()
+    GameConstants.ACTION_PULL:
+      result = object.pull()
+    GameConstants.ACTION_TALK_TO:
+      result = object.talk_to()
+  selected_action = ""
+  action_bar.show_message(tr(result))
 
 func _on_action_bar_action_selected(action_id: String) -> void:
-  print("InteractionManager: recibe la acción: ", action_id)
-  if hovered_object == null:
-    return
-  match action_id:
-    "examine":
-      print(hovered_object.examine())
-    "use":
-      print(hovered_object.use())
-    "take":
-      print(hovered_object.take())
-    "open":
-      print(hovered_object.open())
-    "close":
-      print(hovered_object.close())
-    "cast_spell":
-      print(hovered_object.cast_spell())
-    "push":
-      print(hovered_object.push())
-    "pull":
-      print(hovered_object.pull())
-    "talk_to":
-      print(hovered_object.talk_to())
+  selected_action = action_id
+  _update_message()
+
+func _update_message() -> void:
+  if not selected_action.is_empty():
+    var action_name: String = tr(GameConstants.ACTION_NAMES.get(selected_action, ""))
+
+    if hovered_object != null:
+      action_bar.show_message(action_name + " " + tr(hovered_object.object_name))
+    else:
+      action_bar.show_message(action_name)
+  elif hovered_object != null:
+    action_bar.show_message(tr(hovered_object.object_name))
+  else:
+    action_bar.show_message("")
+
+func cancel_action() -> void:
+  selected_action = ""
+  action_bar.show_message("")
