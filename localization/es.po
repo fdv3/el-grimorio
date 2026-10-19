@@ -41,6 +41,7 @@ msgstr "Ir a"
 msgid "Back"
 msgstr "Volver"
 
+
 # ====================
 # ACTION DEFAULT TEXTS
 # ====================
@@ -74,3 +75,11 @@ msgstr "No puedes ir allí."
 
 msgid "You cannot go back."
 msgstr "No puedes volver."
+
+
+# ==
+# UI
+# ==
+
+msgid "INVENTORY"
+msgstr "INVENTARIO"
