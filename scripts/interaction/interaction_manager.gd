@@ -1,7 +1,8 @@
 class_name InteractionManager
 extends Node
 
-@onready var action_bar: Control = get_node("../UI/ActionBar")
+@onready var action_bar: ActionBar = get_node("../UI/ActionBar")
+@onready var navigation_manager: NavigationManager = get_node("../NavigationManager")
 var hovered_object: InteractiveObject = null
 var selected_action: String = ""
 
@@ -38,10 +39,20 @@ func _on_object_left_clicked(object: InteractiveObject) -> void:
       result = object.pull()
     GameConstants.ACTION_TALK_TO:
       result = object.talk_to()
+    GameConstants.ACTION_GO_TO:
+      if not object.is_navigable:
+        return
+      result = object.go_to(navigation_manager)
   selected_action = ""
   action_bar.show_message(tr(result))
 
 func _on_action_bar_action_selected(action_id: String) -> void:
+  if action_id == GameConstants.ACTION_GO_BACK:
+    cancel_action()
+    var result: String = navigation_manager.go_back()
+    
+    action_bar.show_message(result)
+    return
   selected_action = action_id
   _update_message()
 
@@ -50,6 +61,9 @@ func _update_message() -> void:
     var action_name: String = tr(GameConstants.ACTION_NAMES.get(selected_action, ""))
 
     if hovered_object != null:
+      if selected_action == GameConstants.ACTION_GO_TO and not hovered_object.is_navigable:
+        action_bar.show_message(action_name)
+        return
       action_bar.show_message(action_name + " " + tr(hovered_object.object_name))
     else:
       action_bar.show_message(action_name)

@@ -4,6 +4,10 @@ msgstr ""
 "Language: es\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+# ============
+# ACTION NAMES
+# ============
+
 msgid "Examine"
 msgstr "Examinar"
 
@@ -31,6 +35,16 @@ msgstr "Tirar de"
 msgid "Talk to"
 msgstr "Hablar con"
 
+msgid "Go to"
+msgstr "Ir a"
+
+msgid "Back"
+msgstr "Volver"
+
+# ====================
+# ACTION DEFAULT TEXTS
+# ====================
+
 msgid "There is nothing remarkable about this object."
 msgstr "No hay nada destacable en este objeto."
 
@@ -54,3 +68,9 @@ msgstr "No puedes tirar de este objeto."
 
 msgid "You cannot talk to this object."
 msgstr "No puedes hablar con este objeto."
+
+msgid "You cannot go there."
+msgstr "No puedes ir allí."
+
+msgid "You cannot go back."
+msgstr "No puedes volver."

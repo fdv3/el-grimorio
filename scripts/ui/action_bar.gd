@@ -1,3 +1,4 @@
+class_name ActionBar
 extends Control
 
 signal action_selected(action_id: String)
@@ -11,6 +12,8 @@ signal action_selected(action_id: String)
 @onready var push_button: Button = $Layout/BottomBar/BottomPanel/Actions/ActionGrid/PushButton
 @onready var pull_button: Button = $Layout/BottomBar/BottomPanel/Actions/ActionGrid/PullButton
 @onready var talk_button: Button = $Layout/BottomBar/BottomPanel/Actions/ActionGrid/TalkButton
+@onready var go_to_button: Button = $Layout/BottomBar/BottomPanel/Navigation/GoToButton
+@onready var go_back_button: Button = $Layout/BottomBar/BottomPanel/Navigation/GoBackButton
 @onready var message_label: Label = $Layout/MessageBar/MessageLabel
 var selected_action: String = ""
 
@@ -24,6 +27,8 @@ func _ready() -> void:
   push_button.pressed.connect(_on_action_button_pressed.bind(GameConstants.ACTION_PUSH))
   pull_button.pressed.connect(_on_action_button_pressed.bind(GameConstants.ACTION_PULL))
   talk_button.pressed.connect(_on_action_button_pressed.bind(GameConstants.ACTION_TALK_TO))
+  go_to_button.pressed.connect(_on_action_button_pressed.bind(GameConstants.ACTION_GO_TO))
+  go_back_button.pressed.connect(_on_action_button_pressed.bind(GameConstants.ACTION_GO_BACK))
 
 func _on_action_button_pressed(action_id: String) -> void:
   selected_action = action_id

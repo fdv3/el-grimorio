@@ -16,10 +16,12 @@ size = Vector2(200, 120)
 
 [node name="InteractiveObjects" type="Node2D" parent="ViewBehindBars" unique_id=2110665811]
 
-[node name="TestInteractable" type="Area2D" parent="ViewBehindBars/InteractiveObjects" unique_id=203311673]
+[node name="TestInteractable" type="Area2D" parent="ViewBehindBars/InteractiveObjects" unique_id=203311673 node_paths=PackedStringArray("destination_view")]
 position = Vector2(500, 540)
 script = ExtResource("1_n0cmr")
 object_name = "Puerta de prueba"
+is_navigable = true
+destination_view = NodePath("../../../ViewBeyondBars")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ViewBehindBars/InteractiveObjects/TestInteractable" unique_id=951213422]
 shape = SubResource("RectangleShape2D_4d264")

@@ -53,26 +53,26 @@ layout_mode = 2
 custom_minimum_size = Vector2(150, 150)
 layout_mode = 2
 
-[node name="NavigationLabel" type="Label" parent="Layout/BottomBar/BottomPanel/Navigation" unique_id=315880342]
+[node name="GoToButton" type="Button" parent="Layout/BottomBar/BottomPanel/Navigation" unique_id=1303071897]
 layout_mode = 1
-anchors_preset = 15
+anchors_preset = 10
 anchor_right = 1.0
-anchor_bottom = 1.0
+offset_bottom = 31.0
 grow_horizontal = 2
-grow_vertical = 2
-text = "MOVIMIENTO"
-horizontal_alignment = 1
-vertical_alignment = 1
+mouse_default_cursor_shape = 2
+text = "Ir a"
 
-[node name="CompassImage" type="TextureRect" parent="Layout/BottomBar/BottomPanel/Navigation" unique_id=1264998345]
+[node name="GoBackButton" type="Button" parent="Layout/BottomBar/BottomPanel/Navigation" unique_id=9426632]
 layout_mode = 1
-anchors_preset = 15
+anchors_preset = 12
+anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = -31.0
 grow_horizontal = 2
-grow_vertical = 2
-expand_mode = 1
-stretch_mode = 5
+grow_vertical = 0
+mouse_default_cursor_shape = 2
+text = "Back"
 
 [node name="Actions" type="Control" parent="Layout/BottomBar/BottomPanel" unique_id=2040332949]
 custom_minimum_size = Vector2(500, 150)

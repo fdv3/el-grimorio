@@ -19,6 +19,8 @@ signal object_left_clicked(object: InteractiveObject)
 @export var push_text_key: String = ""
 @export var pull_text_key: String = ""
 @export var talk_to_text_key: String = ""
+@export var is_navigable: bool = false
+@export var destination_view: Node2D
 
 func examine() -> String:
   if examine_text_key.is_empty():
@@ -64,6 +66,12 @@ func talk_to() -> String:
   if cast_spell_text_key.is_empty():
     return tr("You cannot talk to this object.")
   return tr(talk_to_text_key)
+
+func go_to(navigation_manager: NavigationManager) -> String:
+  if not is_navigable or destination_view == null:
+    return tr("You cannot go there.")
+  navigation_manager.change_view(destination_view)
+  return ""
 
 func _on_mouse_entered() -> void:
   object_mouse_entered.emit(self)
