@@ -34,12 +34,22 @@ object_name = "Libro de prueba"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ViewBehindBars/InteractiveObjects/TestInteractable2" unique_id=308766512]
 shape = SubResource("RectangleShape2D_ocqv0")
 
+[node name="Label" type="Label" parent="ViewBehindBars" unique_id=2126964829]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Localización 1"
+
 [node name="ViewBeyondBars" type="Node2D" parent="." unique_id=581179596]
 visible = false
 
 [node name="Background" type="Node2D" parent="ViewBeyondBars" unique_id=741365192]
 
 [node name="InteractiveObjects" type="Node2D" parent="ViewBeyondBars" unique_id=1471782359]
+
+[node name="Label" type="Label" parent="ViewBeyondBars" unique_id=1829646506]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Localización 2"
 
 [connection signal="input_event" from="ViewBehindBars/InteractiveObjects/TestInteractable" to="ViewBehindBars/InteractiveObjects/TestInteractable" method="_on_input_event"]
 [connection signal="mouse_entered" from="ViewBehindBars/InteractiveObjects/TestInteractable" to="ViewBehindBars/InteractiveObjects/TestInteractable" method="_on_mouse_entered"]

@@ -24,3 +24,4 @@ const ACTION_NAMES: Dictionary = {
   "go_to": "Go to",
   "go_back": "Back"
 }
+const VISIBLE_INVENTORY_SLOTS: int = 6

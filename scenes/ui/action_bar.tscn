@@ -181,141 +181,53 @@ text = "INVENTORY"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="InventoryGrid" type="GridContainer" parent="Layout/BottomBar/BottomPanel/Inventory" unique_id=732069912]
+[node name="InventoryContent" type="HBoxContainer" parent="Layout/BottomBar/BottomPanel/Inventory" unique_id=841251919]
 layout_mode = 2
-size_flags_horizontal = 4
 size_flags_vertical = 3
-columns = 13
 
-[node name="InventorySlot01" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=77524976 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
+[node name="PreviousButton" type="Button" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryContent" unique_id=1759434437]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Prev"
+
+[node name="InventorySlots" type="HBoxContainer" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryContent" unique_id=1430930438]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="InventorySlot01" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryContent/InventorySlots" unique_id=77524976 instance=ExtResource("2_htesy")]
+custom_minimum_size = Vector2(116, 116)
 layout_mode = 2
 size_flags_horizontal = 1
 
-[node name="InventorySlot02" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=441930965 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
+[node name="InventorySlot02" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryContent/InventorySlots" unique_id=441930965 instance=ExtResource("2_htesy")]
+custom_minimum_size = Vector2(116, 116)
 layout_mode = 2
 size_flags_horizontal = 1
 
-[node name="InventorySlot03" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=120332275 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
+[node name="InventorySlot03" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryContent/InventorySlots" unique_id=120332275 instance=ExtResource("2_htesy")]
+custom_minimum_size = Vector2(116, 116)
 layout_mode = 2
 size_flags_horizontal = 1
 
-[node name="InventorySlot04" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=1319446949 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
+[node name="InventorySlot04" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryContent/InventorySlots" unique_id=1319446949 instance=ExtResource("2_htesy")]
+custom_minimum_size = Vector2(116, 116)
 layout_mode = 2
 size_flags_horizontal = 1
 
-[node name="InventorySlot05" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=926676885 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
+[node name="InventorySlot05" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryContent/InventorySlots" unique_id=926676885 instance=ExtResource("2_htesy")]
+custom_minimum_size = Vector2(116, 116)
 layout_mode = 2
 size_flags_horizontal = 1
 
-[node name="InventorySlot06" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=1931735760 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
+[node name="InventorySlot06" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryContent/InventorySlots" unique_id=1931735760 instance=ExtResource("2_htesy")]
+custom_minimum_size = Vector2(116, 116)
 layout_mode = 2
 size_flags_horizontal = 1
 
-[node name="InventorySlot07" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=379579449 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
+[node name="NextButton" type="Button" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryContent" unique_id=629432210]
 layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot08" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=917319766 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot09" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=996058270 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot10" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=1072415461 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot11" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=447206263 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot12" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=2113996258 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot13" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=337437334 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot14" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=1482804511 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot15" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=1815929653 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot16" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=813681005 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot17" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=493852021 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot18" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=883382451 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot19" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=94910702 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot20" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=1526214775 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot21" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=439367455 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot22" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=984370897 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot23" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=531427025 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot24" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=799198618 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot25" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=1539380591 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot26" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryGrid" unique_id=884203808 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(56, 0)
-layout_mode = 2
-size_flags_horizontal = 1
+size_flags_horizontal = 3
+text = "Next"
 
 [node name="HUD" type="Control" parent="Layout/BottomBar/BottomPanel" unique_id=1338510721]
 custom_minimum_size = Vector2(400, 150)
