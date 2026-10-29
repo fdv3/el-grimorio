@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://2tqst5hkan4w"]
 
-[ext_resource type="Script" uid="uid://dkjdcg575253b" path="res://scripts/ui/navigation.gd" id="1_wybdd"]
+[ext_resource type="Script" uid="uid://cgvnd7c5n1boq" path="res://scripts/ui/navigation_panel.gd" id="1_wybdd"]
 
 [node name="Navigation" type="Control" unique_id=1050407421]
 custom_minimum_size = Vector2(150, 150)

@@ -1,5 +1,5 @@
 class_name InventoryPanel
-extends Control
+extends VBoxContainer
 
 signal inventory_item_selected(item_id: String)
 

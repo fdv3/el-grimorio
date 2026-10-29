@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cp2xwgrc63csl"]
 
-[ext_resource type="Script" uid="uid://bnv3hwxfhv1mt" path="res://scripts/ui/actions.gd" id="1_wdgqk"]
+[ext_resource type="Script" uid="uid://cwmbcm2pi13b4" path="res://scripts/ui/action_panel.gd" id="1_wdgqk"]
 
 [node name="Actions" type="Control" unique_id=512297842]
 custom_minimum_size = Vector2(500, 150)

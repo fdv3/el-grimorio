@@ -1,4 +1,4 @@
-class_name ActionsPanel
+class_name ActionPanel
 extends Control
 
 signal action_selected(action_id: String)

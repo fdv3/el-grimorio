@@ -2,10 +2,9 @@
 
 [ext_resource type="Script" uid="uid://duknj43knasop" path="res://scripts/ui/action_bar.gd" id="1_05t8j"]
 [ext_resource type="PackedScene" uid="uid://2tqst5hkan4w" path="res://scenes/ui/navigation.tscn" id="2_yuk8s"]
-[ext_resource type="PackedScene" uid="uid://ds7q5d27syntq" path="res://scenes/ui/spell_slot.tscn" id="3_c4dkk"]
-[ext_resource type="Texture2D" uid="uid://lsxvhiucawfp" path="res://assets/images/ui/humanity.png" id="3_dxf4g"]
 [ext_resource type="PackedScene" uid="uid://cp2xwgrc63csl" path="res://scenes/ui/actions.tscn" id="3_k7vts"]
 [ext_resource type="PackedScene" uid="uid://be758ax8cyknu" path="res://scenes/ui/inventory.tscn" id="4_k7vts"]
+[ext_resource type="PackedScene" uid="uid://d3sda16p14df6" path="res://scenes/ui/hud.tscn" id="5_yuk8s"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c4dkk"]
 bg_color = Color(0.1254902, 0.14117648, 0.16862746, 1)
@@ -63,92 +62,5 @@ layout_mode = 2
 [node name="Inventory" parent="Layout/BottomBar/BottomPanel" unique_id=1624290545 instance=ExtResource("4_k7vts")]
 layout_mode = 2
 
-[node name="HUD" type="VBoxContainer" parent="Layout/BottomBar/BottomPanel" unique_id=1136229764]
-custom_minimum_size = Vector2(400, 150)
+[node name="HUD" parent="Layout/BottomBar/BottomPanel" unique_id=1732592233 instance=ExtResource("5_yuk8s")]
 layout_mode = 2
-
-[node name="Essence" type="HBoxContainer" parent="Layout/BottomBar/BottomPanel/HUD" unique_id=722527960]
-layout_mode = 2
-
-[node name="Label" type="Label" parent="Layout/BottomBar/BottomPanel/HUD/Essence" unique_id=1122349768]
-auto_translate_mode = 1
-layout_mode = 2
-text = "ESSENCE"
-
-[node name="Amount" type="Label" parent="Layout/BottomBar/BottomPanel/HUD/Essence" unique_id=2053529500]
-layout_mode = 2
-text = "0"
-
-[node name="Humanity" type="VBoxContainer" parent="Layout/BottomBar/BottomPanel/HUD" unique_id=2134252587]
-layout_mode = 2
-
-[node name="Header" type="HBoxContainer" parent="Layout/BottomBar/BottomPanel/HUD/Humanity" unique_id=1716190012]
-layout_mode = 2
-
-[node name="Label" type="Label" parent="Layout/BottomBar/BottomPanel/HUD/Humanity/Header" unique_id=255607788]
-auto_translate_mode = 1
-layout_mode = 2
-text = "HUMANITY"
-
-[node name="Amount" type="Label" parent="Layout/BottomBar/BottomPanel/HUD/Humanity/Header" unique_id=290629292]
-layout_mode = 2
-size_flags_horizontal = 3
-horizontal_alignment = 2
-
-[node name="ProgressBar" type="TextureProgressBar" parent="Layout/BottomBar/BottomPanel/HUD/Humanity" unique_id=696936030]
-custom_minimum_size = Vector2(0, 16)
-layout_mode = 2
-max_value = 0.0
-nine_patch_stretch = true
-texture_progress = ExtResource("3_dxf4g")
-
-[node name="LearnedSpells" type="VBoxContainer" parent="Layout/BottomBar/BottomPanel/HUD" unique_id=314416591]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="Label" type="Label" parent="Layout/BottomBar/BottomPanel/HUD/LearnedSpells" unique_id=1154970140]
-auto_translate_mode = 1
-layout_mode = 2
-text = "LEARNED SPELLS"
-
-[node name="SpellContent" type="HBoxContainer" parent="Layout/BottomBar/BottomPanel/HUD/LearnedSpells" unique_id=34958781]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="PreviousButton" type="Button" parent="Layout/BottomBar/BottomPanel/HUD/LearnedSpells/SpellContent" unique_id=364960988]
-layout_mode = 2
-size_flags_horizontal = 3
-text = "Prev"
-
-[node name="SpellSlots" type="HBoxContainer" parent="Layout/BottomBar/BottomPanel/HUD/LearnedSpells/SpellContent" unique_id=14165644]
-layout_mode = 2
-size_flags_horizontal = 3
-
-[node name="SpellSlot01" parent="Layout/BottomBar/BottomPanel/HUD/LearnedSpells/SpellContent/SpellSlots" unique_id=796779635 instance=ExtResource("3_c4dkk")]
-custom_minimum_size = Vector2(49, 0)
-layout_mode = 2
-
-[node name="SpellSlot02" parent="Layout/BottomBar/BottomPanel/HUD/LearnedSpells/SpellContent/SpellSlots" unique_id=1621910551 instance=ExtResource("3_c4dkk")]
-custom_minimum_size = Vector2(49, 0)
-layout_mode = 2
-
-[node name="SpellSlot03" parent="Layout/BottomBar/BottomPanel/HUD/LearnedSpells/SpellContent/SpellSlots" unique_id=1727312267 instance=ExtResource("3_c4dkk")]
-custom_minimum_size = Vector2(49, 0)
-layout_mode = 2
-
-[node name="SpellSlot04" parent="Layout/BottomBar/BottomPanel/HUD/LearnedSpells/SpellContent/SpellSlots" unique_id=395355400 instance=ExtResource("3_c4dkk")]
-custom_minimum_size = Vector2(49, 0)
-layout_mode = 2
-
-[node name="SpellSlot05" parent="Layout/BottomBar/BottomPanel/HUD/LearnedSpells/SpellContent/SpellSlots" unique_id=396492805 instance=ExtResource("3_c4dkk")]
-custom_minimum_size = Vector2(49, 0)
-layout_mode = 2
-
-[node name="SpellSlot06" parent="Layout/BottomBar/BottomPanel/HUD/LearnedSpells/SpellContent/SpellSlots" unique_id=1293151743 instance=ExtResource("3_c4dkk")]
-custom_minimum_size = Vector2(49, 0)
-layout_mode = 2
-
-[node name="NextButton" type="Button" parent="Layout/BottomBar/BottomPanel/HUD/LearnedSpells/SpellContent" unique_id=2030545936]
-layout_mode = 2
-size_flags_horizontal = 3
-text = "Next"
