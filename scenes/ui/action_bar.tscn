@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://dc5mr1ypo4w4s"]
 
 [ext_resource type="Script" uid="uid://duknj43knasop" path="res://scripts/ui/action_bar.gd" id="1_05t8j"]
-[ext_resource type="PackedScene" uid="uid://c2recowgw5ppf" path="res://scenes/ui/inventory_slot.tscn" id="2_htesy"]
 [ext_resource type="PackedScene" uid="uid://2tqst5hkan4w" path="res://scenes/ui/navigation.tscn" id="2_yuk8s"]
 [ext_resource type="PackedScene" uid="uid://ds7q5d27syntq" path="res://scenes/ui/spell_slot.tscn" id="3_c4dkk"]
 [ext_resource type="Texture2D" uid="uid://lsxvhiucawfp" path="res://assets/images/ui/humanity.png" id="3_dxf4g"]
 [ext_resource type="PackedScene" uid="uid://cp2xwgrc63csl" path="res://scenes/ui/actions.tscn" id="3_k7vts"]
+[ext_resource type="PackedScene" uid="uid://be758ax8cyknu" path="res://scenes/ui/inventory.tscn" id="4_k7vts"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c4dkk"]
 bg_color = Color(0.1254902, 0.14117648, 0.16862746, 1)
@@ -60,71 +60,8 @@ layout_mode = 2
 [node name="Actions" parent="Layout/BottomBar/BottomPanel" unique_id=512297842 instance=ExtResource("3_k7vts")]
 layout_mode = 2
 
-[node name="Inventory" type="VBoxContainer" parent="Layout/BottomBar/BottomPanel" unique_id=601377186]
+[node name="Inventory" parent="Layout/BottomBar/BottomPanel" unique_id=1624290545 instance=ExtResource("4_k7vts")]
 layout_mode = 2
-size_flags_horizontal = 3
-
-[node name="InventoryLabel" type="Label" parent="Layout/BottomBar/BottomPanel/Inventory" unique_id=250676619]
-auto_translate_mode = 1
-custom_minimum_size = Vector2(0, 30)
-layout_mode = 2
-text = "INVENTORY"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="InventoryContent" type="HBoxContainer" parent="Layout/BottomBar/BottomPanel/Inventory" unique_id=841251919]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="PreviousButton" type="Button" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryContent" unique_id=1759434437]
-layout_mode = 2
-size_flags_horizontal = 3
-text = "Prev"
-
-[node name="InventorySlots" type="HBoxContainer" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryContent" unique_id=1430930438]
-layout_mode = 2
-size_flags_horizontal = 3
-
-[node name="MoneySlot" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryContent/InventorySlots" unique_id=77524976 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(116, 116)
-layout_mode = 2
-size_flags_horizontal = 1
-text = "$"
-
-[node name="Amount" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryContent/InventorySlots/MoneySlot" index="0" unique_id=1076155669]
-visible = true
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="InventorySlot01" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryContent/InventorySlots" unique_id=441930965 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(116, 116)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot02" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryContent/InventorySlots" unique_id=120332275 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(116, 116)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot03" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryContent/InventorySlots" unique_id=1319446949 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(116, 116)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot04" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryContent/InventorySlots" unique_id=926676885 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(116, 116)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot05" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryContent/InventorySlots" unique_id=1931735760 instance=ExtResource("2_htesy")]
-custom_minimum_size = Vector2(116, 116)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="NextButton" type="Button" parent="Layout/BottomBar/BottomPanel/Inventory/InventoryContent" unique_id=629432210]
-layout_mode = 2
-size_flags_horizontal = 3
-text = "Next"
 
 [node name="HUD" type="VBoxContainer" parent="Layout/BottomBar/BottomPanel" unique_id=1136229764]
 custom_minimum_size = Vector2(400, 150)
@@ -215,5 +152,3 @@ layout_mode = 2
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Next"
-
-[editable path="Layout/BottomBar/BottomPanel/Inventory/InventoryContent/InventorySlots/MoneySlot"]

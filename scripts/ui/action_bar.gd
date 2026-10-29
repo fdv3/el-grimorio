@@ -6,10 +6,7 @@ signal action_selected(action_id: String)
 @onready var message_label: Label = $Layout/MessageBar/MessageLabel
 @onready var navigation_panel: NavigationPanel = $Layout/BottomBar/BottomPanel/Navigation
 @onready var actions_panel: ActionsPanel = $Layout/BottomBar/BottomPanel/Actions
-@onready var previous_button: Button = $Layout/BottomBar/BottomPanel/Inventory/InventoryContent/PreviousButton
-@onready var next_button: Button = $Layout/BottomBar/BottomPanel/Inventory/InventoryContent/NextButton
-@onready var inventory_slots: HBoxContainer = $Layout/BottomBar/BottomPanel/Inventory/InventoryContent/InventorySlots
-@onready var money_slot: InventorySlot = $Layout/BottomBar/BottomPanel/Inventory/InventoryContent/InventorySlots/MoneySlot
+@onready var inventory_panel: InventoryPanel = $Layout/BottomBar/BottomPanel/Inventory
 @onready var essence_amount: Label = $Layout/BottomBar/BottomPanel/HUD/Essence/Amount
 @onready var humanity_amount: Label = $Layout/BottomBar/BottomPanel/HUD/Humanity/Header/Amount
 @onready var humanity_progress_bar: TextureProgressBar = $Layout/BottomBar/BottomPanel/HUD/Humanity/ProgressBar
@@ -18,31 +15,22 @@ signal action_selected(action_id: String)
 @onready var spell_slots: HBoxContainer = $Layout/BottomBar/BottomPanel/HUD/LearnedSpells/SpellContent/SpellSlots
 
 var player_character: PlayerCharacter
-var inventory_scroll_index: int = 0
-var inventory_item_slots: Array[InventorySlot] = []
-var visible_inventory_slots: int = 0
 var spell_scroll_index: int = 0
 
 func _ready() -> void:
   navigation_panel.navigation_requested.connect(_on_action_button_pressed)
   actions_panel.action_selected.connect(_on_action_button_pressed)
-  previous_button.pressed.connect(_on_previous_button_pressed)
-  next_button.pressed.connect(_on_next_button_pressed)
+  inventory_panel.inventory_item_selected.connect(_on_inventory_item_selected)
   spell_previous_button.pressed.connect(_on_spell_previous_button_pressed)
   spell_next_button.pressed.connect(_on_spell_next_button_pressed)
-  for child in inventory_slots.get_children():
-    if child.name.begins_with("InventorySlot"):
-      var slot := child as InventorySlot
-      if slot != null:
-        inventory_item_slots.append(slot)
-        slot.slot_selected.connect(_on_inventory_slot_selected)
-  visible_inventory_slots = inventory_item_slots.size()
-  _refresh_inventory_view()
   for child in spell_slots.get_children():
     var slot := child as SpellSlot
     if slot != null:
       slot.slot_selected.connect(_on_spell_slot_selected)
-  _refresh_spell_view() 
+  _refresh_spell_view()
+
+func _on_inventory_item_selected(item_id: String) -> void:
+  print("Objeto seleccionado: ", item_id) # FIXME: to remove
 
 func _on_action_button_pressed(action_id: String) -> void:
   print("Acción seleccionada: ", action_id) #FIXME: to remove
@@ -51,52 +39,10 @@ func _on_action_button_pressed(action_id: String) -> void:
 func show_message(message: String) -> void:
   message_label.text = message
 
-func _on_previous_button_pressed() -> void:
-  if player_character == null:
-    return
-  inventory_scroll_index = maxi(0, inventory_scroll_index - 1)
-  _refresh_inventory_view()
-
-func _on_next_button_pressed() -> void:
-  if player_character == null:
-    return
-  var max_index: int = maxi(0, player_character.inventory.get_item_count() - visible_inventory_slots)
-  inventory_scroll_index = mini(inventory_scroll_index + 1, max_index)
-  _refresh_inventory_view()
-
-func _refresh_inventory_view() -> void:
-  if player_character == null:
-    money_slot.clear_slot()
-    for slot in inventory_item_slots:
-      slot.clear_slot()
-    previous_button.disabled = true
-    next_button.disabled = true
-    return
-  money_slot.set_amount(player_character.inventory.money)
-  money_slot.show_amount()
-  var selected_item_id: String = player_character.selected_inventory_item_id
-  if not selected_item_id.is_empty() and not player_character.inventory.has_item(selected_item_id):
-    player_character.selected_inventory_item_id = ""
-  var items: Array[InventoryItem] = player_character.inventory.get_items()
-  var max_index: int = maxi(0, items.size() - visible_inventory_slots)
-  inventory_scroll_index = clampi(inventory_scroll_index, 0, max_index)
-  for i in range(inventory_item_slots.size()):
-    var slot: InventorySlot = inventory_item_slots[i]
-    var item_index: int = inventory_scroll_index + i
-    if item_index < items.size():
-      var item: InventoryItem = items[item_index]
-      slot.set_item(item)
-    else:
-      slot.clear_slot()
-  previous_button.disabled = inventory_scroll_index == 0
-  next_button.disabled = inventory_scroll_index >= max_index
-
 func set_player_character(new_player: PlayerCharacter) -> void:
   if player_character == new_player:
     return
   if player_character != null:
-    if player_character.inventory.inventory_changed.is_connected(_refresh_inventory_view):
-      player_character.inventory.inventory_changed.disconnect(_refresh_inventory_view)
     if player_character.essence_changed.is_connected(_refresh_hud_view):
       player_character.essence_changed.disconnect(_refresh_hud_view)
     if player_character.humanity_changed.is_connected(_refresh_hud_view):
@@ -104,28 +50,16 @@ func set_player_character(new_player: PlayerCharacter) -> void:
     if player_character.learned_spells_changed.is_connected(_refresh_spell_view):
       player_character.learned_spells_changed.disconnect(_refresh_spell_view)
   player_character = new_player
+  inventory_panel.set_player_character(player_character)
   if player_character != null:
     player_character.selected_inventory_item_id = ""
-    if not player_character.inventory.inventory_changed.is_connected(_refresh_inventory_view):
-      player_character.inventory.inventory_changed.connect(_refresh_inventory_view)
     if not player_character.essence_changed.is_connected(_refresh_hud_view):
       player_character.essence_changed.connect(_refresh_hud_view)
     if not player_character.humanity_changed.is_connected(_refresh_hud_view):
       player_character.humanity_changed.connect(_refresh_hud_view)
     if not player_character.learned_spells_changed.is_connected(_refresh_spell_view):
       player_character.learned_spells_changed.connect(_refresh_spell_view)
-  inventory_scroll_index = 0
-  _refresh_inventory_view()
   _refresh_hud_view()
-
-func _on_inventory_slot_selected(slot: InventorySlot) -> void:
-  if player_character == null:
-    push_warning("ActionBar: player character is not assigned.")
-    return
-  if slot.item == null:
-    return
-  player_character.selected_inventory_item_id = slot.item.id
-  print("Objeto seleccionado: ", player_character.selected_inventory_item_id) #FIXME: to remove
 
 func _update_humanity_color() -> void:
   if player_character.humanity > 75:
