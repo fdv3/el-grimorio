@@ -8,7 +8,6 @@ extends Node2D
 
 func _ready() -> void:
   var initial_view: Node2D = prison_cell.get_node("ViewBehindBars")
-
   navigation_manager.initialize(initial_view)
   action_bar.set_player_character(player_character)
 

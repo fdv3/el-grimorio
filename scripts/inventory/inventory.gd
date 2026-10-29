@@ -4,7 +4,7 @@ extends RefCounted
 
 signal inventory_changed
 
-var items: Array[Dictionary] = []
+var items: Array[InventoryItem] = []
 var money: int = 0
 
 func add_money(amount: int) -> void:
@@ -20,19 +20,21 @@ func spend_money(amount: int) -> bool:
   inventory_changed.emit()
   return true
 
-func add_item(item_id: String, icon_texture: Texture2D) -> void:
-  items.append({"id": item_id, "icon": icon_texture})
+func add_item(item: InventoryItem) -> void:
+  if item == null:
+    return
+  items.append(item)
   inventory_changed.emit()
 
 func remove_item(item_id: String) -> bool:
   for i in range(items.size()):
-    if items[i]["id"] == item_id:
+    if items[i].id == item_id:
       items.remove_at(i)
       inventory_changed.emit()
       return true
   return false
 
-func get_items() -> Array[Dictionary]:
+func get_items() -> Array[InventoryItem]:
   return items
 
 func get_item_count() -> int:
@@ -40,7 +42,7 @@ func get_item_count() -> int:
 
 func has_item(item_id: String) -> bool:
   for item in items:
-    if item["id"] == item_id:
+    if item.id == item_id:
       return true
   return false
 

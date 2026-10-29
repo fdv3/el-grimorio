@@ -25,6 +25,7 @@ signal action_selected(action_id: String)
 @onready var spell_previous_button: Button = $Layout/BottomBar/BottomPanel/HUD/LearnedSpells/SpellContent/PreviousButton
 @onready var spell_next_button: Button = $Layout/BottomBar/BottomPanel/HUD/LearnedSpells/SpellContent/NextButton
 @onready var spell_slots: HBoxContainer = $Layout/BottomBar/BottomPanel/HUD/LearnedSpells/SpellContent/SpellSlots
+
 var player_character: PlayerCharacter
 var inventory_scroll_index: int = 0
 var inventory_item_slots: Array[InventorySlot] = []
@@ -50,7 +51,6 @@ func _ready() -> void:
   for child in inventory_slots.get_children():
     if child.name.begins_with("InventorySlot"):
       var slot := child as InventorySlot
-
       if slot != null:
         inventory_item_slots.append(slot)
         slot.slot_selected.connect(_on_inventory_slot_selected)
@@ -58,7 +58,6 @@ func _ready() -> void:
   _refresh_inventory_view()
   for child in spell_slots.get_children():
     var slot := child as SpellSlot
-
     if slot != null:
       slot.slot_selected.connect(_on_spell_slot_selected)
   _refresh_spell_view() 
@@ -80,7 +79,6 @@ func _on_next_button_pressed() -> void:
   if player_character == null:
     return
   var max_index: int = maxi(0, player_character.inventory.get_item_count() - visible_inventory_slots)
-
   inventory_scroll_index = mini(inventory_scroll_index + 1, max_index)
   _refresh_inventory_view()
 
@@ -95,21 +93,17 @@ func _refresh_inventory_view() -> void:
   money_slot.set_amount(player_character.inventory.money)
   money_slot.show_amount()
   var selected_item_id: String = player_character.selected_inventory_item_id
-
   if not selected_item_id.is_empty() and not player_character.inventory.has_item(selected_item_id):
     player_character.selected_inventory_item_id = ""
-  var items: Array[Dictionary] = player_character.inventory.get_items()
+  var items: Array[InventoryItem] = player_character.inventory.get_items()
   var max_index: int = maxi(0, items.size() - visible_inventory_slots)
-
   inventory_scroll_index = clampi(inventory_scroll_index, 0, max_index)
   for i in range(inventory_item_slots.size()):
     var slot: InventorySlot = inventory_item_slots[i]
     var item_index: int = inventory_scroll_index + i
-
     if item_index < items.size():
-      var item: Dictionary = items[item_index]
-
-      slot.set_item(item["id"], item["icon"])
+      var item: InventoryItem = items[item_index]
+      slot.set_item(item)
     else:
       slot.clear_slot()
   previous_button.disabled = inventory_scroll_index == 0
@@ -143,12 +137,12 @@ func set_player_character(new_player: PlayerCharacter) -> void:
   _refresh_hud_view()
 
 func _on_inventory_slot_selected(slot: InventorySlot) -> void:
-  if slot.item_id.is_empty():
-    return
   if player_character == null:
     push_warning("ActionBar: player character is not assigned.")
     return
-  player_character.selected_inventory_item_id = slot.item_id
+  if slot.item == null:
+    return
+  player_character.selected_inventory_item_id = slot.item.id
   print("Objeto seleccionado: ", player_character.selected_inventory_item_id) #FIXME: to remove
 
 func _update_humanity_color() -> void:
@@ -181,7 +175,6 @@ func _on_spell_slot_selected(slot: SpellSlot) -> void:
 func _refresh_spell_view() -> void:
   for child in spell_slots.get_children():
     var slot := child as SpellSlot
-    
     if slot != null:
       slot.clear_slot()
   if player_character == null:
@@ -191,12 +184,10 @@ func _refresh_spell_view() -> void:
   var spells: Array[Spell] = player_character.learned_spells
   var visible_count: int = spell_slots.get_child_count()
   var max_index: int = maxi(0, spells.size() - visible_count)
-
   spell_scroll_index = clampi(spell_scroll_index, 0, max_index)
   for i in range(visible_count):
     var slot := spell_slots.get_child(i) as SpellSlot
     var spell_index: int = spell_scroll_index + i
-
     if slot != null and spell_index < spells.size():
       slot.set_spell(spells[spell_index])
   spell_previous_button.disabled = spell_scroll_index == 0
@@ -214,6 +205,5 @@ func _on_spell_next_button_pressed() -> void:
   var spell_count: int = player_character.learned_spells.size()
   var visible_count: int = spell_slots.get_child_count()
   var max_index: int = maxi(0, spell_count - visible_count)
-
   spell_scroll_index = mini(spell_scroll_index + 1, max_index)
   _refresh_spell_view()
