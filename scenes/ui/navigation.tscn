@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://2tqst5hkan4w"]
+
+[ext_resource type="Script" uid="uid://dkjdcg575253b" path="res://scripts/ui/navigation.gd" id="1_wybdd"]
+
+[node name="Navigation" type="Control" unique_id=1050407421]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_wybdd")
+
+[node name="GoToButton" type="Button" parent="." unique_id=233400663]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 31.0
+grow_horizontal = 2
+mouse_default_cursor_shape = 2
+text = "Ir a"
+
+[node name="GoBackButton" type="Button" parent="." unique_id=832452091]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -31.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_default_cursor_shape = 2
+text = "Back"
