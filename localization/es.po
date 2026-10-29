@@ -83,3 +83,12 @@ msgstr "No puedes volver."
 
 msgid "INVENTORY"
 msgstr "INVENTARIO"
+
+msgid "ESSENCE"
+msgstr "ESENCIA"
+
+msgid "HUMANITY"
+msgstr "HUMANIDAD"
+
+msgid "LEARNED SPELLS"
+msgstr "HECHIZOS APRENDIDOS"
