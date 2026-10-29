@@ -18,10 +18,14 @@ script = ExtResource("1_hyk8p")
 
 [node name="PrisonCell" parent="GameContainer" unique_id=63731835 instance=ExtResource("3_l3cfh")]
 
+[node name="TestDoor" parent="GameContainer/PrisonCell/ViewBehindBars/InteractiveObjects" parent_id_path=PackedInt32Array(63731835, 2110665811) index="0" unique_id=653375417 node_paths=PackedStringArray("destination_view")]
+is_navigable = true
+destination_view = NodePath("../../../ViewBeyondBars")
+
 [node name="PlayerCharacter" type="Node2D" parent="GameContainer" unique_id=2098959476]
 script = ExtResource("4_ow5a4")
-humanity = 100
 essence = 3
+humanity = 100
 
 [node name="InteractionManager" type="Node" parent="." unique_id=423999341]
 script = ExtResource("3_k2fmo")
@@ -30,12 +34,7 @@ script = ExtResource("3_k2fmo")
 script = ExtResource("5_6q06x")
 
 [connection signal="action_selected" from="UI/ActionBar" to="InteractionManager" method="_on_action_bar_action_selected"]
-[connection signal="object_left_clicked" from="GameContainer/PrisonCell/ViewBehindBars/InteractiveObjects/TestInteractable" to="InteractionManager" method="_on_object_left_clicked"]
-[connection signal="object_mouse_entered" from="GameContainer/PrisonCell/ViewBehindBars/InteractiveObjects/TestInteractable" to="InteractionManager" method="_on_object_mouse_entered"]
-[connection signal="object_mouse_exited" from="GameContainer/PrisonCell/ViewBehindBars/InteractiveObjects/TestInteractable" to="InteractionManager" method="_on_object_mouse_exited"]
-[connection signal="object_left_clicked" from="GameContainer/PrisonCell/ViewBehindBars/InteractiveObjects/TestInteractable2" to="InteractionManager" method="_on_object_left_clicked"]
-[connection signal="object_mouse_entered" from="GameContainer/PrisonCell/ViewBehindBars/InteractiveObjects/TestInteractable2" to="InteractionManager" method="_on_object_mouse_entered"]
-[connection signal="object_mouse_exited" from="GameContainer/PrisonCell/ViewBehindBars/InteractiveObjects/TestInteractable2" to="InteractionManager" method="_on_object_mouse_exited"]
 
 [editable path="UI/ActionBar"]
+[editable path="UI/ActionBar/Layout/BottomBar/BottomPanel/Inventory/InventoryContent/InventorySlots/MoneySlot"]
 [editable path="GameContainer/PrisonCell"]

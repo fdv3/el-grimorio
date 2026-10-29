@@ -1,12 +1,6 @@
 [gd_scene format=3 uid="uid://brbxl78k60ipk"]
 
-[ext_resource type="Script" uid="uid://d0fpbs3d6b4m" path="res://scripts/interaction/interactive_object.gd" id="1_n0cmr"]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_4d264"]
-size = Vector2(200, 120)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_ocqv0"]
-size = Vector2(200, 120)
+[ext_resource type="PackedScene" uid="uid://c70q51l1xs0rq" path="res://scenes/items/interactive_object.tscn" id="1_qcjp4"]
 
 [node name="PrisonCell" type="Node2D" unique_id=63731835]
 
@@ -16,23 +10,13 @@ size = Vector2(200, 120)
 
 [node name="InteractiveObjects" type="Node2D" parent="ViewBehindBars" unique_id=2110665811]
 
-[node name="TestInteractable" type="Area2D" parent="ViewBehindBars/InteractiveObjects" unique_id=203311673 node_paths=PackedStringArray("destination_view")]
+[node name="TestDoor" parent="ViewBehindBars/InteractiveObjects" unique_id=653375417 instance=ExtResource("1_qcjp4")]
 position = Vector2(500, 540)
-script = ExtResource("1_n0cmr")
 object_name = "Puerta de prueba"
-is_navigable = true
-destination_view = NodePath("../../../ViewBeyondBars")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="ViewBehindBars/InteractiveObjects/TestInteractable" unique_id=951213422]
-shape = SubResource("RectangleShape2D_4d264")
-
-[node name="TestInteractable2" type="Area2D" parent="ViewBehindBars/InteractiveObjects" unique_id=631193028]
+[node name="TestBook" parent="ViewBehindBars/InteractiveObjects" unique_id=2034199488 instance=ExtResource("1_qcjp4")]
 position = Vector2(700, 540)
-script = ExtResource("1_n0cmr")
 object_name = "Libro de prueba"
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="ViewBehindBars/InteractiveObjects/TestInteractable2" unique_id=308766512]
-shape = SubResource("RectangleShape2D_ocqv0")
 
 [node name="Label" type="Label" parent="ViewBehindBars" unique_id=2126964829]
 offset_right = 40.0
@@ -50,10 +34,3 @@ visible = false
 offset_right = 40.0
 offset_bottom = 23.0
 text = "Localización 2"
-
-[connection signal="input_event" from="ViewBehindBars/InteractiveObjects/TestInteractable" to="ViewBehindBars/InteractiveObjects/TestInteractable" method="_on_input_event"]
-[connection signal="mouse_entered" from="ViewBehindBars/InteractiveObjects/TestInteractable" to="ViewBehindBars/InteractiveObjects/TestInteractable" method="_on_mouse_entered"]
-[connection signal="mouse_exited" from="ViewBehindBars/InteractiveObjects/TestInteractable" to="ViewBehindBars/InteractiveObjects/TestInteractable" method="_on_mouse_exited"]
-[connection signal="input_event" from="ViewBehindBars/InteractiveObjects/TestInteractable2" to="ViewBehindBars/InteractiveObjects/TestInteractable2" method="_on_input_event"]
-[connection signal="mouse_entered" from="ViewBehindBars/InteractiveObjects/TestInteractable2" to="ViewBehindBars/InteractiveObjects/TestInteractable2" method="_on_mouse_entered"]
-[connection signal="mouse_exited" from="ViewBehindBars/InteractiveObjects/TestInteractable2" to="ViewBehindBars/InteractiveObjects/TestInteractable2" method="_on_mouse_exited"]
