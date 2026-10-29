@@ -5,15 +5,7 @@ signal action_selected(action_id: String)
 
 @onready var message_label: Label = $Layout/MessageBar/MessageLabel
 @onready var navigation_panel: NavigationPanel = $Layout/BottomBar/BottomPanel/Navigation
-@onready var examine_button: Button = $Layout/BottomBar/BottomPanel/Actions/ActionGrid/ExamineButton
-@onready var use_button: Button = $Layout/BottomBar/BottomPanel/Actions/ActionGrid/UseButton
-@onready var take_button: Button = $Layout/BottomBar/BottomPanel/Actions/ActionGrid/TakeButton
-@onready var cast_spell_button: Button = $Layout/BottomBar/BottomPanel/Actions/ActionGrid/CastSpellButton
-@onready var open_button: Button = $Layout/BottomBar/BottomPanel/Actions/ActionGrid/OpenButton
-@onready var close_button: Button = $Layout/BottomBar/BottomPanel/Actions/ActionGrid/CloseButton
-@onready var push_button: Button = $Layout/BottomBar/BottomPanel/Actions/ActionGrid/PushButton
-@onready var pull_button: Button = $Layout/BottomBar/BottomPanel/Actions/ActionGrid/PullButton
-@onready var talk_button: Button = $Layout/BottomBar/BottomPanel/Actions/ActionGrid/TalkButton
+@onready var actions_panel: ActionsPanel = $Layout/BottomBar/BottomPanel/Actions
 @onready var previous_button: Button = $Layout/BottomBar/BottomPanel/Inventory/InventoryContent/PreviousButton
 @onready var next_button: Button = $Layout/BottomBar/BottomPanel/Inventory/InventoryContent/NextButton
 @onready var inventory_slots: HBoxContainer = $Layout/BottomBar/BottomPanel/Inventory/InventoryContent/InventorySlots
@@ -33,15 +25,7 @@ var spell_scroll_index: int = 0
 
 func _ready() -> void:
   navigation_panel.navigation_requested.connect(_on_action_button_pressed)
-  examine_button.pressed.connect(_on_action_button_pressed.bind(GameConstants.ACTION_EXAMINE))
-  use_button.pressed.connect(_on_action_button_pressed.bind(GameConstants.ACTION_USE))
-  take_button.pressed.connect(_on_action_button_pressed.bind(GameConstants.ACTION_TAKE))
-  cast_spell_button.pressed.connect(_on_action_button_pressed.bind(GameConstants.ACTION_CAST_SPELL))
-  open_button.pressed.connect(_on_action_button_pressed.bind(GameConstants.ACTION_OPEN))
-  close_button.pressed.connect(_on_action_button_pressed.bind(GameConstants.ACTION_CLOSE))
-  push_button.pressed.connect(_on_action_button_pressed.bind(GameConstants.ACTION_PUSH))
-  pull_button.pressed.connect(_on_action_button_pressed.bind(GameConstants.ACTION_PULL))
-  talk_button.pressed.connect(_on_action_button_pressed.bind(GameConstants.ACTION_TALK_TO))
+  actions_panel.action_selected.connect(_on_action_button_pressed)
   previous_button.pressed.connect(_on_previous_button_pressed)
   next_button.pressed.connect(_on_next_button_pressed)
   spell_previous_button.pressed.connect(_on_spell_previous_button_pressed)
