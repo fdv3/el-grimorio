@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://brbxl78k60ipk"]
 
-[ext_resource type="PackedScene" uid="uid://c70q51l1xs0rq" path="res://scenes/items/interactive_object.tscn" id="1_qcjp4"]
+[ext_resource type="PackedScene" uid="uid://c70q51l1xs0rq" path="res://scenes/interaction/interactive_object.tscn" id="1_qcjp4"]
 
 [node name="PrisonCell" type="Node2D" unique_id=63731835]
 
@@ -12,11 +12,11 @@
 
 [node name="TestDoor" parent="ViewBehindBars/InteractiveObjects" unique_id=653375417 instance=ExtResource("1_qcjp4")]
 position = Vector2(500, 540)
-object_name = "Puerta de prueba"
+object_name = "Test Door"
 
 [node name="TestBook" parent="ViewBehindBars/InteractiveObjects" unique_id=2034199488 instance=ExtResource("1_qcjp4")]
 position = Vector2(700, 540)
-object_name = "Libro de prueba"
+object_name = "Test Book"
 
 [node name="Label" type="Label" parent="ViewBehindBars" unique_id=2126964829]
 offset_right = 40.0
