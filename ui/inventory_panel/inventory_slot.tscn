@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c2recowgw5ppf"]
 
-[ext_resource type="Script" uid="uid://rk5fn63dtc4s" path="res://scripts/ui/inventory_slot.gd" id="1_kscix"]
+[ext_resource type="Script" uid="uid://rk5fn63dtc4s" path="res://ui/inventory_panel/inventory_slot.gd" id="1_kscix"]
 
 [node name="InventorySlot" type="Button" unique_id=77524976]
 offset_right = 8.0
