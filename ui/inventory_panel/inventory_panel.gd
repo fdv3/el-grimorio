@@ -17,11 +17,10 @@ func _ready() -> void:
   previous_button.pressed.connect(_on_previous_button_pressed)
   next_button.pressed.connect(_on_next_button_pressed)
   for child in inventory_slots.get_children():
-    if child.name.begins_with("InventorySlot"):
-      var slot := child as InventorySlot
-      if slot != null:
-        inventory_item_slots.append(slot)
-        slot.slot_selected.connect(_on_inventory_slot_selected)
+    var slot := child as InventorySlot
+    if slot != null and slot != money_slot:
+      inventory_item_slots.append(slot)
+      slot.slot_selected.connect(_on_inventory_slot_selected)
   visible_inventory_slots = inventory_item_slots.size()
   _refresh_inventory_view()
 
