@@ -5,7 +5,7 @@
 [ext_resource type="Script" uid="uid://c57b7ld1sqe67" path="res://scripts/interaction/interaction_manager.gd" id="3_k2fmo"]
 [ext_resource type="PackedScene" uid="uid://brbxl78k60ipk" path="res://scenes/locations/prison_cell.tscn" id="3_l3cfh"]
 [ext_resource type="Script" uid="uid://d3aswofhqfte5" path="res://characters/player_character.gd" id="4_ow5a4"]
-[ext_resource type="Script" uid="uid://un1swebh18lr" path="res://scripts/navigation/navigation_manager.gd" id="5_6q06x"]
+[ext_resource type="Script" uid="uid://un1swebh18lr" path="res://navigation/navigation_manager.gd" id="5_6q06x"]
 
 [node name="Main" type="Node2D" unique_id=1552971160]
 script = ExtResource("1_hyk8p")
