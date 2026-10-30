@@ -24,7 +24,6 @@ func _on_spell_slot_selected(slot: SpellSlot) -> void:
   if slot.spell == null:
     return
   player_character.selected_spell = slot.spell
-  print("Hechizo seleccionado: ", player_character.selected_spell.id) #FIXME: to remove
 
 func _refresh_spell_view() -> void:
   for child in spell_slots.get_children():

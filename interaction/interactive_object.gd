@@ -84,18 +84,15 @@ func go_to(navigation_manager: NavigationManager) -> String:
 
 func _on_mouse_entered() -> void:
   object_mouse_entered.emit(self)
-  print("Ratón sobre: ", object_name)
 
 func _on_mouse_exited() -> void:
   object_mouse_exited.emit(self)
-  print("Ratón fuera de: ", object_name)
 
 func _on_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> void:
   if event is InputEventMouseButton:
     if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
-      print("Clic sobre: ", object_name)
       object_left_clicked.emit(self)
-      get_viewport().set_input_as_handled() # Sets the input as handled to avoid it is propagated to the nodes above.
+      get_viewport().set_input_as_handled() # Does not stop Main._unhandled_input(): it runs earlier and has already received this click.
 
 func is_inventory_item() -> bool:
   return inventory_icon != null
