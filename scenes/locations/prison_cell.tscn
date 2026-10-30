@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://brbxl78k60ipk"]
 
-[ext_resource type="PackedScene" uid="uid://c70q51l1xs0rq" path="res://scenes/interaction/interactive_object.tscn" id="1_qcjp4"]
+[ext_resource type="PackedScene" uid="uid://c70q51l1xs0rq" path="res://interaction/interactive_object.tscn" id="1_qcjp4"]
 
 [node name="PrisonCell" type="Node2D" unique_id=63731835]
 
