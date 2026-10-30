@@ -1,1 +1,2 @@
-class_name NonPlayerCharacter extends Character
+class_name NonPlayerCharacter
+extends Character
