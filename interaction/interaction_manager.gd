@@ -48,7 +48,7 @@ func _on_object_left_clicked(object: InteractiveObject) -> void:
         return
       result = object.go_to(navigation_manager)
   selected_action = ""
-  action_bar.show_message(tr(result))
+  action_bar.show_message(result) # Result is already translated.
 
 func _on_action_bar_action_selected(action_id: String) -> void:
   if action_id == GameConstants.ACTION_GO_BACK:
