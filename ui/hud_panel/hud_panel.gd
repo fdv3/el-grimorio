@@ -37,7 +37,7 @@ func _refresh_spell_view() -> void:
     spell_previous_button.disabled = true
     spell_next_button.disabled = true
     return
-  var spells: Array[Spell] = player_character.learned_spells
+  var spells: Array[Spell] = player_character.get_learned_spells()
   var visible_count: int = spell_slots.get_child_count()
   var max_index: int = maxi(0, spells.size() - visible_count)
   spell_scroll_index = clampi(spell_scroll_index, 0, max_index)
@@ -58,7 +58,7 @@ func _on_spell_previous_button_pressed() -> void:
 func _on_spell_next_button_pressed() -> void:
   if player_character == null:
     return
-  var spell_count: int = player_character.learned_spells.size()
+  var spell_count: int = player_character.get_learned_spell_count()
   var visible_count: int = spell_slots.get_child_count()
   var max_index: int = maxi(0, spell_count - visible_count)
   spell_scroll_index = mini(spell_scroll_index + 1, max_index)
