@@ -1,4 +1,5 @@
-extends Node
+class_name GameConstants
+extends RefCounted
 
 const ACTION_EXAMINE: String = "examine"
 const ACTION_USE: String = "use"
