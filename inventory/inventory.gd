@@ -3,7 +3,7 @@ extends RefCounted
 
 signal inventory_changed
 
-var items: Array[InventoryItem] = []
+var _items: Array[InventoryItem] = []
 var money: int = 0
 
 func add_money(amount: int) -> void:
@@ -22,31 +22,31 @@ func spend_money(amount: int) -> bool:
 func add_item(item: InventoryItem) -> void:
   if item == null:
     return
-  items.append(item)
+  _items.append(item)
   inventory_changed.emit()
 
 func remove_item(item_id: String) -> bool:
-  for i in range(items.size()):
-    if items[i].id == item_id:
-      items.remove_at(i)
+  for i in range(_items.size()):
+    if _items[i].id == item_id:
+      _items.remove_at(i)
       inventory_changed.emit()
       return true
   return false
 
 func get_items() -> Array[InventoryItem]:
-  return items
+  return _items.duplicate() # Return a copy of the array to prevent from being modified in the destination.
 
 func get_item_count() -> int:
-  return items.size()
+  return _items.size()
 
 func has_item(item_id: String) -> bool:
-  for item in items:
+  for item in _items:
     if item.id == item_id:
       return true
   return false
 
 func clear() -> void:
-  if items.is_empty():
+  if _items.is_empty():
     return
-  items.clear()
+  _items.clear()
   inventory_changed.emit()
