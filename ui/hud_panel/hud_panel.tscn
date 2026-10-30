@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://d3sda16p14df6"]
 
-[ext_resource type="Script" uid="uid://dhed5ejj05saa" path="res://scripts/ui/hud_panel.gd" id="1_bo48s"]
+[ext_resource type="Script" uid="uid://dhed5ejj05saa" path="res://ui/hud_panel/hud_panel.gd" id="1_bo48s"]
 [ext_resource type="Texture2D" uid="uid://lsxvhiucawfp" path="res://assets/images/ui/humanity.png" id="1_hqnrr"]
-[ext_resource type="PackedScene" uid="uid://ds7q5d27syntq" path="res://scenes/ui/spell_slot.tscn" id="2_bo48s"]
+[ext_resource type="PackedScene" uid="uid://ds7q5d27syntq" path="res://ui/hud_panel/spell_slot.tscn" id="2_bo48s"]
 
 [node name="HUD" type="VBoxContainer" unique_id=1732592233]
 custom_minimum_size = Vector2(400, 150)

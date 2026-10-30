@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ds7q5d27syntq"]
 
-[ext_resource type="Script" uid="uid://dpen64j8arvht" path="res://scripts/ui/spell_slot.gd" id="1_j62a3"]
+[ext_resource type="Script" uid="uid://dpen64j8arvht" path="res://ui/hud_panel/spell_slot.gd" id="1_j62a3"]
 
 [node name="SpellSlot" type="Button" unique_id=796779635]
 offset_right = 8.0
