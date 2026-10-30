@@ -15,12 +15,12 @@ var _essence: int = 0
   set(value):
     _essence = maxi(value, 0)
     essence_changed.emit()
-var _humanity: int = 100
+var _humanity: int = GameConstants.MAX_HUMANITY
 @export var humanity: int:
   get:
     return _humanity
   set(value):
-    _humanity = clampi(value, 0, 100)
+    _humanity = clampi(value, 0, GameConstants.MAX_HUMANITY)
     humanity_changed.emit()
 var inventory: Inventory = Inventory.new()
 var learned_spells: Array[Spell] = []
