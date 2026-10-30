@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://culn206x7f4mt"]
 
 [ext_resource type="Script" uid="uid://bwu7nhvokykaf" path="res://main/main.gd" id="1_hyk8p"]
-[ext_resource type="PackedScene" uid="uid://dc5mr1ypo4w4s" path="res://scenes/ui/action_bar.tscn" id="3_6q06x"]
+[ext_resource type="PackedScene" uid="uid://dc5mr1ypo4w4s" path="res://ui/action_bar/action_bar.tscn" id="3_6q06x"]
 [ext_resource type="Script" uid="uid://c57b7ld1sqe67" path="res://interaction/interaction_manager.gd" id="3_k2fmo"]
 [ext_resource type="PackedScene" uid="uid://brbxl78k60ipk" path="res://locations/prison_cell/prison_cell.tscn" id="3_l3cfh"]
 [ext_resource type="Script" uid="uid://d3aswofhqfte5" path="res://characters/player_character.gd" id="4_ow5a4"]
