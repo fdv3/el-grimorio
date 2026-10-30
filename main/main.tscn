@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://culn206x7f4mt"]
 
-[ext_resource type="Script" uid="uid://bwu7nhvokykaf" path="res://scripts/main/main.gd" id="1_hyk8p"]
+[ext_resource type="Script" uid="uid://bwu7nhvokykaf" path="res://main/main.gd" id="1_hyk8p"]
 [ext_resource type="PackedScene" uid="uid://dc5mr1ypo4w4s" path="res://scenes/ui/action_bar.tscn" id="3_6q06x"]
 [ext_resource type="Script" uid="uid://c57b7ld1sqe67" path="res://interaction/interaction_manager.gd" id="3_k2fmo"]
 [ext_resource type="PackedScene" uid="uid://brbxl78k60ipk" path="res://scenes/locations/prison_cell.tscn" id="3_l3cfh"]
