@@ -21,6 +21,9 @@ func _ready() -> void:
   _refresh_spell_view()
 
 func _on_spell_slot_selected(slot: SpellSlot) -> void:
+  if player_character == null:
+    push_warning("HUDPanel: player character is not assigned.")
+    return
   if slot.spell == null:
     return
   player_character.selected_spell = slot.spell
