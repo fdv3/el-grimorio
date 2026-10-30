@@ -41,7 +41,7 @@ func forget_spell(spell: Spell) -> void:
   learned_spells_changed.emit()
 
 func get_learned_spells() -> Array[Spell]:
-  return _learned_spells.duplicate() # Return a copy of the array to prevent from being modified in the destination.
+  return _learned_spells.duplicate() # Returns a copy so callers cannot modify the internal list.
 
 func get_learned_spell_count() -> int:
   return _learned_spells.size()

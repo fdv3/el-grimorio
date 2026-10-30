@@ -86,7 +86,7 @@ func set_player_character(new_player: PlayerCharacter) -> void:
   _refresh_spell_view()
 
 func _update_humanity_color() -> void:
-  var ratio: float = float(player_character.humanity) / GameConstants.MAX_HUMANITY # This works even in MAX_HUMANITY changes
+  var ratio: float = float(player_character.humanity) / GameConstants.MAX_HUMANITY # This works even if MAX_HUMANITY changes
   if ratio > 0.75:
     humanity_progress_bar.tint_progress = Color.GREEN
   elif ratio > 0.5:
