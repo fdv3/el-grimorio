@@ -13,14 +13,20 @@ var _essence: int = 0
   get:
     return _essence
   set(value):
-    _essence = maxi(value, 0)
+    var new_essence: int = maxi(value, 0)
+    if new_essence == _essence:
+      return
+    _essence = new_essence
     essence_changed.emit()
 var _humanity: int = GameConstants.MAX_HUMANITY
 @export var humanity: int:
   get:
     return _humanity
   set(value):
-    _humanity = clampi(value, 0, GameConstants.MAX_HUMANITY)
+    var new_humanity: int = clampi(value, 0, GameConstants.MAX_HUMANITY)
+    if new_humanity == _humanity:
+      return
+    _humanity = new_humanity
     humanity_changed.emit()
 var inventory: Inventory = Inventory.new()
 var _learned_spells: Array[Spell] = []
