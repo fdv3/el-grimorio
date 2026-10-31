@@ -12,17 +12,17 @@ const ACTION_PULL: String = "pull"
 const ACTION_TALK_TO: String = "talk_to"
 const ACTION_GO_TO: String = "go_to"
 const ACTION_GO_BACK: String = "go_back"
-const ACTION_NAMES: Dictionary = {
-  "examine": "Examine",
-  "use": "Use",
-  "take": "Take",
-  "open": "Open",
-  "close": "Close",
-  "cast_spell": "Cast spell",
-  "push": "Push",
-  "pull": "Pull",
-  "talk_to": "Talk to",
-  "go_to": "Go to",
-  "go_back": "Back"
+const ACTION_NAMES: Dictionary[String, String] = {
+  ACTION_EXAMINE: "Examine",
+  ACTION_USE: "Use",
+  ACTION_TAKE: "Take",
+  ACTION_OPEN: "Open",
+  ACTION_CLOSE: "Close",
+  ACTION_CAST_SPELL: "Cast spell",
+  ACTION_PUSH: "Push",
+  ACTION_PULL: "Pull",
+  ACTION_TALK_TO: "Talk to",
+  ACTION_GO_TO: "Go to",
+  ACTION_GO_BACK: "Back"
 }
 const MAX_HUMANITY: int = 100
