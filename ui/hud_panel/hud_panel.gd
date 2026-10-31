@@ -12,6 +12,7 @@ var player_character: PlayerCharacter
 var spell_scroll_index: int = 0
 
 func _ready() -> void:
+  humanity_progress_bar.max_value = GameConstants.MAX_HUMANITY
   spell_previous_button.pressed.connect(_on_spell_previous_button_pressed)
   spell_next_button.pressed.connect(_on_spell_next_button_pressed)
   for child in spell_slots.get_children():
@@ -100,11 +101,9 @@ func _refresh_hud_view() -> void:
   if player_character == null:
     essence_amount.text = "0"
     humanity_amount.text = "0/" + str(GameConstants.MAX_HUMANITY)
-    humanity_progress_bar.max_value = GameConstants.MAX_HUMANITY
     humanity_progress_bar.value = 0
     return
   essence_amount.text = str(player_character.essence)
   humanity_amount.text = str(player_character.humanity) + "/" + str(GameConstants.MAX_HUMANITY)
-  humanity_progress_bar.max_value = GameConstants.MAX_HUMANITY
   humanity_progress_bar.value = player_character.humanity
   _update_humanity_color()
