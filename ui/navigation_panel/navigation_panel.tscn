@@ -15,7 +15,7 @@ anchor_right = 1.0
 offset_bottom = 31.0
 grow_horizontal = 2
 mouse_default_cursor_shape = 2
-text = "Ir a"
+text = "Go to"
 
 [node name="GoBackButton" type="Button" parent="." unique_id=832452091]
 layout_mode = 1
