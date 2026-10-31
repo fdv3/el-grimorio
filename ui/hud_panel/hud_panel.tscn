@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://lsxvhiucawfp" path="res://assets/images/ui/humanity.png" id="1_hqnrr"]
 [ext_resource type="PackedScene" uid="uid://ds7q5d27syntq" path="res://ui/hud_panel/spell_slot.tscn" id="2_bo48s"]
 
-[node name="HUD" type="VBoxContainer" unique_id=1732592233]
+[node name="HUDPanel" type="VBoxContainer" unique_id=1732592233]
 custom_minimum_size = Vector2(400, 150)
 script = ExtResource("1_bo48s")
 

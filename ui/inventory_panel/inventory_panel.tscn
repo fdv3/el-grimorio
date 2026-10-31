@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://cfqerywfffstf" path="res://ui/inventory_panel/inventory_panel.gd" id="1_avmd0"]
 [ext_resource type="PackedScene" uid="uid://c2recowgw5ppf" path="res://ui/inventory_panel/inventory_slot.tscn" id="1_s6ek7"]
 
-[node name="Inventory" type="VBoxContainer" unique_id=1624290545]
+[node name="InventoryPanel" type="VBoxContainer" unique_id=1624290545]
 size_flags_horizontal = 3
 script = ExtResource("1_avmd0")
 

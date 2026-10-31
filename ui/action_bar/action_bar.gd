@@ -3,17 +3,17 @@ extends Control
 
 signal action_selected(action_id: String)
 
-@onready var message_label: Label = $Layout/MessageBar/MessageLabel
-@onready var navigation_panel: NavigationPanel = $Layout/BottomBar/BottomPanel/Navigation
-@onready var actions_panel: ActionPanel = $Layout/BottomBar/BottomPanel/Actions
-@onready var inventory_panel: InventoryPanel = $Layout/BottomBar/BottomPanel/Inventory
-@onready var hud_panel: HUDPanel = $Layout/BottomBar/BottomPanel/HUD
+@onready var message_label: Label = %MessageLabel
+@onready var navigation_panel: NavigationPanel = %NavigationPanel
+@onready var action_panel: ActionPanel = %ActionPanel
+@onready var inventory_panel: InventoryPanel = %InventoryPanel
+@onready var hud_panel: HUDPanel = %HUDPanel
 
 var player_character: PlayerCharacter
 
 func _ready() -> void:
   navigation_panel.navigation_requested.connect(_on_action_button_pressed)
-  actions_panel.action_selected.connect(_on_action_button_pressed)
+  action_panel.action_selected.connect(_on_action_button_pressed)
 
 func _on_action_button_pressed(action_id: String) -> void:
   action_selected.emit(action_id)
