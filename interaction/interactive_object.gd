@@ -24,12 +24,9 @@ signal object_left_clicked(object: InteractiveObject)
 @export var destination_view: Node2D
 
 func _ready() -> void:
-  if not mouse_entered.is_connected(_on_mouse_entered):
-    mouse_entered.connect(_on_mouse_entered)
-  if not mouse_exited.is_connected(_on_mouse_exited):
-    mouse_exited.connect(_on_mouse_exited)
-  if not input_event.is_connected(_on_input_event):
-    input_event.connect(_on_input_event)
+  mouse_entered.connect(_on_mouse_entered)
+  mouse_exited.connect(_on_mouse_exited)
+  input_event.connect(_on_input_event)
 
 func examine() -> String:
   if examine_text_key.is_empty():
