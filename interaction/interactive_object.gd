@@ -83,7 +83,7 @@ func _on_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> voi
   if event is InputEventMouseButton:
     if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
       object_left_clicked.emit(self)
-      get_viewport().set_input_as_handled() # Does not stop Main._unhandled_input(): it runs earlier and has already received this click.
+      get_viewport().set_input_as_handled() # Does not stop _unhandled_input() handlers: they run earlier and have already received this click.
 
 func is_inventory_item() -> bool:
   return inventory_icon != null

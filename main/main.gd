@@ -18,11 +18,8 @@ func _ready() -> void:
   interaction_manager.object_clicked.connect(action_manager.execute_action)
   action_manager.message_display_requested.connect(action_bar.show_message)
   action_manager.navigation_requested.connect(navigation_manager.change_view)
+  interaction_manager.background_clicked.connect(action_manager.cancel_action)
 
 func _on_go_back_requested() -> void:
   action_manager.cancel_action()
   action_bar.show_message(navigation_manager.go_back())
-
-func _unhandled_input(event: InputEvent) -> void:
-  if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed and interaction_manager.hovered_object == null:
-    action_manager.cancel_action()

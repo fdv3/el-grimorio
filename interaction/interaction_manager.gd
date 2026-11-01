@@ -4,22 +4,27 @@ extends Node
 
 signal hovered_object_changed(object: InteractiveObject)
 signal object_clicked(object: InteractiveObject)
+signal background_clicked
 
-var hovered_object: InteractiveObject = null
+var _hovered_object: InteractiveObject = null
 
 func _ready() -> void:
   _connect_objects_in_view(get_node("../GameContainer"))
   get_tree().node_added.connect(_on_node_added)
 
+func _unhandled_input(event: InputEvent) -> void:
+  if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed and _hovered_object == null:
+    background_clicked.emit()
+
 func _on_object_mouse_entered(object: InteractiveObject) -> void:
-  hovered_object = object
+  _hovered_object = object
   hovered_object_changed.emit(object)
 
 func _on_object_mouse_exited(object: InteractiveObject) -> void:
   # With overlapping objects, entering the new one can happen before exiting the old one.
-  if hovered_object != object:
+  if _hovered_object != object:
     return
-  hovered_object = null
+  _hovered_object = null
   hovered_object_changed.emit(null)
 
 func _on_object_left_clicked(object: InteractiveObject) -> void:
