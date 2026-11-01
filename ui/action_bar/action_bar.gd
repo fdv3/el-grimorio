@@ -1,7 +1,9 @@
 class_name ActionBar
 extends Control
+## Root of the game UI. It re-emits its panels' signals, so Main only connects to this node.
 
 signal action_selected(action_id: String)
+signal go_back_requested
 
 @onready var message_label: Label = %MessageLabel
 @onready var navigation_panel: NavigationPanel = %NavigationPanel
@@ -12,11 +14,15 @@ signal action_selected(action_id: String)
 var player_character: PlayerCharacter
 
 func _ready() -> void:
-  navigation_panel.navigation_requested.connect(_on_action_button_pressed)
-  action_panel.action_selected.connect(_on_action_button_pressed)
+  navigation_panel.action_selected.connect(_on_action_selected)
+  navigation_panel.go_back_pressed.connect(_on_go_back_pressed)
+  action_panel.action_selected.connect(_on_action_selected)
 
-func _on_action_button_pressed(action_id: String) -> void:
+func _on_action_selected(action_id: String) -> void:
   action_selected.emit(action_id)
+
+func _on_go_back_pressed() -> void:
+  go_back_requested.emit()
 
 func show_message(message: String) -> void:
   message_label.text = message

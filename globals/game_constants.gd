@@ -11,7 +11,6 @@ const ACTION_PUSH: String = "push"
 const ACTION_PULL: String = "pull"
 const ACTION_TALK_TO: String = "talk_to"
 const ACTION_GO_TO: String = "go_to"
-const ACTION_GO_BACK: String = "go_back"
 const ACTION_NAMES: Dictionary[String, String] = {
   ACTION_EXAMINE: "Examine",
   ACTION_USE: "Use",
@@ -22,7 +21,6 @@ const ACTION_NAMES: Dictionary[String, String] = {
   ACTION_PUSH: "Push",
   ACTION_PULL: "Pull",
   ACTION_TALK_TO: "Talk to",
-  ACTION_GO_TO: "Go to",
-  ACTION_GO_BACK: "Back"
+  ACTION_GO_TO: "Go to"
 }
 const MAX_HUMANITY: int = 100

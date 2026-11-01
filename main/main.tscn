@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://brbxl78k60ipk" path="res://locations/prison_cell/prison_cell.tscn" id="3_l3cfh"]
 [ext_resource type="Script" uid="uid://d3aswofhqfte5" path="res://characters/player_character.gd" id="4_ow5a4"]
 [ext_resource type="Script" uid="uid://un1swebh18lr" path="res://navigation/navigation_manager.gd" id="5_6q06x"]
+[ext_resource type="Script" uid="uid://rq006inhpet2" path="res://actions/action_manager.gd" id="7_4dugh"]
 
 [node name="Main" type="Node2D" unique_id=1552971160]
 script = ExtResource("1_hyk8p")
@@ -33,7 +34,9 @@ script = ExtResource("3_k2fmo")
 [node name="NavigationManager" type="Node" parent="." unique_id=87185225]
 script = ExtResource("5_6q06x")
 
-[connection signal="action_selected" from="UI/ActionBar" to="InteractionManager" method="_on_action_bar_action_selected"]
+[node name="ActionManager" type="Node" parent="." unique_id=76138410]
+script = ExtResource("7_4dugh")
+metadata/_custom_type_script = "uid://rq006inhpet2"
 
 [editable path="UI/ActionBar"]
 [editable path="GameContainer/PrisonCell"]
