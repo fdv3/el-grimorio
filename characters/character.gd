@@ -6,7 +6,6 @@ signal humanity_changed
 signal learned_spells_changed
 
 @export var character_name: String = ""
-@export var is_active: bool = true
 @export var starting_money: int = 0
 var _essence: int = 0
 @export var essence: int:
@@ -32,7 +31,7 @@ var inventory: Inventory = Inventory.new()
 var _learned_spells: Array[Spell] = []
 
 func _ready() -> void:
-  inventory.money = maxi(starting_money, 0)
+  inventory.money = starting_money
 
 func learn_spell(spell: Spell) -> void:
   if spell == null or _learned_spells.has(spell):

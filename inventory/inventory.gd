@@ -4,19 +4,27 @@ extends RefCounted
 signal inventory_changed
 
 var _items: Array[InventoryItem] = []
-var money: int = 0
+var _money: int = 0
+## Setting it limits the value to zero or more and emits inventory_changed.
+var money: int:
+  get:
+    return _money
+  set(value):
+    var new_money: int = maxi(value, 0)
+    if new_money == _money:
+      return
+    _money = new_money
+    inventory_changed.emit()
 
 func add_money(amount: int) -> void:
   if amount <= 0:
     return
   money += amount
-  inventory_changed.emit()
 
 func spend_money(amount: int) -> bool:
   if amount <= 0 or amount > money:
     return false
   money -= amount
-  inventory_changed.emit()
   return true
 
 func add_item(item: InventoryItem) -> void:
