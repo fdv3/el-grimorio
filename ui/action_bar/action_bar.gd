@@ -11,7 +11,7 @@ signal go_back_requested
 @onready var inventory_panel: InventoryPanel = %InventoryPanel
 @onready var hud_panel: HUDPanel = %HUDPanel
 
-var player_character: PlayerCharacter
+var _player_character: PlayerCharacter
 
 func _ready() -> void:
   navigation_panel.action_selected.connect(_on_action_selected)
@@ -28,10 +28,10 @@ func show_message(message: String) -> void:
   message_label.text = message
 
 func set_player_character(new_player: PlayerCharacter) -> void:
-  if player_character == new_player:
+  if _player_character == new_player:
     return
-  player_character = new_player
-  inventory_panel.set_player_character(player_character)
-  hud_panel.set_player_character(player_character)
-  if player_character != null:
-    player_character.selected_inventory_item_id = ""
+  _player_character = new_player
+  inventory_panel.set_player_character(_player_character)
+  hud_panel.set_player_character(_player_character)
+  if _player_character != null:
+    _player_character.selected_inventory_item_id = ""
