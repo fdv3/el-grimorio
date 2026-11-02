@@ -3,7 +3,7 @@ extends VBoxContainer
 
 signal inventory_item_selected(item_id: String)
 
-@onready var money_slot: InventorySlot = $InventoryContent/MoneySlot
+@onready var money_amount: Label = $InventoryContent/MoneySlot/Amount
 @onready var item_carousel: Carousel = $InventoryContent/ItemCarousel
 
 var player_character: PlayerCharacter
@@ -14,11 +14,11 @@ func _ready() -> void:
 
 func _refresh_inventory_view() -> void:
   if player_character == null:
-    money_slot.clear_slot()
+    money_amount.hide()
     item_carousel.set_items([])
     return
-  money_slot.set_amount(player_character.inventory.money)
-  money_slot.show_amount()
+  money_amount.text = str(player_character.inventory.money)
+  money_amount.show()
   var selected_item_id: String = player_character.selected_inventory_item_id
   if not selected_item_id.is_empty() and not player_character.inventory.has_item(selected_item_id):
     player_character.selected_inventory_item_id = ""

@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://be758ax8cyknu"]
 
 [ext_resource type="Script" uid="uid://cfqerywfffstf" path="res://ui/inventory_panel/inventory_panel.gd" id="1_avmd0"]
-[ext_resource type="PackedScene" uid="uid://c2recowgw5ppf" path="res://ui/inventory_panel/inventory_slot.tscn" id="1_s6ek7"]
 [ext_resource type="PackedScene" uid="uid://cjux4cptspopb" path="res://ui/carousel/carousel.tscn" id="3_0mjcg"]
 
 [node name="InventoryPanel" type="VBoxContainer" unique_id=1624290545]
@@ -20,19 +19,29 @@ vertical_alignment = 1
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="MoneySlot" parent="InventoryContent" unique_id=77524976 instance=ExtResource("1_s6ek7")]
+[node name="MoneySlot" type="Button" parent="InventoryContent" unique_id=77524976]
 custom_minimum_size = Vector2(116, 116)
 layout_mode = 2
-size_flags_horizontal = 1
+size_flags_vertical = 3
 text = "$"
+icon_alignment = 1
+expand_icon = true
 
-[node name="Amount" parent="InventoryContent/MoneySlot" index="0" unique_id=1076155669]
-visible = true
+[node name="Amount" type="Label" parent="InventoryContent/MoneySlot" unique_id=1076155669]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "0"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="ItemCarousel" parent="InventoryContent" unique_id=1309025180 instance=ExtResource("3_0mjcg")]
 layout_mode = 2
 slot_minimum_size = Vector2(116, 116)
-
-[editable path="InventoryContent/MoneySlot"]
