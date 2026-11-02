@@ -1,5 +1,5 @@
 class_name Character
-extends Node2D
+extends Node
 
 signal essence_changed
 signal humanity_changed

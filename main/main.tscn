@@ -19,7 +19,7 @@ script = ExtResource("1_hyk8p")
 
 [node name="PrisonCell" parent="GameContainer" unique_id=63731835 instance=ExtResource("3_l3cfh")]
 
-[node name="PlayerCharacter" type="Node2D" parent="GameContainer" unique_id=2098959476]
+[node name="PlayerCharacter" type="Node" parent="." unique_id=2098959476]
 script = ExtResource("4_ow5a4")
 essence = 3
 humanity = 100
