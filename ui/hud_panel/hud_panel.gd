@@ -4,66 +4,25 @@ extends VBoxContainer
 @onready var essence_amount: Label = $Essence/Amount
 @onready var humanity_amount: Label = $Humanity/Header/Amount
 @onready var humanity_progress_bar: TextureProgressBar = $Humanity/ProgressBar
-@onready var spell_previous_button: Button = $LearnedSpells/SpellContent/PreviousButton
-@onready var spell_next_button: Button = $LearnedSpells/SpellContent/NextButton
-@onready var spell_slots: HBoxContainer = $LearnedSpells/SpellContent/SpellSlots
+@onready var spell_carousel: Carousel = $LearnedSpells/SpellCarousel
 
 var player_character: PlayerCharacter
-var spell_scroll_index: int = 0
 
 func _ready() -> void:
   humanity_progress_bar.max_value = GameConstants.MAX_HUMANITY
-  spell_previous_button.pressed.connect(_on_spell_previous_button_pressed)
-  spell_next_button.pressed.connect(_on_spell_next_button_pressed)
-  for child in spell_slots.get_children():
-    var slot := child as SpellSlot
-    if slot != null:
-      slot.slot_selected.connect(_on_spell_slot_selected)
-  _refresh_spell_view()
+  spell_carousel.item_selected.connect(_on_spell_selected)
 
-func _on_spell_slot_selected(slot: SpellSlot) -> void:
+func _on_spell_selected(item: Item) -> void:
   if player_character == null:
     push_warning("HUDPanel: player character is not assigned.")
     return
-  if slot.spell == null:
-    return
-  player_character.selected_spell = slot.spell
+  player_character.selected_spell = item as Spell
 
 func _refresh_spell_view() -> void:
-  for child in spell_slots.get_children():
-    var slot := child as SpellSlot
-    if slot != null:
-      slot.clear_slot()
   if player_character == null:
-    spell_previous_button.disabled = true
-    spell_next_button.disabled = true
+    spell_carousel.set_items([])
     return
-  var spells: Array[Spell] = player_character.get_learned_spells()
-  var visible_count: int = spell_slots.get_child_count()
-  var max_index: int = maxi(0, spells.size() - visible_count)
-  spell_scroll_index = clampi(spell_scroll_index, 0, max_index)
-  for i in range(visible_count):
-    var slot := spell_slots.get_child(i) as SpellSlot
-    var spell_index: int = spell_scroll_index + i
-    if slot != null and spell_index < spells.size():
-      slot.set_spell(spells[spell_index])
-  spell_previous_button.disabled = spell_scroll_index == 0
-  spell_next_button.disabled = spell_scroll_index >= max_index
-
-func _on_spell_previous_button_pressed() -> void:
-  if player_character == null:
-    return
-  spell_scroll_index = maxi(0, spell_scroll_index - 1)
-  _refresh_spell_view()
-
-func _on_spell_next_button_pressed() -> void:
-  if player_character == null:
-    return
-  var spell_count: int = player_character.get_learned_spell_count()
-  var visible_count: int = spell_slots.get_child_count()
-  var max_index: int = maxi(0, spell_count - visible_count)
-  spell_scroll_index = mini(spell_scroll_index + 1, max_index)
-  _refresh_spell_view()
+  spell_carousel.set_items(player_character.get_learned_spells())
 
 func set_player_character(new_player: PlayerCharacter) -> void:
   if player_character == new_player:

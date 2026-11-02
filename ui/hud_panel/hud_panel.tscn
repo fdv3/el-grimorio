@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dhed5ejj05saa" path="res://ui/hud_panel/hud_panel.gd" id="1_bo48s"]
 [ext_resource type="Texture2D" uid="uid://lsxvhiucawfp" path="res://assets/images/ui/humanity.png" id="1_hqnrr"]
-[ext_resource type="PackedScene" uid="uid://ds7q5d27syntq" path="res://ui/hud_panel/spell_slot.tscn" id="2_bo48s"]
+[ext_resource type="PackedScene" uid="uid://cjux4cptspopb" path="res://ui/carousel/carousel.tscn" id="3_dveo2"]
 
 [node name="HUDPanel" type="VBoxContainer" unique_id=1732592233]
 custom_minimum_size = Vector2(400, 150)
@@ -52,44 +52,7 @@ auto_translate_mode = 1
 layout_mode = 2
 text = "LEARNED SPELLS"
 
-[node name="SpellContent" type="HBoxContainer" parent="LearnedSpells" unique_id=565192973]
+[node name="SpellCarousel" parent="LearnedSpells" unique_id=1309025180 instance=ExtResource("3_dveo2")]
 layout_mode = 2
-size_flags_vertical = 3
-
-[node name="PreviousButton" type="Button" parent="LearnedSpells/SpellContent" unique_id=2111099269]
-layout_mode = 2
-size_flags_horizontal = 3
-text = "Prev"
-
-[node name="SpellSlots" type="HBoxContainer" parent="LearnedSpells/SpellContent" unique_id=239840025]
-layout_mode = 2
-size_flags_horizontal = 3
-
-[node name="SpellSlot01" parent="LearnedSpells/SpellContent/SpellSlots" unique_id=796779635 instance=ExtResource("2_bo48s")]
-custom_minimum_size = Vector2(49, 0)
-layout_mode = 2
-
-[node name="SpellSlot02" parent="LearnedSpells/SpellContent/SpellSlots" unique_id=1377650306 instance=ExtResource("2_bo48s")]
-custom_minimum_size = Vector2(49, 0)
-layout_mode = 2
-
-[node name="SpellSlot03" parent="LearnedSpells/SpellContent/SpellSlots" unique_id=1474733178 instance=ExtResource("2_bo48s")]
-custom_minimum_size = Vector2(49, 0)
-layout_mode = 2
-
-[node name="SpellSlot04" parent="LearnedSpells/SpellContent/SpellSlots" unique_id=2020292954 instance=ExtResource("2_bo48s")]
-custom_minimum_size = Vector2(49, 0)
-layout_mode = 2
-
-[node name="SpellSlot05" parent="LearnedSpells/SpellContent/SpellSlots" unique_id=1510981917 instance=ExtResource("2_bo48s")]
-custom_minimum_size = Vector2(49, 0)
-layout_mode = 2
-
-[node name="SpellSlot06" parent="LearnedSpells/SpellContent/SpellSlots" unique_id=499508120 instance=ExtResource("2_bo48s")]
-custom_minimum_size = Vector2(49, 0)
-layout_mode = 2
-
-[node name="NextButton" type="Button" parent="LearnedSpells/SpellContent" unique_id=1924401372]
-layout_mode = 2
-size_flags_horizontal = 3
-text = "Next"
+visible_slot_count = 6
+slot_minimum_size = Vector2(49, 49)

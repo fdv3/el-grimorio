@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cm73ix7yxx1ag"]
+
+[ext_resource type="Script" uid="uid://bo0waj8html1e" path="res://ui/carousel/item_slot.gd" id="1_1yigi"]
+
+[node name="ItemSlot" type="Button" unique_id=1542364515]
+offset_right = 8.0
+offset_bottom = 8.0
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("1_1yigi")
+metadata/_custom_type_script = "uid://bo0waj8html1e"

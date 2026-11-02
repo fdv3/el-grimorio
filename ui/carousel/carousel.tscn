@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cjux4cptspopb"]
+
+[ext_resource type="Script" uid="uid://r6x52tddgbg2" path="res://ui/carousel/carousel.gd" id="1_2dcah"]
+[ext_resource type="PackedScene" uid="uid://cm73ix7yxx1ag" path="res://ui/carousel/item_slot.tscn" id="2_fw87c"]
+
+[node name="Carousel" type="HBoxContainer" unique_id=1309025180]
+size_flags_vertical = 3
+script = ExtResource("1_2dcah")
+slot_scene = ExtResource("2_fw87c")
+
+[node name="PreviousButton" type="Button" parent="." unique_id=1007715068]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Prev"
+
+[node name="Slots" type="HBoxContainer" parent="." unique_id=261154292]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="NextButton" type="Button" parent="." unique_id=1328410939]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Next"
