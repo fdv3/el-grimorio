@@ -6,10 +6,16 @@ signal hovered_object_changed(object: InteractiveObject)
 signal object_clicked(object: InteractiveObject)
 signal background_clicked
 
+## Interactive objects under this node are connected at startup. Objects added later anywhere in the tree are connected through node_added.
+@export var object_root: Node
+
 var _hovered_object: InteractiveObject = null
 
 func _ready() -> void:
-  _connect_objects_in_view(get_node("../GameContainer"))
+  if object_root == null:
+    push_warning("InteractionManager: object root is not assigned.")
+  else:
+    _connect_objects_in_view(object_root)
   get_tree().node_added.connect(_on_node_added)
 
 func _unhandled_input(event: InputEvent) -> void:

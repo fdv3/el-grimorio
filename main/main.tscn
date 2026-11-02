@@ -15,17 +15,18 @@ script = ExtResource("1_hyk8p")
 
 [node name="ActionBar" parent="UI" unique_id=438013448 instance=ExtResource("3_6q06x")]
 
-[node name="GameContainer" type="Node" parent="." unique_id=728337912]
+[node name="Locations" type="Node" parent="." unique_id=728337912]
 
-[node name="PrisonCell" parent="GameContainer" unique_id=63731835 instance=ExtResource("3_l3cfh")]
+[node name="PrisonCell" parent="Locations" unique_id=63731835 instance=ExtResource("3_l3cfh")]
 
 [node name="PlayerCharacter" type="Node" parent="." unique_id=2098959476]
 script = ExtResource("4_ow5a4")
 essence = 3
 humanity = 100
 
-[node name="InteractionManager" type="Node" parent="." unique_id=423999341]
+[node name="InteractionManager" type="Node" parent="." unique_id=423999341 node_paths=PackedStringArray("object_root")]
 script = ExtResource("3_k2fmo")
+object_root = NodePath("../Locations")
 
 [node name="NavigationManager" type="Node" parent="." unique_id=87185225]
 script = ExtResource("5_6q06x")

@@ -3,7 +3,7 @@ extends Node2D
 @onready var interaction_manager: InteractionManager = $InteractionManager
 @onready var navigation_manager: NavigationManager = $NavigationManager
 @onready var action_manager: ActionManager = $ActionManager
-@onready var current_location: Location = $GameContainer/PrisonCell
+@onready var current_location: Location = $Locations/PrisonCell
 @onready var action_bar: ActionBar = $UI/ActionBar
 @onready var player_character: PlayerCharacter = $PlayerCharacter
 
