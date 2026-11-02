@@ -49,8 +49,8 @@ func execute_action(object: InteractiveObject) -> void:
       message = object.open()
     GameConstants.ACTION_CLOSE:
       message = object.close()
-    GameConstants.ACTION_CAST_SPELL:
-      message = object.cast_spell()
+    GameConstants.ACTION_GIVE:
+      message = object.give()
     GameConstants.ACTION_PUSH:
       message = object.push()
     GameConstants.ACTION_PULL:

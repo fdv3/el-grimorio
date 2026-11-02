@@ -44,14 +44,14 @@ size_flags_vertical = 3
 mouse_default_cursor_shape = 2
 text = "Take"
 
-[node name="CastSpellButton" type="Button" parent="ActionGrid" unique_id=630814014]
+[node name="GiveButton" type="Button" parent="ActionGrid" unique_id=630814014]
 auto_translate_mode = 1
 custom_minimum_size = Vector2(110, 36)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 mouse_default_cursor_shape = 2
-text = "Cast spell"
+text = "Give"
 
 [node name="OpenButton" type="Button" parent="ActionGrid" unique_id=175133802]
 auto_translate_mode = 1

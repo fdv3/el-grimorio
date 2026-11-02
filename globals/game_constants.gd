@@ -6,7 +6,7 @@ const ACTION_USE: String = "use"
 const ACTION_TAKE: String = "take"
 const ACTION_OPEN: String = "open"
 const ACTION_CLOSE: String = "close"
-const ACTION_CAST_SPELL: String = "cast_spell"
+const ACTION_GIVE: String = "give"
 const ACTION_PUSH: String = "push"
 const ACTION_PULL: String = "pull"
 const ACTION_TALK_TO: String = "talk_to"
@@ -17,7 +17,7 @@ const ACTION_NAMES: Dictionary[String, String] = {
   ACTION_TAKE: "Take",
   ACTION_OPEN: "Open",
   ACTION_CLOSE: "Close",
-  ACTION_CAST_SPELL: "Cast spell",
+  ACTION_GIVE: "Give",
   ACTION_PUSH: "Push",
   ACTION_PULL: "Pull",
   ACTION_TALK_TO: "Talk to",

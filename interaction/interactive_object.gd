@@ -16,7 +16,7 @@ signal object_left_clicked(object: InteractiveObject)
 @export var take_text_key: String = ""
 @export var open_text_key: String = ""
 @export var close_text_key: String = ""
-@export var cast_spell_text_key: String = ""
+@export var give_text_key: String = ""
 @export var push_text_key: String = ""
 @export var pull_text_key: String = ""
 @export var talk_to_text_key: String = ""
@@ -53,10 +53,10 @@ func close() -> String:
     return tr("You cannot close this object.")
   return tr(close_text_key)
 
-func cast_spell() -> String:
-  if cast_spell_text_key.is_empty():
-    return tr("You cannot do that with this object.")
-  return tr(cast_spell_text_key)
+func give() -> String:
+  if give_text_key.is_empty():
+    return tr("You cannot give anything to this object.")
+  return tr(give_text_key)
 
 func push() -> String:
   if push_text_key.is_empty():
