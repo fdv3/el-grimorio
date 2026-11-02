@@ -15,7 +15,7 @@ func _ready() -> void:
   if object_root == null:
     push_warning("InteractionManager: object root is not assigned.")
   else:
-    _connect_objects_in_view(object_root)
+    _connect_objects_under(object_root)
   get_tree().node_added.connect(_on_node_added)
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -44,11 +44,11 @@ func _connect_interactive_object(object: InteractiveObject) -> void:
   if not object.object_left_clicked.is_connected(_on_object_left_clicked):
     object.object_left_clicked.connect(_on_object_left_clicked)
 
-func _connect_objects_in_view(node: Node) -> void:
+func _connect_objects_under(node: Node) -> void:
   if node is InteractiveObject:
     _connect_interactive_object(node)
   for child in node.get_children():
-    _connect_objects_in_view(child)
+    _connect_objects_under(child)
 
 func _on_node_added(node: Node) -> void:
   if node is InteractiveObject:
