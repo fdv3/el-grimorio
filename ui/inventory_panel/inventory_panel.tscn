@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cfqerywfffstf" path="res://ui/inventory_panel/inventory_panel.gd" id="1_avmd0"]
 [ext_resource type="PackedScene" uid="uid://c2recowgw5ppf" path="res://ui/inventory_panel/inventory_slot.tscn" id="1_s6ek7"]
+[ext_resource type="PackedScene" uid="uid://cjux4cptspopb" path="res://ui/carousel/carousel.tscn" id="3_0mjcg"]
 
 [node name="InventoryPanel" type="VBoxContainer" unique_id=1624290545]
 size_flags_horizontal = 3
@@ -19,54 +20,19 @@ vertical_alignment = 1
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="PreviousButton" type="Button" parent="InventoryContent" unique_id=1141012913]
-layout_mode = 2
-size_flags_horizontal = 3
-text = "Prev"
-
-[node name="InventorySlots" type="HBoxContainer" parent="InventoryContent" unique_id=325085675]
-layout_mode = 2
-size_flags_horizontal = 3
-
-[node name="MoneySlot" parent="InventoryContent/InventorySlots" unique_id=77524976 instance=ExtResource("1_s6ek7")]
+[node name="MoneySlot" parent="InventoryContent" unique_id=77524976 instance=ExtResource("1_s6ek7")]
 custom_minimum_size = Vector2(116, 116)
 layout_mode = 2
 size_flags_horizontal = 1
 text = "$"
 
-[node name="Amount" parent="InventoryContent/InventorySlots/MoneySlot" index="0" unique_id=1076155669]
+[node name="Amount" parent="InventoryContent/MoneySlot" index="0" unique_id=1076155669]
 visible = true
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="InventorySlot01" parent="InventoryContent/InventorySlots" unique_id=73998512 instance=ExtResource("1_s6ek7")]
-custom_minimum_size = Vector2(116, 116)
+[node name="ItemCarousel" parent="InventoryContent" unique_id=1309025180 instance=ExtResource("3_0mjcg")]
 layout_mode = 2
-size_flags_horizontal = 1
+slot_minimum_size = Vector2(116, 116)
 
-[node name="InventorySlot02" parent="InventoryContent/InventorySlots" unique_id=954186368 instance=ExtResource("1_s6ek7")]
-custom_minimum_size = Vector2(116, 116)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot03" parent="InventoryContent/InventorySlots" unique_id=581508659 instance=ExtResource("1_s6ek7")]
-custom_minimum_size = Vector2(116, 116)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot04" parent="InventoryContent/InventorySlots" unique_id=1455025926 instance=ExtResource("1_s6ek7")]
-custom_minimum_size = Vector2(116, 116)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="InventorySlot05" parent="InventoryContent/InventorySlots" unique_id=1808798732 instance=ExtResource("1_s6ek7")]
-custom_minimum_size = Vector2(116, 116)
-layout_mode = 2
-size_flags_horizontal = 1
-
-[node name="NextButton" type="Button" parent="InventoryContent" unique_id=1489773036]
-layout_mode = 2
-size_flags_horizontal = 3
-text = "Next"
-
-[editable path="InventoryContent/InventorySlots/MoneySlot"]
+[editable path="InventoryContent/MoneySlot"]
