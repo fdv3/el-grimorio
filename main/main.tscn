@@ -19,10 +19,6 @@ script = ExtResource("1_hyk8p")
 
 [node name="PrisonCell" parent="GameContainer" unique_id=63731835 instance=ExtResource("3_l3cfh")]
 
-[node name="TestDoor" parent="GameContainer/PrisonCell/ViewBehindBars/InteractiveObjects" parent_id_path=PackedInt32Array(63731835, 2110665811) index="0" unique_id=653375417 node_paths=PackedStringArray("destination_view")]
-is_navigable = true
-destination_view = NodePath("../../../ViewBeyondBars")
-
 [node name="PlayerCharacter" type="Node2D" parent="GameContainer" unique_id=2098959476]
 script = ExtResource("4_ow5a4")
 essence = 3
@@ -37,6 +33,3 @@ script = ExtResource("5_6q06x")
 [node name="ActionManager" type="Node" parent="." unique_id=76138410]
 script = ExtResource("7_4dugh")
 metadata/_custom_type_script = "uid://rq006inhpet2"
-
-[editable path="UI/ActionBar"]
-[editable path="GameContainer/PrisonCell"]

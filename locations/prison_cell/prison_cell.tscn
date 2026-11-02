@@ -1,8 +1,11 @@
 [gd_scene format=3 uid="uid://brbxl78k60ipk"]
 
+[ext_resource type="Script" uid="uid://f4scqmpwykk2" path="res://locations/location.gd" id="1_3ogqv"]
 [ext_resource type="PackedScene" uid="uid://c70q51l1xs0rq" path="res://interaction/interactive_object.tscn" id="1_qcjp4"]
 
-[node name="PrisonCell" type="Node2D" unique_id=63731835]
+[node name="PrisonCell" type="Node2D" unique_id=63731835 node_paths=PackedStringArray("default_view")]
+script = ExtResource("1_3ogqv")
+default_view = NodePath("ViewBehindBars")
 
 [node name="ViewBehindBars" type="Node2D" parent="." unique_id=1021687861]
 
@@ -10,9 +13,11 @@
 
 [node name="InteractiveObjects" type="Node2D" parent="ViewBehindBars" unique_id=2110665811]
 
-[node name="TestDoor" parent="ViewBehindBars/InteractiveObjects" unique_id=653375417 instance=ExtResource("1_qcjp4")]
+[node name="TestDoor" parent="ViewBehindBars/InteractiveObjects" unique_id=653375417 node_paths=PackedStringArray("destination_view") instance=ExtResource("1_qcjp4")]
 position = Vector2(500, 540)
 object_name = "Test Door"
+is_navigable = true
+destination_view = NodePath("../../../ViewBeyondBars")
 
 [node name="TestBook" parent="ViewBehindBars/InteractiveObjects" unique_id=2034199488 instance=ExtResource("1_qcjp4")]
 position = Vector2(700, 540)

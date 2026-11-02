@@ -3,13 +3,12 @@ extends Node2D
 @onready var interaction_manager: InteractionManager = $InteractionManager
 @onready var navigation_manager: NavigationManager = $NavigationManager
 @onready var action_manager: ActionManager = $ActionManager
-@onready var prison_cell: Node2D = $GameContainer/PrisonCell
+@onready var current_location: Location = $GameContainer/PrisonCell
 @onready var action_bar: ActionBar = $UI/ActionBar
 @onready var player_character: PlayerCharacter = $GameContainer/PlayerCharacter
 
 func _ready() -> void:
-  var initial_view: Node2D = prison_cell.get_node("ViewBehindBars")
-  navigation_manager.initialize(initial_view)
+  navigation_manager.initialize(current_location.default_view)
   action_bar.set_player_character(player_character)
   # Connect systems
   action_bar.action_selected.connect(action_manager.select_action)
