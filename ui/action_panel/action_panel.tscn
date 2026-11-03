@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://cwmbcm2pi13b4" path="res://ui/action_panel/action_panel.gd" id="1_wdgqk"]
 
 [node name="ActionPanel" type="Control" unique_id=512297842]
-custom_minimum_size = Vector2(500, 150)
+custom_minimum_size = Vector2(180, 0)
 layout_mode = 3
 anchors_preset = 0
 script = ExtResource("1_wdgqk")
@@ -19,7 +19,6 @@ columns = 3
 
 [node name="ExamineButton" type="Button" parent="ActionGrid" unique_id=1296242291]
 auto_translate_mode = 1
-custom_minimum_size = Vector2(110, 36)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -28,7 +27,6 @@ text = "Examine"
 
 [node name="UseButton" type="Button" parent="ActionGrid" unique_id=486869077]
 auto_translate_mode = 1
-custom_minimum_size = Vector2(110, 36)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -37,7 +35,6 @@ text = "Use"
 
 [node name="TakeButton" type="Button" parent="ActionGrid" unique_id=241627077]
 auto_translate_mode = 1
-custom_minimum_size = Vector2(110, 36)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -46,7 +43,6 @@ text = "Take"
 
 [node name="GiveButton" type="Button" parent="ActionGrid" unique_id=630814014]
 auto_translate_mode = 1
-custom_minimum_size = Vector2(110, 36)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -55,7 +51,6 @@ text = "Give"
 
 [node name="OpenButton" type="Button" parent="ActionGrid" unique_id=175133802]
 auto_translate_mode = 1
-custom_minimum_size = Vector2(110, 36)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -64,7 +59,6 @@ text = "Open"
 
 [node name="CloseButton" type="Button" parent="ActionGrid" unique_id=1930886926]
 auto_translate_mode = 1
-custom_minimum_size = Vector2(110, 36)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -73,7 +67,6 @@ text = "Close"
 
 [node name="PushButton" type="Button" parent="ActionGrid" unique_id=1836932562]
 auto_translate_mode = 1
-custom_minimum_size = Vector2(110, 36)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -82,7 +75,6 @@ text = "Push"
 
 [node name="PullButton" type="Button" parent="ActionGrid" unique_id=296560001]
 auto_translate_mode = 1
-custom_minimum_size = Vector2(110, 36)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -91,7 +83,6 @@ text = "Pull"
 
 [node name="TalkButton" type="Button" parent="ActionGrid" unique_id=959254427]
 auto_translate_mode = 1
-custom_minimum_size = Vector2(110, 36)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3

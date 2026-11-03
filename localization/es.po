@@ -84,14 +84,14 @@ msgstr "No puedes volver."
 # UI
 # ==
 
-msgid "INVENTORY"
-msgstr "INVENTARIO"
+msgid "Inventory"
+msgstr "Inventario"
 
-msgid "ESSENCE"
-msgstr "ESENCIA"
+msgid "Essence"
+msgstr "Esencia"
 
-msgid "HUMANITY"
-msgstr "HUMANIDAD"
+msgid "Humanity"
+msgstr "Humanidad"
 
-msgid "LEARNED SPELLS"
-msgstr "HECHIZOS APRENDIDOS"
+msgid "Spells"
+msgstr "Hechizos"

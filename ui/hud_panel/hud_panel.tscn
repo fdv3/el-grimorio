@@ -5,7 +5,6 @@
 [ext_resource type="PackedScene" uid="uid://cjux4cptspopb" path="res://ui/carousel/carousel.tscn" id="3_dveo2"]
 
 [node name="HUDPanel" type="VBoxContainer" unique_id=1732592233]
-custom_minimum_size = Vector2(400, 150)
 script = ExtResource("1_bo48s")
 
 [node name="Essence" type="HBoxContainer" parent="." unique_id=1954386791]
@@ -14,11 +13,13 @@ layout_mode = 2
 [node name="Label" type="Label" parent="Essence" unique_id=1333351873]
 auto_translate_mode = 1
 layout_mode = 2
-text = "ESSENCE"
+text = "Essence"
 
 [node name="Amount" type="Label" parent="Essence" unique_id=1277412041]
 layout_mode = 2
+size_flags_horizontal = 3
 text = "0"
+horizontal_alignment = 2
 
 [node name="Humanity" type="VBoxContainer" parent="." unique_id=675380559]
 layout_mode = 2
@@ -29,7 +30,7 @@ layout_mode = 2
 [node name="Label" type="Label" parent="Humanity/Header" unique_id=1371640605]
 auto_translate_mode = 1
 layout_mode = 2
-text = "HUMANITY"
+text = "Humanity"
 
 [node name="Amount" type="Label" parent="Humanity/Header" unique_id=499104848]
 layout_mode = 2
@@ -37,7 +38,7 @@ size_flags_horizontal = 3
 horizontal_alignment = 2
 
 [node name="ProgressBar" type="TextureProgressBar" parent="Humanity" unique_id=1137070996]
-custom_minimum_size = Vector2(0, 16)
+custom_minimum_size = Vector2(0, 4)
 layout_mode = 2
 max_value = 0.0
 nine_patch_stretch = true
@@ -50,9 +51,9 @@ size_flags_vertical = 3
 [node name="Label" type="Label" parent="LearnedSpells" unique_id=174314806]
 auto_translate_mode = 1
 layout_mode = 2
-text = "LEARNED SPELLS"
+text = "Spells"
 
 [node name="SpellCarousel" parent="LearnedSpells" unique_id=1309025180 instance=ExtResource("3_dveo2")]
 layout_mode = 2
 visible_slot_count = 6
-slot_minimum_size = Vector2(49, 49)
+slot_minimum_size = Vector2(18, 18)
