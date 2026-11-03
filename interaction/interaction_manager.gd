@@ -12,6 +12,9 @@ signal background_clicked
 var _hovered_object: InteractiveObject = null
 
 func _ready() -> void:
+  # With overlapping objects, only the top one (highest z_index, then lowest in the tree) receives the mouse.
+  get_viewport().physics_object_picking_sort = true
+  get_viewport().physics_object_picking_first_only = true
   if object_root == null:
     push_warning("InteractionManager: object root is not assigned.")
   else:

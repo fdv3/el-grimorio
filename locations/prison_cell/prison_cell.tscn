@@ -13,15 +13,30 @@ default_view = NodePath("ViewBehindBars")
 
 [node name="InteractiveObjects" type="Node2D" parent="ViewBehindBars" unique_id=2110665811]
 
-[node name="TestDoor" parent="ViewBehindBars/InteractiveObjects" unique_id=653375417 node_paths=PackedStringArray("destination_view") instance=ExtResource("1_qcjp4")]
-position = Vector2(191, 161)
+[node name="TestDoor" parent="ViewBehindBars/InteractiveObjects" unique_id=308380720 node_paths=PackedStringArray("destination_view") instance=ExtResource("1_qcjp4")]
+position = Vector2(326, 206)
 object_name = "Test Door"
 is_navigable = true
 destination_view = NodePath("../../../ViewBeyondBars")
 
+[node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/TestDoor" index="0" unique_id=1098636323]
+position = Vector2(0, 6)
+polygon = PackedVector2Array(-33, 46, 33, 46, 33, -96, -33, -96)
+
+[node name="TestLock" parent="ViewBehindBars/InteractiveObjects" unique_id=653375417 instance=ExtResource("1_qcjp4")]
+position = Vector2(343, 180.00002)
+object_name = "Test Lock"
+
+[node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/TestLock" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(-12, 32, 12, 32, -4, -4.0000153)
+
 [node name="TestBook" parent="ViewBehindBars/InteractiveObjects" unique_id=2034199488 instance=ExtResource("1_qcjp4")]
-position = Vector2(438, 164)
+position = Vector2(109, 144)
 object_name = "Test Book"
+
+[node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/TestBook" index="0" unique_id=1098636323]
+position = Vector2(-22, 7)
+polygon = PackedVector2Array(8, 11, 37, 11, 37, -26, 8, -26)
 
 [node name="Label" type="Label" parent="ViewBehindBars" unique_id=2126964829]
 offset_right = 40.0
@@ -39,3 +54,7 @@ visible = false
 offset_right = 40.0
 offset_bottom = 23.0
 text = "Localización 2"
+
+[editable path="ViewBehindBars/InteractiveObjects/TestDoor"]
+[editable path="ViewBehindBars/InteractiveObjects/TestLock"]
+[editable path="ViewBehindBars/InteractiveObjects/TestBook"]
