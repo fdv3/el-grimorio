@@ -4,7 +4,7 @@ extends Node2D
 @onready var navigation_manager: NavigationManager = $NavigationManager
 @onready var action_manager: ActionManager = $ActionManager
 @onready var current_location: Location = $Locations/PrisonCell
-@onready var action_bar: ActionBar = $UI/ActionBar
+@onready var action_bar: ActionBar = %ActionBar
 @onready var player_character: PlayerCharacter = $PlayerCharacter
 
 func _ready() -> void:

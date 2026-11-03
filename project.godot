@@ -15,6 +15,10 @@ run/main_scene="uid://culn206x7f4mt"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+ScreenScaler="*uid://cpaax7rhj523s"
+
 [display]
 
 window/size/viewport_width=640
@@ -23,6 +27,7 @@ window/size/mode=4
 window/size/window_width_override=1280
 window/size/window_height_override=720
 window/stretch/mode="viewport"
+window/stretch/aspect="expand"
 window/stretch/scale_mode="integer"
 window/size/mode.editor=0
 

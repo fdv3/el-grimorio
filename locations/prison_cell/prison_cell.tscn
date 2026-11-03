@@ -14,13 +14,13 @@ default_view = NodePath("ViewBehindBars")
 [node name="InteractiveObjects" type="Node2D" parent="ViewBehindBars" unique_id=2110665811]
 
 [node name="TestDoor" parent="ViewBehindBars/InteractiveObjects" unique_id=653375417 node_paths=PackedStringArray("destination_view") instance=ExtResource("1_qcjp4")]
-position = Vector2(500, 540)
+position = Vector2(191, 161)
 object_name = "Test Door"
 is_navigable = true
 destination_view = NodePath("../../../ViewBeyondBars")
 
 [node name="TestBook" parent="ViewBehindBars/InteractiveObjects" unique_id=2034199488 instance=ExtResource("1_qcjp4")]
-position = Vector2(700, 540)
+position = Vector2(438, 164)
 object_name = "Test Book"
 
 [node name="Label" type="Label" parent="ViewBehindBars" unique_id=2126964829]
