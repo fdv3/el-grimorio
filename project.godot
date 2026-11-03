@@ -27,6 +27,10 @@ window/size/mode.editor=0
 
 project/assembly_name="El Grimorio"
 
+[gui]
+
+theme/custom="uid://c8wo375hv30er"
+
 [internationalization]
 
 locale/translations=PackedStringArray("res://localization/es.po")

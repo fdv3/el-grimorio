@@ -1,0 +1,51 @@
+[gd_resource type="Theme" format=3 uid="uid://c8wo375hv30er"]
+
+[ext_resource type="FontFile" uid="uid://britoutco7tyt" path="res://assets/fonts/grimorio_5x8_primigenio_ojos.ttf" id="1_v71op"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7wk6y"]
+content_margin_left = 1.0
+content_margin_top = 1.0
+content_margin_right = 1.0
+content_margin_bottom = 1.0
+bg_color = Color(0.21960784, 0.23529412, 0.2627451, 1)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_38bk2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_egi08"]
+content_margin_left = 1.0
+content_margin_top = 1.0
+content_margin_right = 1.0
+content_margin_bottom = 1.0
+bg_color = Color(0.3372549, 0.36078432, 0.4, 1)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_86nwy"]
+content_margin_left = 1.0
+content_margin_top = 1.0
+content_margin_right = 1.0
+content_margin_bottom = 1.0
+bg_color = Color(0.14901961, 0.16470589, 0.19215687, 1)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ir1o2"]
+content_margin_left = 1.0
+content_margin_top = 1.0
+content_margin_right = 1.0
+content_margin_bottom = 1.0
+bg_color = Color(0.27058825, 0.2901961, 0.3254902, 1)
+anti_aliasing = false
+
+[resource]
+default_font = ExtResource("1_v71op")
+default_font_size = 12
+Button/styles/disabled = SubResource("StyleBoxFlat_7wk6y")
+Button/styles/focus = SubResource("StyleBoxEmpty_38bk2")
+Button/styles/hover = SubResource("StyleBoxFlat_egi08")
+Button/styles/hover_pressed = SubResource("StyleBoxFlat_86nwy")
+Button/styles/normal = SubResource("StyleBoxFlat_ir1o2")
+Button/styles/pressed = SubResource("StyleBoxFlat_86nwy")
+GridContainer/constants/h_separation = 3
+GridContainer/constants/v_separation = 3
+HBoxContainer/constants/separation = 2
+VBoxContainer/constants/separation = 2
