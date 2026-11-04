@@ -22,7 +22,6 @@ auto_translate_mode = 1
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-mouse_default_cursor_shape = 2
 text = "Examine"
 
 [node name="UseButton" type="Button" parent="ActionGrid" unique_id=486869077]
@@ -30,7 +29,6 @@ auto_translate_mode = 1
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-mouse_default_cursor_shape = 2
 text = "Use"
 
 [node name="TakeButton" type="Button" parent="ActionGrid" unique_id=241627077]
@@ -38,7 +36,6 @@ auto_translate_mode = 1
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-mouse_default_cursor_shape = 2
 text = "Take"
 
 [node name="GiveButton" type="Button" parent="ActionGrid" unique_id=630814014]
@@ -46,7 +43,6 @@ auto_translate_mode = 1
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-mouse_default_cursor_shape = 2
 text = "Give"
 
 [node name="OpenButton" type="Button" parent="ActionGrid" unique_id=175133802]
@@ -54,7 +50,6 @@ auto_translate_mode = 1
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-mouse_default_cursor_shape = 2
 text = "Open"
 
 [node name="CloseButton" type="Button" parent="ActionGrid" unique_id=1930886926]
@@ -62,7 +57,6 @@ auto_translate_mode = 1
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-mouse_default_cursor_shape = 2
 text = "Close"
 
 [node name="PushButton" type="Button" parent="ActionGrid" unique_id=1836932562]
@@ -70,7 +64,6 @@ auto_translate_mode = 1
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-mouse_default_cursor_shape = 2
 text = "Push"
 
 [node name="PullButton" type="Button" parent="ActionGrid" unique_id=296560001]
@@ -78,7 +71,6 @@ auto_translate_mode = 1
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-mouse_default_cursor_shape = 2
 text = "Pull"
 
 [node name="TalkButton" type="Button" parent="ActionGrid" unique_id=959254427]
@@ -86,5 +78,4 @@ auto_translate_mode = 1
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-mouse_default_cursor_shape = 2
 text = "Talk to"

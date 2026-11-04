@@ -18,6 +18,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 ScreenScaler="*uid://cpaax7rhj523s"
+MouseCursor="*uid://ce51r384e4p4p"
 
 [display]
 

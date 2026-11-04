@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://ce51r384e4p4p"]
+
+[ext_resource type="Texture2D" uid="uid://cyqb20214i8a4" path="res://assets/images/ui/cursor_frames.png" id="1_cpnyj"]
+[ext_resource type="Script" uid="uid://bpty3m8li3a1i" path="res://display/mouse_cursor.gd" id="1_xgu5a"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xgu5a"]
+atlas = ExtResource("1_cpnyj")
+region = Rect2(0, 0, 15, 15)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_umk2w"]
+atlas = ExtResource("1_cpnyj")
+region = Rect2(15, 0, 15, 15)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1kkxv"]
+atlas = ExtResource("1_cpnyj")
+region = Rect2(30, 0, 15, 15)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6fbid"]
+atlas = ExtResource("1_cpnyj")
+region = Rect2(45, 0, 15, 15)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w78xr"]
+atlas = ExtResource("1_cpnyj")
+region = Rect2(60, 0, 15, 15)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t8jv8"]
+atlas = ExtResource("1_cpnyj")
+region = Rect2(75, 0, 15, 15)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f5yw6"]
+atlas = ExtResource("1_cpnyj")
+region = Rect2(90, 0, 15, 15)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xgyxy"]
+atlas = ExtResource("1_cpnyj")
+region = Rect2(105, 0, 15, 15)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s2e1h"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xgu5a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_umk2w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1kkxv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6fbid")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w78xr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t8jv8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f5yw6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xgyxy")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[node name="MouseCursor" type="CanvasLayer" unique_id=1977489888]
+layer = 128
+script = ExtResource("1_xgu5a")
+
+[node name="Cursor" type="AnimatedSprite2D" parent="." unique_id=1628066467]
+sprite_frames = SubResource("SpriteFrames_s2e1h")
+autoplay = "default"
+centered = false
+offset = Vector2(-7, -7)
