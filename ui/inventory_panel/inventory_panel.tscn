@@ -1,7 +1,15 @@
 [gd_scene format=3 uid="uid://be758ax8cyknu"]
 
 [ext_resource type="Script" uid="uid://cfqerywfffstf" path="res://ui/inventory_panel/inventory_panel.gd" id="1_avmd0"]
+[ext_resource type="Texture2D" uid="uid://05qay3x3uss7" path="res://assets/images/ui/money.png" id="2_0mjcg"]
 [ext_resource type="PackedScene" uid="uid://cjux4cptspopb" path="res://ui/carousel/carousel.tscn" id="3_0mjcg"]
+[ext_resource type="FontFile" uid="uid://clmebsjxgiwh" path="res://assets/fonts/grimorio_5x8_primigenio_ojos_bold.ttf" id="3_wjk4u"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0mjcg"]
+content_margin_left = 1.0
+content_margin_right = 1.0
+bg_color = Color(0.08627451, 0.09411765, 0.10980392, 0.44313726)
+anti_aliasing = false
 
 [node name="InventoryPanel" type="VBoxContainer" unique_id=1624290545]
 size_flags_horizontal = 3
@@ -23,7 +31,8 @@ alignment = 1
 custom_minimum_size = Vector2(34, 34)
 layout_mode = 2
 size_flags_vertical = 4
-text = "$"
+theme_type_variation = &"InventorySlot"
+icon = ExtResource("2_0mjcg")
 icon_alignment = 1
 expand_icon = true
 
@@ -34,10 +43,12 @@ anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -18.0
-offset_top = -12.0
+offset_right = -1.0
+offset_bottom = -1.0
 grow_horizontal = 0
 grow_vertical = 0
+theme_override_fonts/font = ExtResource("3_wjk4u")
+theme_override_styles/normal = SubResource("StyleBoxFlat_0mjcg")
 text = "0"
 horizontal_alignment = 2
 vertical_alignment = 1
@@ -45,3 +56,4 @@ vertical_alignment = 1
 [node name="ItemCarousel" parent="InventoryContent" unique_id=1309025180 instance=ExtResource("3_0mjcg")]
 layout_mode = 2
 slot_minimum_size = Vector2(34, 34)
+slot_theme_type_variation = &"InventorySlot"
