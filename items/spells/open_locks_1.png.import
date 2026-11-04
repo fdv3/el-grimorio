@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://x8oabjwpg66h"
-path="res://.godot/imported/action_menu_image_placeholder.jpg-14ae3e7aa4c438c690adc40185ba9570.ctex"
+uid="uid://bhxwgpwwo7on1"
+path="res://.godot/imported/open_locks_1.png-1f8fa8b626836782d7632c1852a860bf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/images/ui/action_menu_image_placeholder.jpg"
-dest_files=["res://.godot/imported/action_menu_image_placeholder.jpg-14ae3e7aa4c438c690adc40185ba9570.ctex"]
+source_file="res://items/spells/open_locks_1.png"
+dest_files=["res://.godot/imported/open_locks_1.png-1f8fa8b626836782d7632c1852a860bf.ctex"]
 
 [params]
 

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Spell" format=3 uid="uid://b6i6yq1lao7ii"]
+
+[ext_resource type="Script" uid="uid://dbb1f3la5rvex" path="res://items/spell.gd" id="1_0e1qt"]
+[ext_resource type="Texture2D" uid="uid://bhxwgpwwo7on1" path="res://items/spells/open_locks_1.png" id="1_a0in6"]
+
+[resource]
+script = ExtResource("1_0e1qt")
+essence_cost = 1
+id = "open_locks_1"
+item_name = "Open Locks I"
+icon = ExtResource("1_a0in6")
+description = "A simple spell that opens ordinary locks."
+metadata/_custom_type_script = "uid://dbb1f3la5rvex"

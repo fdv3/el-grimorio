@@ -95,3 +95,14 @@ msgstr "Humanidad"
 
 msgid "Spells"
 msgstr "Hechizos"
+
+
+# ======
+# SPELLS
+# ======
+
+msgid "Open Locks I"
+msgstr "Abrir cerraduras I"
+
+msgid "A simple spell that opens ordinary locks."
+msgstr "Un hechizo sencillo que abre cerraduras corrientes."

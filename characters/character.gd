@@ -7,6 +7,7 @@ signal learned_spells_changed
 
 @export var character_name: String = ""
 @export var starting_money: int = 0
+@export var starting_spells: Array[Spell] = []
 var _essence: int = 0
 @export var essence: int:
   get:
@@ -32,6 +33,8 @@ var _learned_spells: Array[Spell] = []
 
 func _ready() -> void:
   inventory.money = starting_money
+  for spell in starting_spells:
+    learn_spell(spell)
 
 func learn_spell(spell: Spell) -> void:
   if spell == null or _learned_spells.has(spell):

@@ -6,6 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://brbxl78k60ipk" path="res://locations/prison_cell/prison_cell.tscn" id="3_l3cfh"]
 [ext_resource type="Script" uid="uid://d3aswofhqfte5" path="res://characters/player_character.gd" id="4_ow5a4"]
 [ext_resource type="Script" uid="uid://un1swebh18lr" path="res://navigation/navigation_manager.gd" id="5_6q06x"]
+[ext_resource type="Script" uid="uid://dbb1f3la5rvex" path="res://items/spell.gd" id="5_grrlh"]
+[ext_resource type="Resource" uid="uid://b6i6yq1lao7ii" path="res://items/spells/open_locks_1.tres" id="6_0i4oc"]
 [ext_resource type="Script" uid="uid://rq006inhpet2" path="res://actions/action_manager.gd" id="7_4dugh"]
 
 [node name="Main" type="Node2D" unique_id=1552971160]
@@ -35,6 +37,7 @@ color = Color(0.1882353, 0.20392157, 0.23137255, 1)
 
 [node name="Frame" type="Control" parent="UI" unique_id=1617380349]
 layout_mode = 3
+anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -43,6 +46,8 @@ offset_left = -320.0
 offset_top = -180.0
 offset_right = 320.0
 offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
 mouse_filter = 2
 
 [node name="ActionBar" parent="UI/Frame" unique_id=438013448 instance=ExtResource("3_6q06x")]
@@ -55,6 +60,7 @@ layout_mode = 1
 
 [node name="PlayerCharacter" type="Node" parent="." unique_id=2098959476]
 script = ExtResource("4_ow5a4")
+starting_spells = Array[ExtResource("5_grrlh")]([ExtResource("6_0i4oc")])
 essence = 3
 humanity = 100
 
