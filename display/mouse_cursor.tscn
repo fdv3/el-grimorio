@@ -5,35 +5,35 @@
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_xgu5a"]
 atlas = ExtResource("1_cpnyj")
-region = Rect2(0, 0, 15, 15)
+region = Rect2(0, 0, 17, 17)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_umk2w"]
 atlas = ExtResource("1_cpnyj")
-region = Rect2(15, 0, 15, 15)
+region = Rect2(17, 0, 17, 17)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_1kkxv"]
 atlas = ExtResource("1_cpnyj")
-region = Rect2(30, 0, 15, 15)
+region = Rect2(34, 0, 17, 17)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6fbid"]
 atlas = ExtResource("1_cpnyj")
-region = Rect2(45, 0, 15, 15)
+region = Rect2(51, 0, 17, 17)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_w78xr"]
 atlas = ExtResource("1_cpnyj")
-region = Rect2(60, 0, 15, 15)
+region = Rect2(68, 0, 17, 17)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_t8jv8"]
 atlas = ExtResource("1_cpnyj")
-region = Rect2(75, 0, 15, 15)
+region = Rect2(85, 0, 17, 17)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_f5yw6"]
 atlas = ExtResource("1_cpnyj")
-region = Rect2(90, 0, 15, 15)
+region = Rect2(102, 0, 17, 17)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_xgyxy"]
 atlas = ExtResource("1_cpnyj")
-region = Rect2(105, 0, 15, 15)
+region = Rect2(119, 0, 17, 17)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_s2e1h"]
 animations = [{
@@ -75,4 +75,4 @@ script = ExtResource("1_xgu5a")
 sprite_frames = SubResource("SpriteFrames_s2e1h")
 autoplay = "default"
 centered = false
-offset = Vector2(-7, -7)
+offset = Vector2(-8, -8)
