@@ -3,15 +3,15 @@ extends Control
 
 signal action_selected(action_id: String)
 
-@onready var examine_button: Button = $ActionGrid/ExamineButton
-@onready var use_button: Button = $ActionGrid/UseButton
-@onready var take_button: Button = $ActionGrid/TakeButton
-@onready var give_button: Button = $ActionGrid/GiveButton
-@onready var open_button: Button = $ActionGrid/OpenButton
-@onready var close_button: Button = $ActionGrid/CloseButton
-@onready var push_button: Button = $ActionGrid/PushButton
-@onready var pull_button: Button = $ActionGrid/PullButton
-@onready var talk_button: Button = $ActionGrid/TalkButton
+@onready var examine_button: Button = %ActionGrid/ExamineButton
+@onready var use_button: Button = %ActionGrid/UseButton
+@onready var take_button: Button = %ActionGrid/TakeButton
+@onready var give_button: Button = %ActionGrid/GiveButton
+@onready var open_button: Button = %ActionGrid/OpenButton
+@onready var close_button: Button = %ActionGrid/CloseButton
+@onready var push_button: Button = %ActionGrid/PushButton
+@onready var pull_button: Button = %ActionGrid/PullButton
+@onready var talk_button: Button = %ActionGrid/TalkButton
 
 func _ready() -> void:
   examine_button.pressed.connect(_on_action_button_pressed.bind(GameConstants.ACTION_EXAMINE))
