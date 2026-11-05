@@ -12,6 +12,9 @@ signal item_hovered(item: Item)
 @export var slot_minimum_size: Vector2 = Vector2.ZERO
 ## Theme type variation applied to the slots, so each carousel can frame them differently.
 @export var slot_theme_type_variation: StringName = &"ItemSlot"
+## Arrow icons, so each carousel can match the size of its slot frame.
+@export var previous_icon: Texture2D
+@export var next_icon: Texture2D
 
 @onready var previous_button: Button = $PreviousButton
 @onready var next_button: Button = $NextButton
@@ -22,6 +25,8 @@ var _slots: Array[ItemSlot] = []
 var _scroll_index: int = 0
 
 func _ready() -> void:
+  previous_button.icon = previous_icon
+  next_button.icon = next_icon
   previous_button.pressed.connect(_on_previous_button_pressed)
   next_button.pressed.connect(_on_next_button_pressed)
   for i in range(visible_slot_count):

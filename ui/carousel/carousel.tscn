@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://r6x52tddgbg2" path="res://ui/carousel/carousel.gd" id="1_2dcah"]
 [ext_resource type="PackedScene" uid="uid://cm73ix7yxx1ag" path="res://ui/carousel/item_slot.tscn" id="2_fw87c"]
+[ext_resource type="Texture2D" uid="uid://s6ww04mivv6q" path="res://assets/images/ui/carousel_arrow_small_left.png" id="3_tx0or"]
+[ext_resource type="Texture2D" uid="uid://b5mqkbdmr6wo0" path="res://assets/images/ui/carousel_arrow_small_right.png" id="4_3aajs"]
 
 [node name="Carousel" type="HBoxContainer" unique_id=1309025180]
 offset_right = 20.0
@@ -9,11 +11,14 @@ offset_bottom = 14.0
 size_flags_vertical = 4
 script = ExtResource("1_2dcah")
 slot_scene = ExtResource("2_fw87c")
+previous_icon = ExtResource("3_tx0or")
+next_icon = ExtResource("4_3aajs")
 
 [node name="PreviousButton" type="Button" parent="." unique_id=1007715068]
 layout_mode = 2
 size_flags_horizontal = 3
-text = "<"
+theme_type_variation = &"CarouselArrow"
+icon_alignment = 1
 
 [node name="Slots" type="HBoxContainer" parent="." unique_id=261154292]
 layout_mode = 2
@@ -22,4 +27,5 @@ size_flags_horizontal = 3
 [node name="NextButton" type="Button" parent="." unique_id=1328410939]
 layout_mode = 2
 size_flags_horizontal = 3
-text = ">"
+theme_type_variation = &"CarouselArrow"
+icon_alignment = 1

@@ -14,6 +14,8 @@ anti_aliasing = false
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_38bk2"]
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wjk4u"]
+
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_grrlh"]
 content_margin_left = 1.0
 content_margin_top = 1.0
@@ -51,6 +53,19 @@ Button/styles/hover = SubResource("StyleBoxFlat_ir1o2")
 Button/styles/hover_pressed = SubResource("StyleBoxFlat_ir1o2")
 Button/styles/normal = SubResource("StyleBoxFlat_ir1o2")
 Button/styles/pressed = SubResource("StyleBoxFlat_ir1o2")
+CarouselArrow/base_type = &"Button"
+CarouselArrow/colors/icon_disabled_color = Color(1, 1, 1, 0.34901962)
+CarouselArrow/colors/icon_focus_color = Color(1, 1, 1, 1)
+CarouselArrow/colors/icon_hover_color = Color(1, 1, 1, 1)
+CarouselArrow/colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+CarouselArrow/colors/icon_normal_color = Color(0.8, 0.8, 0.8, 1)
+CarouselArrow/colors/icon_pressed_color = Color(1, 1, 1, 1)
+CarouselArrow/styles/disabled = SubResource("StyleBoxEmpty_wjk4u")
+CarouselArrow/styles/focus = SubResource("StyleBoxEmpty_wjk4u")
+CarouselArrow/styles/hover = SubResource("StyleBoxEmpty_wjk4u")
+CarouselArrow/styles/hover_pressed = SubResource("StyleBoxEmpty_wjk4u")
+CarouselArrow/styles/normal = SubResource("StyleBoxEmpty_wjk4u")
+CarouselArrow/styles/pressed = SubResource("StyleBoxEmpty_wjk4u")
 GridContainer/constants/h_separation = 3
 GridContainer/constants/v_separation = 3
 HBoxContainer/constants/separation = 2
