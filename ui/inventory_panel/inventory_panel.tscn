@@ -3,15 +3,8 @@
 [ext_resource type="Script" uid="uid://cfqerywfffstf" path="res://ui/inventory_panel/inventory_panel.gd" id="1_avmd0"]
 [ext_resource type="Texture2D" uid="uid://05qay3x3uss7" path="res://assets/images/ui/money.png" id="2_0mjcg"]
 [ext_resource type="PackedScene" uid="uid://cjux4cptspopb" path="res://ui/carousel/carousel.tscn" id="3_0mjcg"]
-[ext_resource type="FontFile" uid="uid://clmebsjxgiwh" path="res://assets/fonts/grimorio_5x8_primigenio_ojos_bold.ttf" id="3_wjk4u"]
 [ext_resource type="Texture2D" uid="uid://f21yrhi0fy3y" path="res://assets/images/ui/carousel_arrow_large_left.png" id="5_4st4y"]
 [ext_resource type="Texture2D" uid="uid://ndj6ag2ef47e" path="res://assets/images/ui/carousel_arrow_large_right.png" id="6_wxypb"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0mjcg"]
-content_margin_left = 1.0
-content_margin_right = 1.0
-bg_color = Color(0.08627451, 0.09411765, 0.10980392, 0.44313726)
-anti_aliasing = false
 
 [node name="InventoryPanel" type="VBoxContainer" unique_id=1624290545]
 script = ExtResource("1_avmd0")
@@ -48,8 +41,7 @@ offset_right = -1.0
 offset_bottom = -1.0
 grow_horizontal = 0
 grow_vertical = 0
-theme_override_fonts/font = ExtResource("3_wjk4u")
-theme_override_styles/normal = SubResource("StyleBoxFlat_0mjcg")
+theme_type_variation = &"AmountLabel"
 text = "0"
 horizontal_alignment = 2
 vertical_alignment = 1

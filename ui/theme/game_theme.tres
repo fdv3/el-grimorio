@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://coe60tqvs0e7j" path="res://assets/images/ui/action_frame.png" id="1_h7gvb"]
 [ext_resource type="Texture2D" uid="uid://tj3ue1c5k8yk" path="res://assets/images/ui/compass_frame.png" id="1_tgo0r"]
 [ext_resource type="FontFile" uid="uid://britoutco7tyt" path="res://assets/fonts/grimorio_5x8_primigenio_ojos.ttf" id="1_v71op"]
+[ext_resource type="FontFile" uid="uid://clmebsjxgiwh" path="res://assets/fonts/grimorio_5x8_primigenio_ojos_bold.ttf" id="2_xyriv"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cv8gu"]
 
@@ -18,6 +19,12 @@ texture_margin_left = 8.0
 texture_margin_top = 8.0
 texture_margin_right = 8.0
 texture_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v4iik"]
+content_margin_left = 1.0
+content_margin_right = 1.0
+bg_color = Color(0.08627451, 0.09411765, 0.10980392, 0.44313726)
+anti_aliasing = false
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ir1o2"]
 content_margin_left = 1.0
@@ -77,6 +84,9 @@ ActionButton/styles/normal = SubResource("StyleBoxEmpty_cv8gu")
 ActionButton/styles/pressed = SubResource("StyleBoxEmpty_cv8gu")
 ActionFrame/base_type = &"PanelContainer"
 ActionFrame/styles/panel = SubResource("StyleBoxTexture_lu6cq")
+AmountLabel/base_type = &"Label"
+AmountLabel/fonts/font = ExtResource("2_xyriv")
+AmountLabel/styles/normal = SubResource("StyleBoxFlat_v4iik")
 Button/colors/font_color = Color(0.6039216, 0.627451, 0.6666667, 1)
 Button/colors/font_disabled_color = Color(0.3529412, 0.37254903, 0.40784314, 1)
 Button/colors/font_focus_color = Color(0.6039216, 0.627451, 0.6666667, 1)
