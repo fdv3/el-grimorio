@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://c7q7dx3bwuve5" path="res://assets/images/ui/item_slot.png" id="1_4ghru"]
 [ext_resource type="Texture2D" uid="uid://dc0g33rsu4c6g" path="res://assets/images/ui/inventory_slot.png" id="1_dtkdr"]
+[ext_resource type="Texture2D" uid="uid://tj3ue1c5k8yk" path="res://assets/images/ui/compass_frame.png" id="1_tgo0r"]
 [ext_resource type="FontFile" uid="uid://britoutco7tyt" path="res://assets/fonts/grimorio_5x8_primigenio_ojos.ttf" id="1_v71op"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ir1o2"]
@@ -15,6 +16,19 @@ anti_aliasing = false
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_38bk2"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wjk4u"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dtkdr"]
+content_margin_left = 2.0
+content_margin_top = 2.0
+content_margin_right = 2.0
+content_margin_bottom = 2.0
+texture = ExtResource("1_tgo0r")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4st4y"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_grrlh"]
 content_margin_left = 1.0
@@ -66,6 +80,21 @@ CarouselArrow/styles/hover = SubResource("StyleBoxEmpty_wjk4u")
 CarouselArrow/styles/hover_pressed = SubResource("StyleBoxEmpty_wjk4u")
 CarouselArrow/styles/normal = SubResource("StyleBoxEmpty_wjk4u")
 CarouselArrow/styles/pressed = SubResource("StyleBoxEmpty_wjk4u")
+CompassFrame/base_type = &"PanelContainer"
+CompassFrame/styles/panel = SubResource("StyleBoxTexture_dtkdr")
+CompassPoint/base_type = &"Button"
+CompassPoint/colors/icon_disabled_color = Color(1, 1, 1, 0)
+CompassPoint/colors/icon_focus_color = Color(1, 1, 1, 0)
+CompassPoint/colors/icon_hover_color = Color(0.9019608, 0.7019608, 0.34901962, 1)
+CompassPoint/colors/icon_hover_pressed_color = Color(0.9019608, 0.7019608, 0.34901962, 1)
+CompassPoint/colors/icon_normal_color = Color(1, 1, 1, 0)
+CompassPoint/colors/icon_pressed_color = Color(0.72156864, 0.56078434, 0.2784314, 1)
+CompassPoint/styles/disabled = SubResource("StyleBoxEmpty_4st4y")
+CompassPoint/styles/focus = SubResource("StyleBoxEmpty_4st4y")
+CompassPoint/styles/hover = SubResource("StyleBoxEmpty_4st4y")
+CompassPoint/styles/hover_pressed = SubResource("StyleBoxEmpty_4st4y")
+CompassPoint/styles/normal = SubResource("StyleBoxEmpty_4st4y")
+CompassPoint/styles/pressed = SubResource("StyleBoxEmpty_4st4y")
 GridContainer/constants/h_separation = 3
 GridContainer/constants/v_separation = 3
 HBoxContainer/constants/separation = 2

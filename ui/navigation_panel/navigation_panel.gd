@@ -4,8 +4,8 @@ extends Control
 signal action_selected(action_id: String)
 signal go_back_pressed
 
-@onready var go_to_button: Button = $GoToButton
-@onready var go_back_button: Button = $GoBackButton
+@onready var go_to_button: Button = %GoToButton
+@onready var go_back_button: Button = %GoBackButton
 
 func _ready() -> void:
   go_to_button.pressed.connect(_on_go_to_button_pressed)

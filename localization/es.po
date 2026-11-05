@@ -38,9 +38,6 @@ msgstr "Hablar con"
 msgid "Go to"
 msgstr "Ir a"
 
-msgid "Back"
-msgstr "Volver"
-
 msgid "Use {item} with"
 msgstr "Usar {item} con"
 

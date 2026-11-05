@@ -14,7 +14,6 @@ bg_color = Color(0.08627451, 0.09411765, 0.10980392, 0.44313726)
 anti_aliasing = false
 
 [node name="InventoryPanel" type="VBoxContainer" unique_id=1624290545]
-size_flags_horizontal = 3
 script = ExtResource("1_avmd0")
 
 [node name="InventoryLabel" type="Label" parent="." unique_id=1112996473]
