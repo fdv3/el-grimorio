@@ -41,6 +41,12 @@ msgstr "Ir a"
 msgid "Back"
 msgstr "Volver"
 
+msgid "Use {item} with"
+msgstr "Usar {item} con"
+
+msgid "Use {item} with {object}"
+msgstr "Usar {item} con {object}"
+
 
 # ====================
 # ACTION DEFAULT TEXTS
@@ -78,6 +84,9 @@ msgstr "No puedes ir allí."
 
 msgid "You cannot go back."
 msgstr "No puedes volver."
+
+msgid "Nothing happens."
+msgstr "No ocurre nada."
 
 
 # ==

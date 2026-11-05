@@ -3,6 +3,8 @@ extends HBoxContainer
 ## Row of item slots that scrolls one slot at a time.
 
 signal item_selected(item: Item)
+## Emitted with null when the mouse leaves a slot or the slot is empty.
+signal item_hovered(item: Item)
 
 ## Assigned in the Inspector instead of preload() so the reference survives when moving files.
 @export var slot_scene: PackedScene
@@ -27,6 +29,8 @@ func _ready() -> void:
     slot.custom_minimum_size = slot_minimum_size
     slot.theme_type_variation = slot_theme_type_variation
     slot.slot_selected.connect(_on_slot_selected)
+    slot.mouse_entered.connect(_on_slot_mouse_entered.bind(slot))
+    slot.mouse_exited.connect(_on_slot_mouse_exited)
     slot_container.add_child(slot)
     _slots.append(slot)
   _refresh()
@@ -56,3 +60,9 @@ func _on_next_button_pressed() -> void:
 func _on_slot_selected(slot: ItemSlot) -> void:
   if slot.item != null:
     item_selected.emit(slot.item)
+
+func _on_slot_mouse_entered(slot: ItemSlot) -> void:
+  item_hovered.emit(slot.item)
+
+func _on_slot_mouse_exited() -> void:
+  item_hovered.emit(null)

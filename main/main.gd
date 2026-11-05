@@ -13,12 +13,13 @@ func _ready() -> void:
   # Connect systems
   action_bar.action_selected.connect(action_manager.select_action)
   action_bar.go_back_requested.connect(_on_go_back_requested)
+  action_bar.hovered_item_changed.connect(action_manager.set_hovered_item)
+  action_bar.item_clicked.connect(action_manager.execute_action_on_item)
   interaction_manager.hovered_object_changed.connect(action_manager.set_hovered_object)
   interaction_manager.object_clicked.connect(action_manager.execute_action)
+  interaction_manager.background_clicked.connect(action_manager.cancel_action)
   action_manager.message_display_requested.connect(action_bar.show_message)
   action_manager.navigation_requested.connect(navigation_manager.change_view)
-  interaction_manager.background_clicked.connect(action_manager.cancel_action)
 
 func _on_go_back_requested() -> void:
-  action_manager.cancel_action()
-  action_bar.show_message(navigation_manager.go_back())
+  action_manager.show_result(navigation_manager.go_back())

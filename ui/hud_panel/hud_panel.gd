@@ -1,6 +1,9 @@
 class_name HUDPanel
 extends VBoxContainer
 
+signal spell_selected(spell: Spell)
+signal spell_hovered(spell: Spell)
+
 @onready var essence_amount: Label = $Essence/Amount
 @onready var humanity_amount: Label = $Humanity/Header/Amount
 @onready var humanity_progress_bar: TextureProgressBar = $Humanity/ProgressBar
@@ -11,12 +14,13 @@ var _player_character: PlayerCharacter
 func _ready() -> void:
   humanity_progress_bar.max_value = GameConstants.MAX_HUMANITY
   spell_carousel.item_selected.connect(_on_spell_selected)
+  spell_carousel.item_hovered.connect(_on_spell_hovered)
 
 func _on_spell_selected(item: Item) -> void:
-  if _player_character == null:
-    push_warning("HUDPanel: player character is not assigned.")
-    return
-  _player_character.selected_spell = item as Spell
+  spell_selected.emit(item as Spell)
+
+func _on_spell_hovered(item: Item) -> void:
+  spell_hovered.emit(item as Spell)
 
 func _refresh_spell_view() -> void:
   if _player_character == null:

@@ -1,6 +1,6 @@
 class_name ActionManager
 extends Node
-## Applies the player's selected action to interactive objects.
+## Applies the player's selected action to interactive objects and to the items and spells of the action bar.
 ## It does not reference other systems: it is driven by its public methods and reports through signals.
 
 ## [param message] is already translated.
@@ -8,27 +8,65 @@ signal message_display_requested(message: String)
 signal navigation_requested(destination_view: Node2D)
 
 var _selected_action: String = ""
+## Item waiting for its target after "Use X with".
+var _selected_item: Item = null
 var _hovered_object: InteractiveObject = null
+## Separate from _hovered_object because the scene and the action bar report the mouse independently,
+## in no guaranteed order: with a single variable, the scene's exit could erase the bar's enter.
+var _hovered_item: Item = null
+## True while the bar shows the result of an action instead of the context message.
+var _showing_result: bool = false
 
 func select_action(action_id: String) -> void:
   _selected_action = action_id
+  _selected_item = null
+  _showing_result = false
   message_display_requested.emit(_build_context_message())
 
 func cancel_action() -> void:
-  _selected_action = ""
+  _clear_selection()
+  _showing_result = false
   message_display_requested.emit(_build_context_message())
 
 func set_hovered_object(object: InteractiveObject) -> void:
+  if object == _hovered_object:
+    return
   _hovered_object = object
+  _refresh_hover_message(object != null)
+
+func set_hovered_item(item: Item) -> void:
+  if item == _hovered_item:
+    return
+  _hovered_item = item
+  _refresh_hover_message(item != null)
+
+## A result stays when the mouse leaves something and is replaced when it enters something else.
+func _refresh_hover_message(entered: bool) -> void:
+  if _showing_result and not entered:
+    return
+  _showing_result = false
   message_display_requested.emit(_build_context_message())
 
 func _build_context_message() -> String:
+  var hovered_name: String = ""
+  # An item in the action bar takes priority over the object in the scene.
+  # Action Go to only names objects that lead somewhere, so never items.
+  # The selected item is never its own target ("Use X with X").
+  if _hovered_item != null:
+    if _selected_action != GameConstants.ACTION_GO_TO and _hovered_item != _selected_item:
+      hovered_name = tr(_hovered_item.item_name)
+  elif _hovered_object != null and (_selected_action != GameConstants.ACTION_GO_TO or _hovered_object.is_navigable):
+    hovered_name = tr(_hovered_object.object_name)
+  if _selected_item != null:
+    var item_name: String = tr(_selected_item.item_name)
+    if hovered_name.is_empty():
+      return tr("Use {item} with").format({"item": item_name})
+    return tr("Use {item} with {object}").format({"item": item_name, "object": hovered_name})
   var parts: PackedStringArray = PackedStringArray()
   if not _selected_action.is_empty():
     parts.append(tr(GameConstants.ACTION_NAMES.get(_selected_action, "")))
-  # Action Go to only names objects that lead somewhere.
-  if _hovered_object != null and (_selected_action != GameConstants.ACTION_GO_TO or _hovered_object.is_navigable):
-    parts.append(tr(_hovered_object.object_name))
+  if not hovered_name.is_empty():
+    parts.append(hovered_name)
   return " ".join(parts)
 
 func execute_action(object: InteractiveObject) -> void:
@@ -42,7 +80,8 @@ func execute_action(object: InteractiveObject) -> void:
     GameConstants.ACTION_EXAMINE:
       message = object.examine()
     GameConstants.ACTION_USE:
-      message = object.use()
+      # Placeholder until step 3, where the object decides how it reacts to the item.
+      message = tr("Nothing happens.") if _selected_item != null else object.use()
     GameConstants.ACTION_TAKE:
       message = object.take()
     GameConstants.ACTION_OPEN:
@@ -65,5 +104,40 @@ func execute_action(object: InteractiveObject) -> void:
         message = tr("You cannot go there.")
       else:
         navigation_requested.emit(object.destination_view)
-  _selected_action = ""
+  show_result(message)
+
+func execute_action_on_item(item: Item) -> void:
+  if item == null:
+    push_warning("ActionManager.execute_action_on_item() called without an item.")
+    return
+  if _selected_action.is_empty():
+    return
+  if _selected_item != null:
+    if item == _selected_item:
+      return
+    show_result(tr("Nothing happens."))
+    return
+  match _selected_action:
+    GameConstants.ACTION_EXAMINE:
+      show_result(tr(item.description))
+    GameConstants.ACTION_USE:
+      if item.needs_target:
+        _selected_item = item
+        message_display_requested.emit(_build_context_message())
+      else:
+        show_result(tr("Nothing happens."))
+    GameConstants.ACTION_GO_TO:
+      return
+    _:
+      show_result(tr("You cannot do that with this object."))
+
+## Clears the selected action and shows [param message] until the mouse enters something else.
+## An empty message just clears the bar.
+func show_result(message: String) -> void:
+  _clear_selection()
+  _showing_result = not message.is_empty()
   message_display_requested.emit(message)
+
+func _clear_selection() -> void:
+  _selected_action = ""
+  _selected_item = null
