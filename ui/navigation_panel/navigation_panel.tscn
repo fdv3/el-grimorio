@@ -11,29 +11,17 @@ region = Rect2(0, 0, 67, 28)
 atlas = ExtResource("2_lke5p")
 region = Rect2(0, 39, 67, 28)
 
-[node name="NavigationPanel" type="Control" unique_id=1050407421]
-custom_minimum_size = Vector2(71, 0)
-layout_mode = 3
-anchors_preset = 0
+[node name="NavigationPanel" type="PanelContainer" unique_id=1050407421]
+size_flags_vertical = 4
+theme_type_variation = &"CompassFrame"
 script = ExtResource("1_wybdd")
 
-[node name="CompassCenter" type="CenterContainer" parent="." unique_id=1365206167]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="CompassFrame" type="PanelContainer" parent="CompassCenter" unique_id=507199125]
-layout_mode = 2
-theme_type_variation = &"CompassFrame"
-
-[node name="Compass" type="TextureRect" parent="CompassCenter/CompassFrame" unique_id=77527624]
+[node name="Compass" type="TextureRect" parent="." unique_id=77527624]
 layout_mode = 2
 texture = ExtResource("2_lke5p")
+stretch_mode = 2
 
-[node name="GoToButton" type="Button" parent="CompassCenter/CompassFrame/Compass" unique_id=233400663]
+[node name="GoToButton" type="Button" parent="Compass" unique_id=233400663]
 unique_name_in_owner = true
 layout_mode = 1
 offset_right = 67.0
@@ -41,7 +29,7 @@ offset_bottom = 28.0
 theme_type_variation = &"CompassPoint"
 icon = SubResource("AtlasTexture_lke5p")
 
-[node name="GoBackButton" type="Button" parent="CompassCenter/CompassFrame/Compass" unique_id=832452091]
+[node name="GoBackButton" type="Button" parent="Compass" unique_id=832452091]
 unique_name_in_owner = true
 layout_mode = 1
 offset_top = 39.0

@@ -1,5 +1,5 @@
 class_name NavigationPanel
-extends Control
+extends PanelContainer
 
 signal action_selected(action_id: String)
 signal go_back_pressed

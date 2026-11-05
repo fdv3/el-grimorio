@@ -1,5 +1,5 @@
 class_name ActionPanel
-extends Control
+extends PanelContainer
 
 signal action_selected(action_id: String)
 
