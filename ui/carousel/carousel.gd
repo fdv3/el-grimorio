@@ -10,8 +10,6 @@ signal item_hovered(item: Item)
 @export var slot_scene: PackedScene
 @export var visible_slot_count: int = 5
 @export var slot_minimum_size: Vector2 = Vector2.ZERO
-## Theme type variation applied to the slots, so each carousel can frame them differently.
-@export var slot_theme_type_variation: StringName = &"ItemSlot"
 ## Arrow icons, so each carousel can match the size of its slot frame.
 @export var previous_icon: Texture2D
 @export var next_icon: Texture2D
@@ -32,7 +30,6 @@ func _ready() -> void:
   for i in range(visible_slot_count):
     var slot: ItemSlot = slot_scene.instantiate()
     slot.custom_minimum_size = slot_minimum_size
-    slot.theme_type_variation = slot_theme_type_variation
     slot.slot_selected.connect(_on_slot_selected)
     slot.mouse_entered.connect(_on_slot_mouse_entered.bind(slot))
     slot.mouse_exited.connect(_on_slot_mouse_exited)

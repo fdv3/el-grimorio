@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://culn206x7f4mt"]
 
 [ext_resource type="Script" uid="uid://bwu7nhvokykaf" path="res://main/main.gd" id="1_hyk8p"]
+[ext_resource type="Texture2D" uid="uid://xf65me5iyu08" path="res://assets/images/ui/bar_wall.png" id="2_0i4oc"]
 [ext_resource type="PackedScene" uid="uid://dc5mr1ypo4w4s" path="res://ui/action_bar/action_bar.tscn" id="3_6q06x"]
 [ext_resource type="Script" uid="uid://c57b7ld1sqe67" path="res://interaction/interaction_manager.gd" id="3_k2fmo"]
 [ext_resource type="PackedScene" uid="uid://brbxl78k60ipk" path="res://locations/prison_cell/prison_cell.tscn" id="3_l3cfh"]
@@ -25,7 +26,7 @@ offset_bottom = 104.0
 mouse_filter = 2
 color = Color(0.1254902, 0.14117648, 0.16862746, 1)
 
-[node name="BarBackdrop" type="ColorRect" parent="UI" unique_id=1382723674]
+[node name="BarBackdrop" type="TextureRect" parent="UI" unique_id=1462252618]
 anchors_preset = -1
 anchor_top = 0.5
 anchor_right = 1.0
@@ -33,7 +34,9 @@ anchor_bottom = 0.5
 offset_top = 104.0
 offset_bottom = 180.0
 mouse_filter = 2
-color = Color(0.1882353, 0.20392157, 0.23137255, 1)
+texture = ExtResource("2_0i4oc")
+expand_mode = 1
+stretch_mode = 1
 
 [node name="Frame" type="Control" parent="UI" unique_id=1617380349]
 layout_mode = 3

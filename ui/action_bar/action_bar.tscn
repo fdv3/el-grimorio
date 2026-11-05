@@ -10,11 +10,12 @@
 bg_color = Color(0.1254902, 0.14117648, 0.16862746, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dxf4g"]
-content_margin_left = 2.0
-content_margin_top = 2.0
-content_margin_right = 2.0
-content_margin_bottom = 2.0
+content_margin_left = 1.0
+content_margin_top = 1.0
+content_margin_right = 1.0
+content_margin_bottom = 1.0
 bg_color = Color(0.1882353, 0.20392157, 0.23137255, 1)
+draw_center = false
 
 [node name="ActionBar" type="Control" unique_id=438013448]
 layout_mode = 3
@@ -60,7 +61,7 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_dxf4g")
 
 [node name="BottomPanel" type="HBoxContainer" parent="Layout/BottomBar" unique_id=1912188551]
 layout_mode = 2
-theme_override_constants/separation = 5
+theme_override_constants/separation = 1
 alignment = 1
 
 [node name="NavigationPanel" parent="Layout/BottomBar/BottomPanel" unique_id=1050407421 instance=ExtResource("2_yuk8s")]

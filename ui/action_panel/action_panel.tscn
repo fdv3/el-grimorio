@@ -1,21 +1,14 @@
 [gd_scene format=3 uid="uid://cp2xwgrc63csl"]
 
 [ext_resource type="Script" uid="uid://cwmbcm2pi13b4" path="res://ui/action_panel/action_panel.gd" id="1_wdgqk"]
-[ext_resource type="Texture2D" uid="uid://bu3cruwsl5ssw" path="res://assets/images/ui/action_wall.png" id="2_6xjqu"]
 
 [node name="ActionPanel" type="PanelContainer" unique_id=512297842]
-size_flags_vertical = 4
-theme_type_variation = &"ActionFrame"
+theme_type_variation = &"PanelFrame"
 script = ExtResource("1_wdgqk")
-
-[node name="Wall" type="TextureRect" parent="." unique_id=2086011493]
-layout_mode = 2
-mouse_filter = 2
-texture = ExtResource("2_6xjqu")
-stretch_mode = 2
 
 [node name="ActionGrid" type="GridContainer" parent="." unique_id=1965233528]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 67)
 layout_mode = 2
 theme_override_constants/h_separation = 0
 theme_override_constants/v_separation = 0

@@ -5,9 +5,8 @@
 [ext_resource type="PackedScene" uid="uid://cjux4cptspopb" path="res://ui/carousel/carousel.tscn" id="3_dveo2"]
 
 [node name="HUDPanel" type="PanelContainer" unique_id=1732592233]
-custom_minimum_size = Vector2(0, 71)
-size_flags_vertical = 4
-theme_type_variation = &"HUDFrame"
+size_flags_horizontal = 3
+theme_type_variation = &"PanelFrame"
 script = ExtResource("1_bo48s")
 
 [node name="HUDBox" type="VBoxContainer" parent="." unique_id=1371484452]

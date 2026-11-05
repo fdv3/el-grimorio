@@ -12,12 +12,13 @@ atlas = ExtResource("2_lke5p")
 region = Rect2(0, 39, 67, 28)
 
 [node name="NavigationPanel" type="PanelContainer" unique_id=1050407421]
-size_flags_vertical = 4
-theme_type_variation = &"CompassFrame"
+theme_type_variation = &"PanelFrame"
 script = ExtResource("1_wybdd")
 
 [node name="Compass" type="TextureRect" parent="." unique_id=77527624]
 layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
 texture = ExtResource("2_lke5p")
 stretch_mode = 2
 

@@ -1,26 +1,11 @@
 [gd_resource type="Theme" format=3 uid="uid://c8wo375hv30er"]
 
 [ext_resource type="Texture2D" uid="uid://c7q7dx3bwuve5" path="res://assets/images/ui/item_slot.png" id="1_4ghru"]
-[ext_resource type="Texture2D" uid="uid://dc0g33rsu4c6g" path="res://assets/images/ui/inventory_slot.png" id="1_dtkdr"]
-[ext_resource type="Texture2D" uid="uid://coe60tqvs0e7j" path="res://assets/images/ui/action_frame.png" id="1_h7gvb"]
-[ext_resource type="Texture2D" uid="uid://tj3ue1c5k8yk" path="res://assets/images/ui/compass_frame.png" id="1_tgo0r"]
 [ext_resource type="FontFile" uid="uid://britoutco7tyt" path="res://assets/fonts/grimorio_5x8_primigenio_ojos.ttf" id="1_v71op"]
 [ext_resource type="FontFile" uid="uid://clmebsjxgiwh" path="res://assets/fonts/grimorio_5x8_primigenio_ojos_bold.ttf" id="2_xyriv"]
-[ext_resource type="Texture2D" uid="uid://ci6ggw8jjf63q" path="res://assets/images/ui/hud_frame.png" id="4_v4iik"]
-[ext_resource type="Texture2D" uid="uid://b7sihyjwkcm08" path="res://assets/images/ui/inventory_frame.png" id="7_ct6ne"]
+[ext_resource type="Texture2D" uid="uid://dike2g540acxv" path="res://assets/images/ui/panel_frame.png" id="3_tgo0r"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cv8gu"]
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_lu6cq"]
-content_margin_left = 2.0
-content_margin_top = 2.0
-content_margin_right = 2.0
-content_margin_bottom = 2.0
-texture = ExtResource("1_h7gvb")
-texture_margin_left = 8.0
-texture_margin_top = 8.0
-texture_margin_right = 8.0
-texture_margin_bottom = 8.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v4iik"]
 content_margin_left = 1.0
@@ -40,53 +25,7 @@ anti_aliasing = false
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wjk4u"]
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dtkdr"]
-content_margin_left = 2.0
-content_margin_top = 2.0
-content_margin_right = 2.0
-content_margin_bottom = 2.0
-texture = ExtResource("1_tgo0r")
-texture_margin_left = 8.0
-texture_margin_top = 8.0
-texture_margin_right = 8.0
-texture_margin_bottom = 8.0
-
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4st4y"]
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dveo2"]
-content_margin_left = 4.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
-texture = ExtResource("4_v4iik")
-texture_margin_left = 8.0
-texture_margin_top = 8.0
-texture_margin_right = 8.0
-texture_margin_bottom = 8.0
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_lma5b"]
-content_margin_left = 2.0
-content_margin_top = 2.0
-content_margin_right = 2.0
-content_margin_bottom = 2.0
-texture = ExtResource("7_ct6ne")
-texture_margin_left = 8.0
-texture_margin_top = 8.0
-texture_margin_right = 8.0
-texture_margin_bottom = 8.0
-axis_stretch_horizontal = 1
-axis_stretch_vertical = 1
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_grrlh"]
-content_margin_left = 1.0
-content_margin_top = 1.0
-content_margin_right = 1.0
-content_margin_bottom = 1.0
-texture = ExtResource("1_dtkdr")
-texture_margin_left = 8.0
-texture_margin_top = 8.0
-texture_margin_right = 8.0
-texture_margin_bottom = 8.0
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1yigi"]
 content_margin_left = 1.0
@@ -99,6 +38,17 @@ texture_margin_top = 3.0
 texture_margin_right = 3.0
 texture_margin_bottom = 3.0
 
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dtkdr"]
+content_margin_left = 3.0
+content_margin_top = 3.0
+content_margin_right = 3.0
+content_margin_bottom = 3.0
+texture = ExtResource("3_tgo0r")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
+
 [resource]
 default_font = ExtResource("1_v71op")
 default_font_size = 12
@@ -108,8 +58,6 @@ ActionButton/styles/hover = SubResource("StyleBoxEmpty_cv8gu")
 ActionButton/styles/hover_pressed = SubResource("StyleBoxEmpty_cv8gu")
 ActionButton/styles/normal = SubResource("StyleBoxEmpty_cv8gu")
 ActionButton/styles/pressed = SubResource("StyleBoxEmpty_cv8gu")
-ActionFrame/base_type = &"PanelContainer"
-ActionFrame/styles/panel = SubResource("StyleBoxTexture_lu6cq")
 AmountLabel/base_type = &"Label"
 AmountLabel/fonts/font = ExtResource("2_xyriv")
 AmountLabel/styles/normal = SubResource("StyleBoxFlat_v4iik")
@@ -138,8 +86,6 @@ CarouselArrow/styles/hover = SubResource("StyleBoxEmpty_wjk4u")
 CarouselArrow/styles/hover_pressed = SubResource("StyleBoxEmpty_wjk4u")
 CarouselArrow/styles/normal = SubResource("StyleBoxEmpty_wjk4u")
 CarouselArrow/styles/pressed = SubResource("StyleBoxEmpty_wjk4u")
-CompassFrame/base_type = &"PanelContainer"
-CompassFrame/styles/panel = SubResource("StyleBoxTexture_dtkdr")
 CompassPoint/base_type = &"Button"
 CompassPoint/colors/icon_disabled_color = Color(1, 1, 1, 0)
 CompassPoint/colors/icon_focus_color = Color(1, 1, 1, 0)
@@ -156,16 +102,6 @@ CompassPoint/styles/pressed = SubResource("StyleBoxEmpty_4st4y")
 GridContainer/constants/h_separation = 3
 GridContainer/constants/v_separation = 3
 HBoxContainer/constants/separation = 2
-HUDFrame/base_type = &"PanelContainer"
-HUDFrame/styles/panel = SubResource("StyleBoxTexture_dveo2")
-InventoryFrame/base_type = &"PanelContainer"
-InventoryFrame/styles/panel = SubResource("StyleBoxTexture_lma5b")
-InventorySlot/base_type = &"ItemSlot"
-InventorySlot/styles/disabled = SubResource("StyleBoxTexture_grrlh")
-InventorySlot/styles/hover = SubResource("StyleBoxTexture_grrlh")
-InventorySlot/styles/hover_pressed = SubResource("StyleBoxTexture_grrlh")
-InventorySlot/styles/normal = SubResource("StyleBoxTexture_grrlh")
-InventorySlot/styles/pressed = SubResource("StyleBoxTexture_grrlh")
 ItemSlot/base_type = &"Button"
 ItemSlot/colors/font_color = Color(0.6039216, 0.627451, 0.6666667, 1)
 ItemSlot/colors/font_focus_color = Color(0.6039216, 0.627451, 0.6666667, 1)
@@ -177,5 +113,7 @@ ItemSlot/styles/hover = SubResource("StyleBoxTexture_1yigi")
 ItemSlot/styles/hover_pressed = SubResource("StyleBoxTexture_1yigi")
 ItemSlot/styles/normal = SubResource("StyleBoxTexture_1yigi")
 ItemSlot/styles/pressed = SubResource("StyleBoxTexture_1yigi")
+PanelFrame/base_type = &"PanelContainer"
+PanelFrame/styles/panel = SubResource("StyleBoxTexture_dtkdr")
 RichTextLabel/colors/default_color = Color(0.8784314, 0.8784314, 0.8784314, 1)
 VBoxContainer/constants/separation = 2

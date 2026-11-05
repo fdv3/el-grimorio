@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dc0g33rsu4c6g"
-path="res://.godot/imported/inventory_slot.png-9badeb33d031acdb0604f2b815cd5682.ctex"
+uid="uid://xf65me5iyu08"
+path="res://.godot/imported/bar_wall.png-94914db7a162dd9b0bdcb48b517e2f04.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/images/ui/inventory_slot.png"
-dest_files=["res://.godot/imported/inventory_slot.png-9badeb33d031acdb0604f2b815cd5682.ctex"]
+source_file="res://assets/images/ui/bar_wall.png"
+dest_files=["res://.godot/imported/bar_wall.png-94914db7a162dd9b0bdcb48b517e2f04.ctex"]
 
 [params]
 

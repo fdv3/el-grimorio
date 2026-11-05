@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://coe60tqvs0e7j"
-path="res://.godot/imported/action_frame.png-966541e55f7d71e1ed24cdba16b7f41b.ctex"
+uid="uid://dike2g540acxv"
+path="res://.godot/imported/panel_frame.png-dd75372514eb9767925cd2557fc994ce.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/images/ui/action_frame.png"
-dest_files=["res://.godot/imported/action_frame.png-966541e55f7d71e1ed24cdba16b7f41b.ctex"]
+source_file="res://assets/images/ui/panel_frame.png"
+dest_files=["res://.godot/imported/panel_frame.png-dd75372514eb9767925cd2557fc994ce.ctex"]
 
 [params]
 
