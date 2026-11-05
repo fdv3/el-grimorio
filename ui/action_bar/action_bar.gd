@@ -7,7 +7,12 @@ signal go_back_requested
 signal item_clicked(item: Item)
 signal hovered_item_changed(item: Item)
 
-@onready var message_label: Label = %MessageLabel
+## Colors of the names in the message bar. Messages mark names with [object], [item] and [spell].
+@export var object_name_color: Color = Color("a9c8ec")
+@export var item_name_color: Color = Color("b4e3b4")
+@export var spell_name_color: Color = Color("f2b0b0")
+
+@onready var message_label: RichTextLabel = %MessageLabel
 @onready var navigation_panel: NavigationPanel = %NavigationPanel
 @onready var action_panel: ActionPanel = %ActionPanel
 @onready var inventory_panel: InventoryPanel = %InventoryPanel
@@ -43,7 +48,18 @@ func _on_go_back_pressed() -> void:
   go_back_requested.emit()
 
 func show_message(message: String) -> void:
-  message_label.text = message
+  message_label.text = _color_names(message)
+
+func _color_names(message: String) -> String:
+  var colors: Dictionary[String, Color] = {
+    GameConstants.NAME_TAG_OBJECT: object_name_color,
+    GameConstants.NAME_TAG_ITEM: item_name_color,
+    GameConstants.NAME_TAG_SPELL: spell_name_color,
+  }
+  for tag in colors:
+    message = message.replace("[%s]" % tag, "[color=#%s]" % colors[tag].to_html(false))
+    message = message.replace("[/%s]" % tag, "[/color]")
+  return message
 
 func set_player_character(new_player: PlayerCharacter) -> void:
   if _player_character == new_player:

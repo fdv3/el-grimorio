@@ -86,4 +86,5 @@ ItemSlot/styles/hover = SubResource("StyleBoxTexture_1yigi")
 ItemSlot/styles/hover_pressed = SubResource("StyleBoxTexture_1yigi")
 ItemSlot/styles/normal = SubResource("StyleBoxTexture_1yigi")
 ItemSlot/styles/pressed = SubResource("StyleBoxTexture_1yigi")
+RichTextLabel/colors/default_color = Color(0.8784314, 0.8784314, 0.8784314, 1)
 VBoxContainer/constants/separation = 2

@@ -24,3 +24,7 @@ const ACTION_NAMES: Dictionary[String, String] = {
   ACTION_GO_TO: "Go to"
 }
 const MAX_HUMANITY: int = 100
+## Tags that mark names in messages, so the message bar can color them by kind.
+const NAME_TAG_OBJECT: String = "object"
+const NAME_TAG_ITEM: String = "item"
+const NAME_TAG_SPELL: String = "spell"

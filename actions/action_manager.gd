@@ -3,7 +3,7 @@ extends Node
 ## Applies the player's selected action to interactive objects and to the items and spells of the action bar.
 ## It does not reference other systems: it is driven by its public methods and reports through signals.
 
-## [param message] is already translated.
+## [param message] is already translated, with names marked as [object], [item] or [spell].
 signal message_display_requested(message: String)
 signal navigation_requested(destination_view: Node2D)
 
@@ -54,11 +54,11 @@ func _build_context_message() -> String:
   # The selected item is never its own target ("Use X with X").
   if _hovered_item != null:
     if _selected_action != GameConstants.ACTION_GO_TO and _hovered_item != _selected_item:
-      hovered_name = tr(_hovered_item.item_name)
+      hovered_name = _mark_item_name(_hovered_item)
   elif _hovered_object != null and (_selected_action != GameConstants.ACTION_GO_TO or _hovered_object.is_navigable):
-    hovered_name = tr(_hovered_object.object_name)
+    hovered_name = _mark_object_name(_hovered_object)
   if _selected_item != null:
-    var item_name: String = tr(_selected_item.item_name)
+    var item_name: String = _mark_item_name(_selected_item)
     if hovered_name.is_empty():
       return tr("Use {item} with").format({"item": item_name})
     return tr("Use {item} with {object}").format({"item": item_name, "object": hovered_name})
@@ -141,3 +141,11 @@ func show_result(message: String) -> void:
 func _clear_selection() -> void:
   _selected_action = ""
   _selected_item = null
+
+func _mark_object_name(object: InteractiveObject) -> String:
+  var tag: String = GameConstants.NAME_TAG_OBJECT
+  return "[%s]%s[/%s]" % [tag, tr(object.object_name), tag]
+
+func _mark_item_name(item: Item) -> String:
+  var tag: String = GameConstants.NAME_TAG_SPELL if item is Spell else GameConstants.NAME_TAG_ITEM
+  return "[%s]%s[/%s]" % [tag, tr(item.item_name), tag]
