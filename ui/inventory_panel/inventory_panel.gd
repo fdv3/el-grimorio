@@ -1,11 +1,11 @@
 class_name InventoryPanel
-extends VBoxContainer
+extends PanelContainer
 
 signal item_selected(item: InventoryItem)
 signal item_hovered(item: InventoryItem)
 
-@onready var money_amount: Label = $InventoryContent/MoneySlot/Amount
-@onready var item_carousel: Carousel = $InventoryContent/ItemCarousel
+@onready var money_amount: Label = %InventoryContent/MoneySlot/Amount
+@onready var item_carousel: Carousel = %InventoryContent/ItemCarousel
 
 var _player_character: PlayerCharacter
 

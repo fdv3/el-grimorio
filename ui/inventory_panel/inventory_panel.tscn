@@ -6,22 +6,29 @@
 [ext_resource type="Texture2D" uid="uid://f21yrhi0fy3y" path="res://assets/images/ui/carousel_arrow_large_left.png" id="5_4st4y"]
 [ext_resource type="Texture2D" uid="uid://ndj6ag2ef47e" path="res://assets/images/ui/carousel_arrow_large_right.png" id="6_wxypb"]
 
-[node name="InventoryPanel" type="VBoxContainer" unique_id=1624290545]
+[node name="InventoryPanel" type="PanelContainer" unique_id=1624290545]
+custom_minimum_size = Vector2(0, 71)
+size_flags_vertical = 4
+theme_type_variation = &"InventoryFrame"
 script = ExtResource("1_avmd0")
 
-[node name="InventoryLabel" type="Label" parent="." unique_id=1112996473]
+[node name="InventoryBox" type="VBoxContainer" parent="." unique_id=956799603]
+layout_mode = 2
+alignment = 1
+
+[node name="InventoryLabel" type="Label" parent="InventoryBox" unique_id=1112996473]
 auto_translate_mode = 1
 layout_mode = 2
 text = "Inventory"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="InventoryContent" type="HBoxContainer" parent="." unique_id=156163123]
+[node name="InventoryContent" type="HBoxContainer" parent="InventoryBox" unique_id=156163123]
+unique_name_in_owner = true
 layout_mode = 2
-size_flags_vertical = 3
 alignment = 1
 
-[node name="MoneySlot" type="Button" parent="InventoryContent" unique_id=77524976]
+[node name="MoneySlot" type="Button" parent="InventoryBox/InventoryContent" unique_id=77524976]
 custom_minimum_size = Vector2(34, 34)
 layout_mode = 2
 size_flags_vertical = 4
@@ -30,7 +37,7 @@ icon = ExtResource("2_0mjcg")
 icon_alignment = 1
 expand_icon = true
 
-[node name="Amount" type="Label" parent="InventoryContent/MoneySlot" unique_id=1076155669]
+[node name="Amount" type="Label" parent="InventoryBox/InventoryContent/MoneySlot" unique_id=1076155669]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 1.0
@@ -46,7 +53,7 @@ text = "0"
 horizontal_alignment = 2
 vertical_alignment = 1
 
-[node name="ItemCarousel" parent="InventoryContent" unique_id=1309025180 instance=ExtResource("3_0mjcg")]
+[node name="ItemCarousel" parent="InventoryBox/InventoryContent" unique_id=1309025180 instance=ExtResource("3_0mjcg")]
 layout_mode = 2
 slot_minimum_size = Vector2(34, 34)
 slot_theme_type_variation = &"InventorySlot"

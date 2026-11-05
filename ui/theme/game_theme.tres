@@ -7,6 +7,7 @@
 [ext_resource type="FontFile" uid="uid://britoutco7tyt" path="res://assets/fonts/grimorio_5x8_primigenio_ojos.ttf" id="1_v71op"]
 [ext_resource type="FontFile" uid="uid://clmebsjxgiwh" path="res://assets/fonts/grimorio_5x8_primigenio_ojos_bold.ttf" id="2_xyriv"]
 [ext_resource type="Texture2D" uid="uid://ci6ggw8jjf63q" path="res://assets/images/ui/hud_frame.png" id="4_v4iik"]
+[ext_resource type="Texture2D" uid="uid://b7sihyjwkcm08" path="res://assets/images/ui/inventory_frame.png" id="7_ct6ne"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cv8gu"]
 
@@ -85,6 +86,19 @@ texture_margin_top = 3.0
 texture_margin_right = 3.0
 texture_margin_bottom = 3.0
 
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_lma5b"]
+content_margin_left = 2.0
+content_margin_top = 2.0
+content_margin_right = 2.0
+content_margin_bottom = 2.0
+texture = ExtResource("7_ct6ne")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
 [resource]
 default_font = ExtResource("1_v71op")
 default_font_size = 12
@@ -161,5 +175,7 @@ ItemSlot/styles/hover = SubResource("StyleBoxTexture_1yigi")
 ItemSlot/styles/hover_pressed = SubResource("StyleBoxTexture_1yigi")
 ItemSlot/styles/normal = SubResource("StyleBoxTexture_1yigi")
 ItemSlot/styles/pressed = SubResource("StyleBoxTexture_1yigi")
+InventoryFrame/base_type = &"PanelContainer"
+InventoryFrame/styles/panel = SubResource("StyleBoxTexture_lma5b")
 RichTextLabel/colors/default_color = Color(0.8784314, 0.8784314, 0.8784314, 1)
 VBoxContainer/constants/separation = 2
