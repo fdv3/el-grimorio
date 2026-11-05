@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://tj3ue1c5k8yk" path="res://assets/images/ui/compass_frame.png" id="1_tgo0r"]
 [ext_resource type="FontFile" uid="uid://britoutco7tyt" path="res://assets/fonts/grimorio_5x8_primigenio_ojos.ttf" id="1_v71op"]
 [ext_resource type="FontFile" uid="uid://clmebsjxgiwh" path="res://assets/fonts/grimorio_5x8_primigenio_ojos_bold.ttf" id="2_xyriv"]
+[ext_resource type="Texture2D" uid="uid://ci6ggw8jjf63q" path="res://assets/images/ui/hud_frame.png" id="4_v4iik"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cv8gu"]
 
@@ -50,6 +51,17 @@ texture_margin_right = 8.0
 texture_margin_bottom = 8.0
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4st4y"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dveo2"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+texture = ExtResource("4_v4iik")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_grrlh"]
 content_margin_left = 1.0
@@ -130,6 +142,8 @@ CompassPoint/styles/pressed = SubResource("StyleBoxEmpty_4st4y")
 GridContainer/constants/h_separation = 3
 GridContainer/constants/v_separation = 3
 HBoxContainer/constants/separation = 2
+HUDFrame/base_type = &"PanelContainer"
+HUDFrame/styles/panel = SubResource("StyleBoxTexture_dveo2")
 InventorySlot/base_type = &"ItemSlot"
 InventorySlot/styles/disabled = SubResource("StyleBoxTexture_grrlh")
 InventorySlot/styles/hover = SubResource("StyleBoxTexture_grrlh")

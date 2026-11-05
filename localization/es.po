@@ -99,9 +99,6 @@ msgstr "Esencia"
 msgid "Humanity"
 msgstr "Humanidad"
 
-msgid "Spells"
-msgstr "Hechizos"
-
 
 # ======
 # SPELLS

@@ -1,13 +1,13 @@
 class_name HUDPanel
-extends VBoxContainer
+extends PanelContainer
 
 signal spell_selected(spell: Spell)
 signal spell_hovered(spell: Spell)
 
-@onready var essence_amount: Label = $Essence/Amount
-@onready var humanity_amount: Label = $Humanity/Header/Amount
-@onready var humanity_progress_bar: TextureProgressBar = $Humanity/ProgressBar
-@onready var spell_carousel: Carousel = $LearnedSpells/SpellCarousel
+@onready var essence_amount: Label = %Essence/Amount
+@onready var humanity_amount: Label = %Humanity/Header/Amount
+@onready var humanity_progress_bar: TextureProgressBar = %Humanity/ProgressBar
+@onready var spell_carousel: Carousel = %SpellCarousel
 
 var _player_character: PlayerCharacter
 
