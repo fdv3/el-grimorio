@@ -16,6 +16,7 @@ var _hovered_object: InteractiveObject = null
 var _hovered_item: Item = null
 ## True while the bar shows the result of an action instead of the context message.
 var _showing_result: bool = false
+var _player_character: PlayerCharacter = null
 
 func select_action(action_id: String) -> void:
   _selected_action = action_id
@@ -27,6 +28,9 @@ func cancel_action() -> void:
   _clear_selection()
   _showing_result = false
   message_display_requested.emit(_build_context_message())
+
+func set_player_character(player_character: PlayerCharacter) -> void:
+  _player_character = player_character
 
 func set_hovered_object(object: InteractiveObject) -> void:
   if object == _hovered_object:
@@ -80,8 +84,7 @@ func execute_action(object: InteractiveObject) -> void:
     GameConstants.ACTION_EXAMINE:
       message = object.examine()
     GameConstants.ACTION_USE:
-      # Placeholder until step 3, where the object decides how it reacts to the item.
-      message = tr("Nothing happens.") if _selected_item != null else object.use()
+      message = _use_selected_item_on(object) if _selected_item != null else object.use()
     GameConstants.ACTION_TAKE:
       message = object.take()
     GameConstants.ACTION_OPEN:
@@ -130,6 +133,18 @@ func execute_action_on_item(item: Item) -> void:
       return
     _:
       show_result(tr("You cannot do that with this object."))
+
+func _use_selected_item_on(object: InteractiveObject) -> String:
+  var rejection: String = object.get_item_rejection(_selected_item)
+  if not rejection.is_empty():
+    return rejection
+  var spell := _selected_item as Spell
+  if spell != null and not _player_character.spend_essence(spell.essence_cost):
+    return tr("You do not have enough essence.")
+  var result: String = object.receive_item(_selected_item)
+  if spell != null and spell.essence_cost > 0:
+    result += " " + tr("You have spent {cost} essence.").format({"cost": spell.essence_cost})
+  return result
 
 ## Clears the selected action and shows [param message] until the mouse enters something else.
 ## An empty message just clears the bar.

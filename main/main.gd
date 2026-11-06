@@ -10,6 +10,7 @@ extends Node2D
 func _ready() -> void:
   navigation_manager.initialize(current_location.default_view)
   action_bar.set_player_character(player_character)
+  action_manager.set_player_character(player_character)
   # Connect systems
   action_bar.action_selected.connect(action_manager.select_action)
   action_bar.go_back_requested.connect(_on_go_back_requested)

@@ -28,3 +28,4 @@ const MAX_HUMANITY: int = 100
 const NAME_TAG_OBJECT: String = "object"
 const NAME_TAG_ITEM: String = "item"
 const NAME_TAG_SPELL: String = "spell"
+const EFFECT_OPEN_LOCKS: String = "open_locks"

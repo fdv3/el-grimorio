@@ -53,3 +53,10 @@ func get_learned_spells() -> Array[Spell]:
 
 func get_learned_spell_count() -> int:
   return _learned_spells.size()
+
+## Spends [param amount] only if there is enough. Returns whether it was spent.
+func spend_essence(amount: int) -> bool:
+  if amount > essence:
+    return false
+  essence -= amount
+  return true

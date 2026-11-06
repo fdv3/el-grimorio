@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://f4scqmpwykk2" path="res://locations/location.gd" id="1_3ogqv"]
 [ext_resource type="PackedScene" uid="uid://c70q51l1xs0rq" path="res://interaction/interactive_object.tscn" id="1_qcjp4"]
+[ext_resource type="Script" uid="uid://ciqnldg225kiu" path="res://interaction/lock.gd" id="3_ksh20"]
 
 [node name="PrisonCell" type="Node2D" unique_id=63731835 node_paths=PackedStringArray("default_view")]
 script = ExtResource("1_3ogqv")
@@ -25,6 +26,9 @@ polygon = PackedVector2Array(-33, 46, 33, 46, 33, -96, -33, -96)
 
 [node name="TestLock" parent="ViewBehindBars/InteractiveObjects" unique_id=653375417 instance=ExtResource("1_qcjp4")]
 position = Vector2(343, 180.00002)
+script = ExtResource("3_ksh20")
+lock_level = 1
+is_locked = true
 object_name = "Test Lock"
 
 [node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/TestLock" index="0" unique_id=1098636323]

@@ -87,3 +87,12 @@ func _on_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> voi
 
 func is_inventory_item() -> bool:
   return inventory_icon != null
+
+## Returns why [param item] has no effect on this object, or an empty string if it has one.
+## Separate from receive_item() so the essence (in case of a spell) can be checked before the effect is applied.
+func get_item_rejection(_item: Item) -> String:
+  return tr("Nothing happens.")
+
+## Applies the effect of [param item]. Only called when get_item_rejection() returned an empty string.
+func receive_item(_item: Item) -> String:
+  return ""
