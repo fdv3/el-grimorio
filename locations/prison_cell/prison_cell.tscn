@@ -19,6 +19,7 @@ position = Vector2(326, 206)
 object_name = "Test Door"
 is_navigable = true
 destination_view = NodePath("../../../ViewBeyondBars")
+placeholder_color = Color(0.41960785, 0.2901961, 0.16862746, 1)
 
 [node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/TestDoor" index="0" unique_id=1098636323]
 position = Vector2(0, 6)
@@ -30,6 +31,7 @@ script = ExtResource("3_ksh20")
 lock_level = 1
 is_locked = true
 object_name = "Test Lock"
+placeholder_color = Color(0.7882353, 0.65882355, 0.3529412, 1)
 
 [node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/TestLock" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-12, 32, 12, 32, -4, -4.0000153)
@@ -37,6 +39,7 @@ polygon = PackedVector2Array(-12, 32, 12, 32, -4, -4.0000153)
 [node name="TestBook" parent="ViewBehindBars/InteractiveObjects" unique_id=2034199488 instance=ExtResource("1_qcjp4")]
 position = Vector2(109, 144)
 object_name = "Test Book"
+placeholder_color = Color(0.47843137, 0.16470589, 0.16470589, 1)
 
 [node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/TestBook" index="0" unique_id=1098636323]
 position = Vector2(-22, 7)
