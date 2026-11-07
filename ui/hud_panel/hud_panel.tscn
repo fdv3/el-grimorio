@@ -1,62 +1,73 @@
 [gd_scene format=3 uid="uid://d3sda16p14df6"]
 
 [ext_resource type="Script" uid="uid://dhed5ejj05saa" path="res://ui/hud_panel/hud_panel.gd" id="1_bo48s"]
-[ext_resource type="Texture2D" uid="uid://lsxvhiucawfp" path="res://assets/images/ui/humanity.png" id="1_hqnrr"]
+[ext_resource type="Texture2D" uid="uid://d4a3hi5h7mkcj" path="res://assets/images/ui/humanity_bar_under.png" id="2_bbdly"]
 [ext_resource type="PackedScene" uid="uid://cjux4cptspopb" path="res://ui/carousel/carousel.tscn" id="3_dveo2"]
+[ext_resource type="Texture2D" uid="uid://dp75oxgn6rd0r" path="res://assets/images/ui/humanity_bar_fill.png" id="3_kwljb"]
 
 [node name="HUDPanel" type="PanelContainer" unique_id=1732592233]
 size_flags_horizontal = 3
 theme_type_variation = &"PanelFrame"
 script = ExtResource("1_bo48s")
 
-[node name="HUDBox" type="VBoxContainer" parent="." unique_id=1371484452]
+[node name="HUDMargin" type="MarginContainer" parent="." unique_id=1973292509]
+layout_mode = 2
+theme_override_constants/margin_left = 2
+theme_override_constants/margin_right = 1
+
+[node name="HUDBox" type="VBoxContainer" parent="HUDMargin" unique_id=1371484452]
 layout_mode = 2
 alignment = 1
 
-[node name="Essence" type="HBoxContainer" parent="HUDBox" unique_id=1954386791]
+[node name="Essence" type="HBoxContainer" parent="HUDMargin/HUDBox" unique_id=1954386791]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="Label" type="Label" parent="HUDBox/Essence" unique_id=1333351873]
+[node name="Label" type="Label" parent="HUDMargin/HUDBox/Essence" unique_id=1333351873]
 auto_translate_mode = 1
 layout_mode = 2
 text = "Essence"
 
-[node name="Amount" type="Label" parent="HUDBox/Essence" unique_id=1277412041]
+[node name="Amount" type="Label" parent="HUDMargin/HUDBox/Essence" unique_id=1277412041]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "0"
 horizontal_alignment = 2
 
-[node name="Humanity" type="VBoxContainer" parent="HUDBox" unique_id=675380559]
+[node name="Humanity" type="VBoxContainer" parent="HUDMargin/HUDBox" unique_id=675380559]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="Header" type="HBoxContainer" parent="HUDBox/Humanity" unique_id=184538511]
+[node name="Header" type="HBoxContainer" parent="HUDMargin/HUDBox/Humanity" unique_id=184538511]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="HUDBox/Humanity/Header" unique_id=1371640605]
+[node name="Label" type="Label" parent="HUDMargin/HUDBox/Humanity/Header" unique_id=1371640605]
 auto_translate_mode = 1
 layout_mode = 2
 text = "Humanity"
 
-[node name="Amount" type="Label" parent="HUDBox/Humanity/Header" unique_id=499104848]
+[node name="Amount" type="Label" parent="HUDMargin/HUDBox/Humanity/Header" unique_id=499104848]
 layout_mode = 2
 size_flags_horizontal = 3
 horizontal_alignment = 2
 
-[node name="ProgressBar" type="TextureProgressBar" parent="HUDBox/Humanity" unique_id=1137070996]
-custom_minimum_size = Vector2(0, 4)
+[node name="ProgressBar" type="TextureProgressBar" parent="HUDMargin/HUDBox/Humanity" unique_id=1137070996]
+custom_minimum_size = Vector2(0, 10)
 layout_mode = 2
 max_value = 0.0
 nine_patch_stretch = true
-texture_progress = ExtResource("1_hqnrr")
+stretch_margin_left = 1
+stretch_margin_top = 1
+stretch_margin_right = 1
+stretch_margin_bottom = 1
+texture_under = ExtResource("2_bbdly")
+texture_progress = ExtResource("3_kwljb")
 
-[node name="SpellSpacer" type="Control" parent="HUDBox" unique_id=178263104]
+[node name="SpellSpacer" type="Control" parent="HUDMargin/HUDBox" unique_id=178263104]
 custom_minimum_size = Vector2(0, 2)
 layout_mode = 2
 
-[node name="SpellCarousel" parent="HUDBox" unique_id=1309025180 instance=ExtResource("3_dveo2")]
+[node name="SpellCarousel" parent="HUDMargin/HUDBox" unique_id=1309025180 instance=ExtResource("3_dveo2")]
 unique_name_in_owner = true
 layout_mode = 2
 slot_minimum_size = Vector2(18, 18)

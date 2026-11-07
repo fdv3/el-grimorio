@@ -51,14 +51,18 @@ func set_player_character(new_player: PlayerCharacter) -> void:
 
 func _update_humanity_color() -> void:
   var ratio: float = float(_player_character.humanity) / GameConstants.MAX_HUMANITY
+  var color: Color
   if ratio > 0.75:
-    humanity_progress_bar.tint_progress = Color.GREEN
+    color = Color("78b268")
   elif ratio > 0.5:
-    humanity_progress_bar.tint_progress = Color.YELLOW
+    color = Color("ceaa52")
   elif ratio > 0.25:
-    humanity_progress_bar.tint_progress = Color.ORANGE
+    color = Color("cc7a42")
   else:
-    humanity_progress_bar.tint_progress = Color.RED
+    color = Color("b84242")
+  # Both textures are grey, so one tint colours the fill and darkens the empty part.
+  humanity_progress_bar.tint_progress = color
+  humanity_progress_bar.tint_under = color
 
 func _refresh_hud_view() -> void:
   if _player_character == null:
