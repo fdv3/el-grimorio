@@ -121,3 +121,31 @@ msgstr "Abrir cerraduras I"
 
 msgid "A simple spell that opens ordinary locks."
 msgstr "Un hechizo sencillo que abre cerraduras corrientes."
+
+
+# ==============================
+# PRISON CELL - VIEW BEHIND BARS
+# ==============================
+
+msgid "book"
+msgstr "libro"
+
+msgid "strange mushroom"
+msgstr "seta extraña"
+
+msgid "cell door"
+msgstr "puerta de la celda"
+
+msgid "lock"
+msgstr "cerradura"
+
+msgid "corridor door"
+msgstr "puerta del pasillo"
+
+
+# ==============================
+# PRISON CELL - VIEW BEYOND BARS
+# ==============================
+
+msgid "side door"
+msgstr "puerta lateral"
