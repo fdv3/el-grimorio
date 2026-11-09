@@ -22,22 +22,11 @@ signal object_left_clicked(object: InteractiveObject)
 @export var talk_to_text_key: String = ""
 @export var is_navigable: bool = false
 @export var destination_view: Node2D
-## Fills the clickable area with this color, so objects without art are visible. Transparent draws nothing.
-@export var placeholder_color: Color = Color(0, 0, 0, 0)
 
 func _ready() -> void:
   mouse_entered.connect(_on_mouse_entered)
   mouse_exited.connect(_on_mouse_exited)
   input_event.connect(_on_input_event)
-
-func _draw() -> void:
-  if placeholder_color.a == 0.0:
-    return
-  for child in get_children():
-    var area := child as CollisionPolygon2D
-    if area != null:
-      draw_set_transform_matrix(area.transform)
-      draw_colored_polygon(area.polygon, placeholder_color)
 
 func examine() -> String:
   if examine_text_key.is_empty():
