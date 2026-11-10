@@ -15,3 +15,23 @@ func get_item_rejection(item: Item) -> String:
 func receive_item(_item: Item) -> String:
   is_locked = false
   return tr("The lock opens with a click.")
+
+func examine() -> String:
+  if is_locked:
+    return super()
+  return tr("The lock is open.")
+
+func open() -> String:
+  if is_locked:
+    return super()
+  return tr("The lock is already open.")
+
+func close() -> String:
+  if is_locked:
+    return super()
+  return tr("You cannot lock it again without the key.")
+
+func use() -> String:
+  if is_locked:
+    return super()
+  return tr("The lock is already open.")

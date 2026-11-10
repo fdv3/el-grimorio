@@ -97,6 +97,33 @@ msgstr "No tienes suficiente esencia."
 msgid "You have spent {cost} essence."
 msgstr "Has gastado {cost} de esencia."
 
+msgid "The door is already open."
+msgstr "La puerta ya está abierta."
+
+msgid "The door is locked."
+msgstr "La puerta está cerrada con llave."
+
+msgid "The door opens."
+msgstr "La puerta se abre."
+
+msgid "The door is already closed."
+msgstr "La puerta ya está cerrada."
+
+msgid "The door closes."
+msgstr "La puerta se cierra."
+
+msgid "The door is closed."
+msgstr "La puerta está cerrada."
+
+msgid "The lock is open."
+msgstr "La cerradura está abierta."
+
+msgid "The lock is already open."
+msgstr "La cerradura ya está abierta."
+
+msgid "You cannot lock it again without the key."
+msgstr "No puedes volver a cerrarla sin la llave."
+
 
 # ==
 # UI
@@ -143,9 +170,169 @@ msgid "corridor door"
 msgstr "puerta del pasillo"
 
 
+# ================
+# GLOWING MUSHROOM
+# ================
+
+msgid "Its light pulses slowly, and you think you see shapes writhing inside it. You shiver."
+msgstr "Su luz late despacio y te parece ver formas que se retuercen dentro. Te estremeces."
+
+msgid "Use it for what? You cannot reach it from here, and you are glad of that."
+msgstr "¿Usarla para qué? Desde aquí no llegas, y te alegras."
+
+msgid "It is on the other side of the bars. Part of you is relieved."
+msgstr "Está al otro lado de la reja. Una parte de ti respira aliviada."
+
+msgid "It is a mushroom. There is nothing in it to open, or that should be opened."
+msgstr "Es una seta. No hay nada en ella que abrir, ni que deba abrirse."
+
+msgid "It is not something that closes. As far as you know."
+msgstr "No es algo que se cierre. Que tú sepas."
+
+msgid "You have nothing to offer it. You hope it wants nothing from you."
+msgstr "No tienes nada que ofrecerle. Esperas que ella tampoco quiera nada de ti."
+
+msgid "You cannot reach it. Even if you could, you would not touch it."
+msgstr "No llegas. Y, aunque llegaras, no la tocarías."
+
+msgid "Pull it up by the roots? Something tells you its roots go much deeper than the floor."
+msgstr "¿Arrancarla de raíz? Algo te dice que sus raíces llegan mucho más hondo que el suelo."
+
+msgid "Talk to a mushroom? Better not. It might answer."
+msgstr "¿Hablar con una seta? Mejor no. Podría contestar."
+
+
+# ============
+# THE GRIMOIRE
+# ============
+
+msgid "It seems the old book you found in that filthy attic."
+msgstr "Parece el libro viejo que encontraste en aquel sucio desván."
+
+msgid "You cannot reach it from here. The bars are in the way."
+msgstr "Desde aquí no llegas. La reja se interpone."
+
+msgid "You stretch your arm between the bars. It is still far out of reach."
+msgstr "Estiras el brazo entre los barrotes. Aún queda muy lejos."
+
+msgid "You would have to reach it first."
+msgstr "Primero tendrías que alcanzarlo."
+
+msgid "It is already closed."
+msgstr "Ya está cerrado."
+
+msgid "A book needs nothing from you."
+msgstr "Un libro no necesita nada de ti."
+
+msgid "It is too far away to push."
+msgstr "Está demasiado lejos para empujarlo."
+
+msgid "If you could pull it towards you, you would have done so already."
+msgstr "Si pudieras acercarlo tirando de él, ya lo habrías hecho."
+
+msgid "Books speak; they do not listen. And this one, closed, says nothing."
+msgstr "Los libros hablan, no escuchan. Y este, cerrado, no dice nada."
+
+
+# =============
+# CORRIDOR DOOR
+# =============
+
+msgid "A heavy wooden door at the end of the corridor. You cannot guess where it leads."
+msgstr "Una pesada puerta de madera al fondo del pasillo. No intuyes a dónde conduce."
+
+msgid "It is too far away to do anything with it."
+msgstr "Está demasiado lejos para hacer nada con ella."
+
+msgid "Even if you could reach it, you are not taking a door with you."
+msgstr "Aunque llegaras, no vas a llevarte una puerta."
+
+msgid "From in here? You would have to get out of the cell first."
+msgstr "¿Desde aquí? Antes tendrías que salir de la celda."
+
+msgid "It looks closed. From here, you cannot tell whether it is locked."
+msgstr "Parece cerrada. Desde aquí no sabes si tiene la llave echada."
+
+msgid "There is nobody there to give anything to... Not yet."
+msgstr "No hay nadie allí a quien darle nada... Todavía."
+
+msgid "It is at the far end of the corridor. Your arms are not that long."
+msgstr "Está al otro extremo del pasillo. Tus brazos no dan para tanto."
+
+msgid "From here, you cannot even see whether it has a handle."
+msgstr "Desde aquí ni siquiera ves si tiene tirador."
+
+msgid "You call out. Only your own echo answers from the end of the corridor."
+msgstr "Llamas en voz alta. Solo responde tu eco desde el fondo del pasillo."
+
+msgid "You wish you could. But there is a locked gate between you and that door."
+msgstr "Ojalá pudieras. Pero entre tú y esa puerta hay una reja cerrada."
+
+
+# ==============
+# CELL DOOR LOCK
+# ==============
+
+msgid "A big, rusty lock."
+msgstr "Una cerradura grande y oxidada."
+
+msgid "You have nothing to open or pick it with. They emptied your pockets."
+msgstr "No tienes con qué abrirla o forzarla. Te vaciaron los bolsillos."
+
+msgid "It is firmly fixed to the door."
+msgstr "Está bien sujeta a la puerta."
+
+msgid "Not without the key. And whoever locked you in has taken it."
+msgstr "No sin la llave. Y quien te encerró se la ha llevado."
+
+msgid "It is already locked. That is precisely the problem."
+msgstr "Ya está cerrada. Ese es precisamente el problema."
+
+msgid "A lock only accepts one thing: its key."
+msgstr "Una cerradura solo acepta una cosa: su llave."
+
+msgid "You press on it. It is cold, colder than iron should be."
+msgstr "La presionas. Está fría, más de lo que debería estar el hierro."
+
+msgid "You pull with all your strength. All you get is pain in your fingers."
+msgstr "Tiras con todas tus fuerzas. Solo consigues dolor en los dedos."
+
+msgid "The lock stays silent. Better that way."
+msgstr "La cerradura guarda silencio. Mejor así."
+
+
+# =========
+# CELL DOOR
+# =========
+
+msgid "The cell door, made of the same rusty iron as the bars."
+msgstr "La puerta de la celda, del mismo hierro oxidado que los barrotes."
+
+msgid "Doors are for opening and going through."
+msgstr "Las puertas son para abrirlas y cruzarlas."
+
+msgid "It is hinged to the bars. It is not going anywhere."
+msgstr "Está sujeta a la reja con bisagras. No va a ir a ninguna parte."
+
+msgid "There is nobody at the door to give anything to."
+msgstr "No hay nadie en la puerta a quien darle nada."
+
+msgid "The iron creaks under your hands."
+msgstr "El hierro cruje bajo tus manos."
+
+msgid "You shake the door. The whole gate rattles, but nothing more."
+msgstr "Sacudes la puerta. Toda la reja tiembla, pero nada más."
+
+msgid "You shout for help through the bars... Silence."
+msgstr "Pides ayuda a gritos entre los barrotes... Silencio."
+
+
 # ==============================
 # PRISON CELL - VIEW BEYOND BARS
 # ==============================
+
+msgid "You decide it is better not to push your luck by going back to the cell."
+msgstr "Decides que es mejor no tentar a la suerte volviendo a la celda."
 
 msgid "side door"
 msgstr "puerta lateral"

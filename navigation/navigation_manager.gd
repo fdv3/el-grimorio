@@ -17,6 +17,9 @@ func change_view(target_view: Node2D) -> void:
   _current_view.show()
 
 func go_back() -> String:
+  var view: View = _current_view as View
+  if view != null and not view.go_back_text_key.is_empty():
+    return tr(view.go_back_text_key)
   if _view_history.is_empty():
     return tr("You cannot go back.")
   var previous_view: Node2D = _view_history.pop_back()

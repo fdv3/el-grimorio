@@ -6,9 +6,9 @@
 [resource]
 script = ExtResource("1_0e1qt")
 essence_cost = 1
-effect = "open_locks"
 id = "open_locks_1"
 item_name = "Open Locks I"
 icon = ExtResource("1_a0in6")
 description = "A simple spell that opens ordinary locks."
+effect = "open_locks"
 metadata/_custom_type_script = "uid://dbb1f3la5rvex"
