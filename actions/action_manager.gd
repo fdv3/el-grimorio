@@ -54,12 +54,12 @@ func _refresh_hover_message(entered: bool) -> void:
 func _build_context_message() -> String:
   var hovered_name: String = ""
   # An item in the action bar takes priority over the object in the scene.
-  # Action Go to only names objects that lead somewhere, so never items.
+  # Action Go to only names objects that lead somewhere or explain why they do not, so never items.
   # The selected item is never its own target ("Use X with X").
   if _hovered_item != null:
     if _selected_action != GameConstants.ACTION_GO_TO and _hovered_item != _selected_item:
       hovered_name = _mark_item_name(_hovered_item)
-  elif _hovered_object != null and (_selected_action != GameConstants.ACTION_GO_TO or _hovered_object.is_navigable):
+  elif _hovered_object != null and (_selected_action != GameConstants.ACTION_GO_TO or _hovered_object.responds_to_go_to()):
     hovered_name = _mark_object_name(_hovered_object)
   if _selected_item != null:
     var item_name: String = _mark_item_name(_selected_item)
@@ -100,12 +100,11 @@ func execute_action(object: InteractiveObject) -> void:
     GameConstants.ACTION_TALK_TO:
       message = object.talk_to()
     GameConstants.ACTION_GO_TO:
-      # A non-navigable object keeps the action Go to selected, so the player can pick another one.
-      if not object.is_navigable:
+      # An object that ignores Go to keeps the action Go to selected, so the player can pick another one.
+      if not object.responds_to_go_to():
         return
-      if object.destination_view == null:
-        message = tr("You cannot go there.")
-      else:
+      message = object.get_go_to_rejection()
+      if message.is_empty():
         navigation_requested.emit(object.destination_view)
   show_result(message)
 

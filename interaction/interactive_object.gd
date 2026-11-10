@@ -20,6 +20,8 @@ signal object_left_clicked(object: InteractiveObject)
 @export var push_text_key: String = ""
 @export var pull_text_key: String = ""
 @export var talk_to_text_key: String = ""
+## Shown when the player uses Go to on this object and it does not lead anywhere. Empty: Go to ignores the object.
+@export var go_to_text_key: String = ""
 @export var is_navigable: bool = false
 @export var destination_view: Node2D
 
@@ -95,4 +97,17 @@ func get_item_rejection(_item: Item) -> String:
 
 ## Applies the effect of [param item]. Only called when get_item_rejection() returned an empty string.
 func receive_item(_item: Item) -> String:
+  return ""
+
+## True if Go to does something with this object: it leads somewhere or explains why it does not.
+func responds_to_go_to() -> bool:
+  return is_navigable or not go_to_text_key.is_empty()
+
+## Empty if Go to can take the player to destination_view; otherwise, the reason it cannot.
+func get_go_to_rejection() -> String:
+  if not is_navigable:
+    return tr(go_to_text_key)
+  if destination_view == null:
+    push_warning("%s is navigable but has no destination_view." % name)
+    return tr("You cannot go there.")
   return ""
