@@ -3,7 +3,7 @@ extends Node
 ## Applies the player's selected action to interactive objects and to the items and spells of the action bar.
 ## It does not reference other systems: it is driven by its public methods and reports through signals.
 
-## [param message] is already translated, with names marked as [object], [item] or [spell].
+## [param message] is already translated, with names marked as [object], [item] or [spell], and results as [result].
 signal message_display_requested(message: String)
 signal navigation_requested(destination_view: Node2D)
 
@@ -151,6 +151,9 @@ func _use_selected_item_on(object: InteractiveObject) -> String:
 func show_result(message: String) -> void:
   _clear_selection()
   _showing_result = not message.is_empty()
+  if _showing_result:
+    var tag: String = GameConstants.MESSAGE_TAG_RESULT
+    message = "[%s]%s[/%s]" % [tag, message, tag]
   message_display_requested.emit(message)
 
 func _clear_selection() -> void:

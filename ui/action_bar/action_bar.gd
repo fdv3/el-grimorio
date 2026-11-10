@@ -7,10 +7,11 @@ signal go_back_requested
 signal item_clicked(item: Item)
 signal hovered_item_changed(item: Item)
 
-## Colors of the names in the message bar. Messages mark names with [object], [item] and [spell].
-@export var object_name_color: Color = Color("a9c8ec")
-@export var item_name_color: Color = Color("b4e3b4")
-@export var spell_name_color: Color = Color("f2b0b0")
+## Colors of the message bar. Messages mark names with [object], [item] and [spell], and results with [result].
+@export var object_name_color: Color = Color("5cc8ff")
+@export var item_name_color: Color = Color("8be04e")
+@export var spell_name_color: Color = Color("ff7a3d")
+@export var result_text_color: Color = Color("e8d8a8")
 
 @onready var message_label: RichTextLabel = %MessageLabel
 @onready var navigation_panel: NavigationPanel = %NavigationPanel
@@ -48,13 +49,14 @@ func _on_go_back_pressed() -> void:
   go_back_requested.emit()
 
 func show_message(message: String) -> void:
-  message_label.text = _color_names(message)
+  message_label.text = _color_tags(message)
 
-func _color_names(message: String) -> String:
+func _color_tags(message: String) -> String:
   var colors: Dictionary[String, Color] = {
     GameConstants.NAME_TAG_OBJECT: object_name_color,
     GameConstants.NAME_TAG_ITEM: item_name_color,
     GameConstants.NAME_TAG_SPELL: spell_name_color,
+    GameConstants.MESSAGE_TAG_RESULT: result_text_color
   }
   for tag in colors:
     message = message.replace("[%s]" % tag, "[color=#%s]" % colors[tag].to_html(false))

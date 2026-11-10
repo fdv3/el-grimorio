@@ -29,3 +29,5 @@ const NAME_TAG_OBJECT: String = "object"
 const NAME_TAG_ITEM: String = "item"
 const NAME_TAG_SPELL: String = "spell"
 const EFFECT_OPEN_LOCKS: String = "open_locks"
+## Tag that marks the result of an action, so the message bar can color it apart from the context line.
+const MESSAGE_TAG_RESULT: String = "result"
