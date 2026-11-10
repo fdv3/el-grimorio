@@ -17,8 +17,12 @@ var _hovered_item: Item = null
 ## True while the bar shows the result of an action instead of the context message.
 var _showing_result: bool = false
 var _player_character: PlayerCharacter = null
+## True while a spell effect plays: new actions are ignored until its result is shown.
+var _is_busy: bool = false
 
 func select_action(action_id: String) -> void:
+  if _is_busy:
+    return
   _selected_action = action_id
   _selected_item = null
   _showing_result = false
@@ -77,6 +81,8 @@ func execute_action(object: InteractiveObject) -> void:
   if object == null:
     push_warning("ActionManager.execute_action() called without an object.")
     return
+  if _is_busy:
+    return
   if _selected_action.is_empty():
     return
   var message: String = ""
@@ -84,7 +90,10 @@ func execute_action(object: InteractiveObject) -> void:
     GameConstants.ACTION_EXAMINE:
       message = object.examine()
     GameConstants.ACTION_USE:
-      message = _use_selected_item_on(object) if _selected_item != null else object.use()
+      if _selected_item != null:
+        message = await _use_selected_item_on(object)
+      else:
+        message = object.use()
     GameConstants.ACTION_TAKE:
       message = object.take()
     GameConstants.ACTION_OPEN:
@@ -112,6 +121,8 @@ func execute_action_on_item(item: Item) -> void:
   if item == null:
     push_warning("ActionManager.execute_action_on_item() called without an item.")
     return
+  if _is_busy:
+    return
   if _selected_action.is_empty():
     return
   if _selected_item != null:
@@ -134,13 +145,19 @@ func execute_action_on_item(item: Item) -> void:
       show_result(tr("You cannot do that with this object."))
 
 func _use_selected_item_on(object: InteractiveObject) -> String:
-  var rejection: String = object.get_item_rejection(_selected_item)
+  # The selection can change while the effect plays, so keep the item used.
+  var item: Item = _selected_item
+  var rejection: String = object.get_item_rejection(item)
   if not rejection.is_empty():
     return rejection
-  var spell := _selected_item as Spell
-  if spell != null and not _player_character.spend_essence(spell.essence_cost):
-    return tr("You do not have enough essence.")
-  var result: String = object.receive_item(_selected_item)
+  var spell := item as Spell
+  if spell != null:
+    if not _player_character.spend_essence(spell.essence_cost):
+      return tr("You do not have enough essence.")
+    _is_busy = true
+    await object.play_cast_effect(spell)
+    _is_busy = false
+  var result: String = object.receive_item(item)
   if spell != null and spell.essence_cost > 0:
     result += " " + tr("You have spent {cost} essence.").format({"cost": spell.essence_cost})
   return result

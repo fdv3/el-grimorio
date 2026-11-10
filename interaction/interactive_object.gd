@@ -25,6 +25,8 @@ signal object_left_clicked(object: InteractiveObject)
 @export var is_navigable: bool = false
 @export var destination_view: Node2D
 
+var _sound_player: AudioStreamPlayer = null
+
 func _ready() -> void:
   mouse_entered.connect(_on_mouse_entered)
   mouse_exited.connect(_on_mouse_exited)
@@ -111,3 +113,21 @@ func get_go_to_rejection() -> String:
     push_warning("%s is navigable but has no destination_view." % name)
     return tr("You cannot go there.")
   return ""
+
+## Plays the cast effect of [param spell] on this object. Await it to continue when the effect ends.
+func play_cast_effect(spell: Spell) -> void:
+  if spell.cast_effect == null:
+    return
+  var effect: SpellEffect = spell.cast_effect.instantiate()
+  add_child(effect)
+  await effect.finished
+
+## Plays [param stream] from this object. All its sounds share one player, so a new one cuts the previous one.
+func play_sound(stream: AudioStream) -> void:
+  if stream == null:
+    return
+  if _sound_player == null:
+    _sound_player = AudioStreamPlayer.new()
+    add_child(_sound_player)
+  _sound_player.stream = stream
+  _sound_player.play()

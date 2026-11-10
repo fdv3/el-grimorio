@@ -1,0 +1,148 @@
+[gd_scene format=3 uid="uid://do0j7pta0thhj"]
+
+[ext_resource type="Script" uid="uid://dwkrg3kxqoylp" path="res://effects/spell_effect.gd" id="1_fuyd6"]
+[ext_resource type="Texture2D" uid="uid://3lom6nr4k5mc" path="res://effects/spell_sparkles/sparkles.png" id="2_yr5ft"]
+[ext_resource type="AudioStream" uid="uid://c8q1c5if0ic0i" path="res://effects/spell_sparkles/spell_sparkles.wav" id="3_hhqhy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fuyd6"]
+atlas = ExtResource("2_yr5ft")
+region = Rect2(0, 0, 48, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yr5ft"]
+atlas = ExtResource("2_yr5ft")
+region = Rect2(48, 0, 48, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hhqhy"]
+atlas = ExtResource("2_yr5ft")
+region = Rect2(96, 0, 48, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sbgkb"]
+atlas = ExtResource("2_yr5ft")
+region = Rect2(144, 0, 48, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ma2dc"]
+atlas = ExtResource("2_yr5ft")
+region = Rect2(192, 0, 48, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0sajh"]
+atlas = ExtResource("2_yr5ft")
+region = Rect2(240, 0, 48, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cpb78"]
+atlas = ExtResource("2_yr5ft")
+region = Rect2(288, 0, 48, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a1iol"]
+atlas = ExtResource("2_yr5ft")
+region = Rect2(336, 0, 48, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ek5a"]
+atlas = ExtResource("2_yr5ft")
+region = Rect2(384, 0, 48, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fluhc"]
+atlas = ExtResource("2_yr5ft")
+region = Rect2(432, 0, 48, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p3vfb"]
+atlas = ExtResource("2_yr5ft")
+region = Rect2(480, 0, 48, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n5aff"]
+atlas = ExtResource("2_yr5ft")
+region = Rect2(528, 0, 48, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_epddi"]
+atlas = ExtResource("2_yr5ft")
+region = Rect2(576, 0, 48, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_skxxn"]
+atlas = ExtResource("2_yr5ft")
+region = Rect2(624, 0, 48, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q5kpa"]
+atlas = ExtResource("2_yr5ft")
+region = Rect2(672, 0, 48, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0mbku"]
+atlas = ExtResource("2_yr5ft")
+region = Rect2(720, 0, 48, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m0qa5"]
+atlas = ExtResource("2_yr5ft")
+region = Rect2(768, 0, 48, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cx3dx"]
+atlas = ExtResource("2_yr5ft")
+region = Rect2(816, 0, 48, 56)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s2e1h"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fuyd6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yr5ft")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hhqhy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sbgkb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ma2dc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0sajh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cpb78")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a1iol")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4ek5a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fluhc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p3vfb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n5aff")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_epddi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_skxxn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q5kpa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0mbku")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m0qa5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cx3dx")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="SpellSparkles" type="Node2D" unique_id=1128919409]
+script = ExtResource("1_fuyd6")
+
+[node name="Animation" type="AnimatedSprite2D" parent="." unique_id=1906011942]
+sprite_frames = SubResource("SpriteFrames_s2e1h")
+
+[node name="Sound" type="AudioStreamPlayer" parent="." unique_id=1376048454]
+stream = ExtResource("3_hhqhy")

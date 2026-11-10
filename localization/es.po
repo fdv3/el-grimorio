@@ -88,8 +88,8 @@ msgstr "No ocurre nada."
 msgid "This lock is too strong."
 msgstr "Esta cerradura es demasiado resistente."
 
-msgid "The lock opens with a click."
-msgstr "La cerradura se abre con un chasquido."
+msgid "The lock gives way."
+msgstr "La cerradura cede."
 
 msgid "You do not have enough essence."
 msgstr "No tienes suficiente esencia."

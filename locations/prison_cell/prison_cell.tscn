@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://c4vi6fn0w26cu" path="res://locations/prison_cell/view_behind_bars.png" id="2_htq1v"]
 [ext_resource type="Script" uid="uid://ciqnldg225kiu" path="res://interaction/lock.gd" id="3_ksh20"]
 [ext_resource type="Script" uid="uid://cgr0cun32ndj8" path="res://interaction/door.gd" id="4_jq28t"]
+[ext_resource type="AudioStream" uid="uid://div50rw78vrr" path="res://interaction/lock_open.wav" id="6_d04p3"]
 [ext_resource type="Script" uid="uid://cl31mt00bj10l" path="res://locations/view.gd" id="6_dxs40"]
 
 [node name="PrisonCell" type="Node2D" unique_id=63731835 node_paths=PackedStringArray("default_view")]
@@ -74,10 +75,11 @@ talk_to_text_key = "Books speak; they do not listen. And this one, closed, says 
 polygon = PackedVector2Array(1, 13, 12, 2, 12, -8, -13, -8, -26, 3, -26, 13)
 
 [node name="CellDoorLock" parent="ViewBehindBars/InteractiveObjects" unique_id=1039184319 instance=ExtResource("1_qcjp4")]
-position = Vector2(417, 143)
+position = Vector2(426, 145)
 script = ExtResource("3_ksh20")
 lock_level = 1
 is_locked = true
+unlock_sound = ExtResource("6_d04p3")
 object_name = "lock"
 examine_text_key = "A big, rusty lock."
 use_text_key = "You have nothing to open or pick it with. They emptied your pockets."
@@ -90,7 +92,7 @@ pull_text_key = "You pull with all your strength. All you get is pain in your fi
 talk_to_text_key = "The lock stays silent. Better that way."
 
 [node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/CellDoorLock" index="0" unique_id=1098636323]
-polygon = PackedVector2Array(-14, -21, 32, -21, 32, 25, -14, 25)
+polygon = PackedVector2Array(-23, -23, 23, -23, 23, 23, -23, 23)
 
 [node name="FarDoor" parent="ViewBehindBars/InteractiveObjects" unique_id=1138011476 instance=ExtResource("1_qcjp4")]
 position = Vector2(313, 92)

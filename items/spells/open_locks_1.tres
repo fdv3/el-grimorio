@@ -2,10 +2,12 @@
 
 [ext_resource type="Script" uid="uid://dbb1f3la5rvex" path="res://items/spell.gd" id="1_0e1qt"]
 [ext_resource type="Texture2D" uid="uid://bhxwgpwwo7on1" path="res://items/spells/open_locks_1.png" id="1_a0in6"]
+[ext_resource type="PackedScene" uid="uid://do0j7pta0thhj" path="res://effects/spell_sparkles/spell_sparkles.tscn" id="1_was47"]
 
 [resource]
 script = ExtResource("1_0e1qt")
 essence_cost = 1
+cast_effect = ExtResource("1_was47")
 id = "open_locks_1"
 item_name = "Open Locks I"
 icon = ExtResource("1_a0in6")
