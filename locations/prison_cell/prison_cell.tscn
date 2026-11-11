@@ -4,9 +4,12 @@
 [ext_resource type="PackedScene" uid="uid://c70q51l1xs0rq" path="res://interaction/interactive_object.tscn" id="1_qcjp4"]
 [ext_resource type="Texture2D" uid="uid://c4vi6fn0w26cu" path="res://locations/prison_cell/view_behind_bars.png" id="2_htq1v"]
 [ext_resource type="Script" uid="uid://ciqnldg225kiu" path="res://interaction/lock.gd" id="3_ksh20"]
+[ext_resource type="Texture2D" uid="uid://bhivuwfexn6o4" path="res://locations/prison_cell/cell_door_open.png" id="3_o4kis"]
 [ext_resource type="Script" uid="uid://cgr0cun32ndj8" path="res://interaction/door.gd" id="4_jq28t"]
 [ext_resource type="AudioStream" uid="uid://div50rw78vrr" path="res://interaction/lock_open.wav" id="6_d04p3"]
 [ext_resource type="Script" uid="uid://cl31mt00bj10l" path="res://locations/view.gd" id="6_dxs40"]
+[ext_resource type="Texture2D" uid="uid://8834y8d5sqws" path="res://locations/prison_cell/cell_door_closed.png" id="6_gmsqs"]
+[ext_resource type="AudioStream" uid="uid://ccrbjnhjl07cg" path="res://interaction/door_hinge.wav" id="6_n4phu"]
 
 [node name="PrisonCell" type="Node2D" unique_id=63731835 node_paths=PackedStringArray("default_view")]
 script = ExtResource("1_3ogqv")
@@ -23,11 +26,15 @@ centered = false
 
 [node name="InteractiveObjects" type="Node2D" parent="ViewBehindBars" unique_id=2110665811]
 
-[node name="CellDoor" parent="ViewBehindBars/InteractiveObjects" unique_id=308380720 node_paths=PackedStringArray("lock", "destination_view") instance=ExtResource("1_qcjp4")]
+[node name="CellDoor" parent="ViewBehindBars/InteractiveObjects" unique_id=308380720 node_paths=PackedStringArray("lock", "open_image", "revealed_objects", "closed_image", "destination_view") instance=ExtResource("1_qcjp4")]
 position = Vector2(320, 154)
 script = ExtResource("4_jq28t")
 lock = NodePath("../CellDoorLock")
 is_open = false
+open_image = NodePath("Open")
+revealed_objects = []
+hinge_sound = ExtResource("6_n4phu")
+closed_image = NodePath("Closed")
 object_name = "cell door"
 examine_text_key = "The cell door, made of the same rusty iron as the bars."
 use_text_key = "Doors are for opening and going through."
@@ -39,7 +46,18 @@ talk_to_text_key = "You shout for help through the bars... Silence."
 is_navigable = true
 destination_view = NodePath("../../../ViewBeyondBars")
 
-[node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/CellDoor" index="0" unique_id=1098636323]
+[node name="Closed" type="Sprite2D" parent="ViewBehindBars/InteractiveObjects/CellDoor" unique_id=1131970395]
+position = Vector2(-133, -268)
+texture = ExtResource("6_gmsqs")
+centered = false
+
+[node name="Open" type="Sprite2D" parent="ViewBehindBars/InteractiveObjects/CellDoor" unique_id=1361752726]
+visible = false
+position = Vector2(-141, -268)
+texture = ExtResource("3_o4kis")
+centered = false
+
+[node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/CellDoor" index="2" unique_id=1098636323]
 polygon = PackedVector2Array(-134, -268, 134, -268, 134, 116, -134, 116)
 
 [node name="Mushroom" parent="ViewBehindBars/InteractiveObjects" unique_id=653375417 instance=ExtResource("1_qcjp4")]
