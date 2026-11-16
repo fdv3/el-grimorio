@@ -34,7 +34,7 @@ lock = NodePath("../CellDoorLock")
 is_open = false
 closed_image = NodePath("Closed")
 open_image = NodePath("Open")
-revealed_objects = []
+revealed_objects = [NodePath("../CellDoorLockOpen"), NodePath("../SideDoor")]
 hinge_sound = ExtResource("6_n4phu")
 object_name = "cell door"
 examine_text_key = "The cell door, made of the same rusty iron as the bars."
@@ -47,6 +47,9 @@ talk_to_text_key = "You shout for help through the bars... Silence."
 is_navigable = true
 destination_view = NodePath("../../../ViewBeyondBars")
 
+[node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/CellDoor" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(-134, -268, 134, -268, 134, 116, -134, 116)
+
 [node name="Closed" type="Sprite2D" parent="ViewBehindBars/InteractiveObjects/CellDoor" unique_id=1131970395]
 position = Vector2(-133, -268)
 texture = ExtResource("6_gmsqs")
@@ -57,9 +60,6 @@ visible = false
 position = Vector2(-141, -268)
 texture = ExtResource("3_o4kis")
 centered = false
-
-[node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/CellDoor" index="2" unique_id=1098636323]
-polygon = PackedVector2Array(-134, -268, 134, -268, 134, 116, -134, 116)
 
 [node name="Mushroom" parent="ViewBehindBars/InteractiveObjects" unique_id=653375417 instance=ExtResource("1_qcjp4")]
 position = Vector2(212, 108)
@@ -130,6 +130,43 @@ go_to_text_key = "You wish you could. But there is a locked gate between you and
 [node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/FarDoor" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-12, 24, 28, 24, 28, -23, 25, -29, 20, -33, 14, -36, 8, -37, 1, -36, -4, -33, -9, -29, -12, -22)
 
+[node name="CellDoorLockOpen" parent="ViewBehindBars/InteractiveObjects" unique_id=508421070 instance=ExtResource("1_qcjp4")]
+position = Vector2(322, 133)
+script = ExtResource("3_ksh20")
+lock_level = 1
+is_locked = false
+unlock_sound = null
+object_name = "lock"
+examine_text_key = "A big, rusty lock."
+use_text_key = "You have nothing to open or pick it with. They emptied your pockets."
+take_text_key = "It is firmly fixed to the door."
+open_text_key = "Not without the key. And whoever locked you in has taken it."
+close_text_key = "It is already locked. That is precisely the problem."
+give_text_key = "A lock only accepts one thing: its key."
+push_text_key = "You press on it. It is cold, colder than iron should be."
+pull_text_key = "You pull with all your strength. All you get is pain in your fingers."
+talk_to_text_key = "The lock stays silent. Better that way."
+
+[node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/CellDoorLockOpen" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(-23, -23, 6, -25, 6, 20, -23, 24)
+
+[node name="SideDoor" parent="ViewBehindBars/InteractiveObjects" unique_id=2072905551 instance=ExtResource("1_qcjp4")]
+position = Vector2(445, 146)
+object_name = "side door"
+examine_text_key = "Another barred door, set in the side wall of the corridor. Another cell?"
+use_text_key = "It is too far away. You would have to step out of your cell first."
+take_text_key = "It is an iron door set in stone. It stays where it is."
+open_text_key = "Not from inside your cell. You cannot even reach it."
+close_text_key = "From here it looks closed, but you cannot be sure."
+give_text_key = "If someone is behind it, they are not coming to the bars."
+push_text_key = "You cannot reach it from inside your cell."
+pull_text_key = "Your arms do not reach that far."
+talk_to_text_key = "You call out softly. No answer. Or none you can hear."
+go_to_text_key = "Step out of the cell first."
+
+[node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/SideDoor" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(-12, 24, 9, 37, 9, -123, 4, -123, -1, -119, -5, -114, -9, -107, -11, -98)
+
 [node name="ViewBeyondBars" type="Node2D" parent="." unique_id=581179596]
 visible = false
 script = ExtResource("6_dxs40")
@@ -149,3 +186,5 @@ text = "Localización 2"
 [editable path="ViewBehindBars/InteractiveObjects/Book"]
 [editable path="ViewBehindBars/InteractiveObjects/CellDoorLock"]
 [editable path="ViewBehindBars/InteractiveObjects/FarDoor"]
+[editable path="ViewBehindBars/InteractiveObjects/CellDoorLockOpen"]
+[editable path="ViewBehindBars/InteractiveObjects/SideDoor"]

@@ -169,6 +169,9 @@ msgstr "cerradura"
 msgid "corridor door"
 msgstr "puerta del pasillo"
 
+msgid "side door"
+msgstr "puerta lateral"
+
 
 # ================
 # GLOWING MUSHROOM
@@ -327,12 +330,44 @@ msgid "You shout for help through the bars... Silence."
 msgstr "Pides ayuda a gritos entre los barrotes... Silencio."
 
 
+# =========
+# SIDE DOOR
+# =========
+
+msgid "Another barred door, set in the side wall of the corridor. Another cell?"
+msgstr "Otra puerta de barrotes en la pared lateral del pasillo. ¿Otra celda?"
+
+msgid "It is too far away. You would have to step out of your cell first."
+msgstr "Está demasiado lejos. Primero tendrías que salir de tu celda."
+
+msgid "It is an iron door set in stone. It stays where it is."
+msgstr "Es una puerta de hierro encastrada en la piedra. Se queda donde está."
+
+msgid "Not from inside your cell. You cannot even reach it."
+msgstr "Desde dentro de tu celda, no. Ni siquiera llegas hasta ella."
+
+msgid "From here it looks closed, but you cannot be sure."
+msgstr "Desde aquí parece cerrada, pero no puedes asegurarlo."
+
+msgid "If someone is behind it, they are not coming to the bars."
+msgstr "Si hay alguien detrás, no se acerca a los barrotes."
+
+msgid "You cannot reach it from inside your cell."
+msgstr "No llegas desde dentro de tu celda."
+
+msgid "Your arms do not reach that far."
+msgstr "Tus brazos no llegan tan lejos."
+
+msgid "You call out softly. No answer. Or none you can hear."
+msgstr "Llamas en voz baja. Nadie responde. O nadie que puedas oír."
+
+msgid "Step out of the cell first."
+msgstr "Primero sal de la celda."
+
+
 # ==============================
 # PRISON CELL - VIEW BEYOND BARS
 # ==============================
 
 msgid "You decide it is better not to push your luck by going back to the cell."
 msgstr "Decides que es mejor no tentar a la suerte volviendo a la celda."
-
-msgid "side door"
-msgstr "puerta lateral"
