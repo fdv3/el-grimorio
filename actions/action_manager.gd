@@ -5,7 +5,7 @@ extends Node
 
 ## [param message] is already translated, with names marked as [object], [item] or [spell], and results as [result].
 signal message_display_requested(message: String)
-signal navigation_requested(destination_view: Node2D)
+signal navigation_requested(destination_view: View)
 
 var _selected_action: String = ""
 ## Item waiting for its target after "Use X with".

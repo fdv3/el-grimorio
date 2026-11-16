@@ -16,6 +16,7 @@ script = ExtResource("1_3ogqv")
 default_view = NodePath("ViewBehindBars")
 
 [node name="ViewBehindBars" type="Node2D" parent="." unique_id=1021687861]
+script = ExtResource("6_dxs40")
 
 [node name="Background" type="Node2D" parent="ViewBehindBars" unique_id=144070674]
 
@@ -26,15 +27,15 @@ centered = false
 
 [node name="InteractiveObjects" type="Node2D" parent="ViewBehindBars" unique_id=2110665811]
 
-[node name="CellDoor" parent="ViewBehindBars/InteractiveObjects" unique_id=308380720 node_paths=PackedStringArray("lock", "open_image", "revealed_objects", "closed_image", "destination_view") instance=ExtResource("1_qcjp4")]
+[node name="CellDoor" parent="ViewBehindBars/InteractiveObjects" unique_id=308380720 node_paths=PackedStringArray("lock", "closed_image", "open_image", "revealed_objects", "destination_view") instance=ExtResource("1_qcjp4")]
 position = Vector2(320, 154)
 script = ExtResource("4_jq28t")
 lock = NodePath("../CellDoorLock")
 is_open = false
+closed_image = NodePath("Closed")
 open_image = NodePath("Open")
 revealed_objects = []
 hinge_sound = ExtResource("6_n4phu")
-closed_image = NodePath("Closed")
 object_name = "cell door"
 examine_text_key = "The cell door, made of the same rusty iron as the bars."
 use_text_key = "Doors are for opening and going through."

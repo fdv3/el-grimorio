@@ -23,7 +23,7 @@ signal object_left_clicked(object: InteractiveObject)
 ## Shown when the player uses Go to on this object and it does not lead anywhere. Empty: Go to ignores the object.
 @export var go_to_text_key: String = ""
 @export var is_navigable: bool = false
-@export var destination_view: Node2D
+@export var destination_view: View
 
 var _sound_player: AudioStreamPlayer = null
 

@@ -1,10 +1,10 @@
 class_name NavigationManager
 extends Node
 
-var _current_view: Node2D = null
-var _view_history: Array[Node2D] = []
+var _current_view: View = null
+var _view_history: Array[View] = []
 
-func change_view(target_view: Node2D) -> void:
+func change_view(target_view: View) -> void:
   if target_view == null:
     push_warning("NavigationManager: destination view not found.")
     return
@@ -17,19 +17,18 @@ func change_view(target_view: Node2D) -> void:
   _current_view.show()
 
 func go_back() -> String:
-  var view: View = _current_view as View
-  if view != null and not view.go_back_text_key.is_empty():
-    return tr(view.go_back_text_key)
+  if _current_view != null and not _current_view.go_back_text_key.is_empty():
+    return tr(_current_view.go_back_text_key)
   if _view_history.is_empty():
     return tr("You cannot go back.")
-  var previous_view: Node2D = _view_history.pop_back()
+  var previous_view: View = _view_history.pop_back()
   if _current_view != null:
     _current_view.hide()
   _current_view = previous_view
   _current_view.show()
   return ""
 
-func initialize(initial_view: Node2D) -> void:
+func initialize(initial_view: View) -> void:
   if initial_view == null:
     push_warning("NavigationManager: initial view is not assigned.")
     return

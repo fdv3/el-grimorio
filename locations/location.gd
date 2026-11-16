@@ -8,7 +8,7 @@ const _ACTION_BAR_AREA := Rect2(0, 270, 640, 90)
 const _GUIDE_COLOR := Color(1, 0, 0, 0.3)
 
 ## View shown when entering this location if no other view is requested.
-@export var default_view: Node2D
+@export var default_view: View
 
 func _ready() -> void:
   if Engine.is_editor_hint():
