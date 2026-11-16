@@ -10,6 +10,9 @@
 [ext_resource type="Script" uid="uid://cl31mt00bj10l" path="res://locations/view.gd" id="6_dxs40"]
 [ext_resource type="Texture2D" uid="uid://8834y8d5sqws" path="res://locations/prison_cell/cell_door_closed.png" id="6_gmsqs"]
 [ext_resource type="AudioStream" uid="uid://ccrbjnhjl07cg" path="res://interaction/door_hinge.wav" id="6_n4phu"]
+[ext_resource type="Texture2D" uid="uid://c3ijyckdjghf" path="res://locations/prison_cell/view_beyond_bars.png" id="11_8pwqn"]
+[ext_resource type="Texture2D" uid="uid://cp41pt2m4phdw" path="res://locations/prison_cell/book.png" id="12_nrbi5"]
+[ext_resource type="Texture2D" uid="uid://cgsgnosnci43n" path="res://locations/prison_cell/potion.png" id="13_rdpn1"]
 
 [node name="PrisonCell" type="Node2D" unique_id=63731835 node_paths=PackedStringArray("default_view")]
 script = ExtResource("1_3ogqv")
@@ -174,12 +177,54 @@ go_back_text_key = "You decide it is better not to push your luck by going back 
 
 [node name="Background" type="Node2D" parent="ViewBeyondBars" unique_id=741365192]
 
+[node name="Image" type="Sprite2D" parent="ViewBeyondBars/Background" unique_id=406457389]
+position = Vector2(-160, -114)
+texture = ExtResource("11_8pwqn")
+centered = false
+
 [node name="InteractiveObjects" type="Node2D" parent="ViewBeyondBars" unique_id=1471782359]
 
-[node name="Label" type="Label" parent="ViewBeyondBars" unique_id=1829646506]
-offset_right = 40.0
-offset_bottom = 23.0
-text = "Localización 2"
+[node name="Book" parent="ViewBeyondBars/InteractiveObjects" unique_id=19426154 instance=ExtResource("1_qcjp4")]
+position = Vector2(130, 130)
+object_name = "book"
+examine_text_key = "It is the old book you found in that filthy attic."
+use_text_key = "Better take it with you before anyone comes back."
+take_text_key = "You take the book. It is colder than it should be."
+open_text_key = "You lift the cover. The symbols on the pages seem to move when you look away. You close it."
+close_text_key = "It is already closed."
+give_text_key = "A book needs nothing from you."
+push_text_key = "You slide it a little across the table. Nothing happens."
+pull_text_key = "You pull it to the edge of the table. You might as well take it."
+talk_to_text_key = "Books speak; they do not listen. And this one, closed, says nothing."
+
+[node name="Image" type="Sprite2D" parent="ViewBeyondBars/InteractiveObjects/Book" unique_id=284302886]
+position = Vector2(-42, -22)
+texture = ExtResource("12_nrbi5")
+centered = false
+
+[node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/Book" index="1" unique_id=1098636323]
+polygon = PackedVector2Array(17, 19, 40, -1, 38, -21, -9, -21, -41, 1, -41, 15, -36, 20, -14, 23)
+
+[node name="Bottle" parent="ViewBeyondBars/InteractiveObjects" unique_id=138497404 instance=ExtResource("1_qcjp4")]
+position = Vector2(50, 106)
+object_name = "bottle"
+examine_text_key = "A corked bottle of thick blue liquid. It smells faintly of ozone."
+use_text_key = "Drink an unknown liquid you found in a dungeon? Not yet."
+take_text_key = "You take the bottle. The liquid stirs, as if it had noticed you."
+open_text_key = "Better not uncork it until you know what it is."
+close_text_key = "It is already corked."
+give_text_key = "There is nobody here to give it to."
+push_text_key = "If you push it, it will fall off the table."
+pull_text_key = "You pull it closer. You might as well take it."
+talk_to_text_key = "The liquid does not answer. You are almost sure."
+
+[node name="Image" type="Sprite2D" parent="ViewBeyondBars/InteractiveObjects/Bottle" unique_id=511936095]
+position = Vector2(-25, -48)
+texture = ExtResource("13_rdpn1")
+centered = false
+
+[node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/Bottle" index="1" unique_id=1098636323]
+polygon = PackedVector2Array(-15, 43, 17, 43, 24, 37, 24, 0, 11, -12, 11, -21, 16, -25, 16, -30, 12, -32, 12, -42, 8, -46, -5, -46, -9, -43, -9, -32, -12, -29, -12, -23, -7, -21, -7, -12, -21, 0, -21, 37)
 
 [editable path="ViewBehindBars/InteractiveObjects/CellDoor"]
 [editable path="ViewBehindBars/InteractiveObjects/Mushroom"]
@@ -188,3 +233,5 @@ text = "Localización 2"
 [editable path="ViewBehindBars/InteractiveObjects/CorridorDoor"]
 [editable path="ViewBehindBars/InteractiveObjects/CellDoorLockOpen"]
 [editable path="ViewBehindBars/InteractiveObjects/SideDoor"]
+[editable path="ViewBeyondBars/InteractiveObjects/Book"]
+[editable path="ViewBeyondBars/InteractiveObjects/Bottle"]

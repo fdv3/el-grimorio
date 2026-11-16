@@ -368,3 +368,61 @@ msgstr "Primero sal de la celda."
 
 msgid "You decide it is better not to push your luck by going back to the cell."
 msgstr "Decides que es mejor no tentar a la suerte volviendo a la celda."
+
+msgid "bottle"
+msgstr "frasco"
+
+
+# ====================
+# THE GRIMOIRE (TABLE)
+# ====================
+
+msgid "It is the old book you found in that filthy attic."
+msgstr "Es el libro viejo que encontraste en aquel sucio desván."
+
+msgid "Better take it with you before anyone comes back."
+msgstr "Mejor llévatelo antes de que vuelva alguien."
+
+msgid "You take the book. It is colder than it should be."
+msgstr "Coges el libro. Está más frío de lo que debería."
+
+msgid "You lift the cover. The symbols on the pages seem to move when you look away. You close it."
+msgstr "Levantas la tapa. Los símbolos de las páginas parecen moverse cuando apartas la vista. Lo cierras."
+
+msgid "You slide it a little across the table. Nothing happens."
+msgstr "Lo deslizas un poco sobre la mesa. No ocurre nada."
+
+msgid "You pull it to the edge of the table. You might as well take it."
+msgstr "Lo acercas al borde de la mesa. Ya puestos, podrías cogerlo."
+
+
+# ======
+# BOTTLE
+# ======
+
+msgid "A corked bottle of thick blue liquid. It smells faintly of ozone."
+msgstr "Un frasco tapado con un líquido azul y espeso. Huele levemente a ozono."
+
+msgid "Drink an unknown liquid you found in a dungeon? Not yet."
+msgstr "¿Beber un líquido desconocido encontrado en una mazmorra? Todavía no."
+
+msgid "You take the bottle. The liquid stirs, as if it had noticed you."
+msgstr "Coges el frasco. El líquido se agita, como si se hubiera dado cuenta."
+
+msgid "Better not uncork it until you know what it is."
+msgstr "Mejor no destaparlo hasta saber qué es."
+
+msgid "It is already corked."
+msgstr "Ya está tapado."
+
+msgid "There is nobody here to give it to."
+msgstr "Aquí no hay nadie a quien dárselo."
+
+msgid "If you push it, it will fall off the table."
+msgstr "Si lo empujas, se caerá de la mesa."
+
+msgid "You pull it closer. You might as well take it."
+msgstr "Lo acercas. Ya puestos, podrías cogerlo."
+
+msgid "The liquid does not answer. You are almost sure."
+msgstr "El líquido no contesta. Casi seguro."
