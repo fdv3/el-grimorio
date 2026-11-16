@@ -66,7 +66,7 @@ position = Vector2(212, 108)
 object_name = "strange mushroom"
 examine_text_key = "Its light pulses slowly, and you think you see shapes writhing inside it. You shiver."
 use_text_key = "Use it for what? You cannot reach it from here, and you are glad of that."
-take_text_key = "It is on the other side of the bars. Part of you is relieved."
+take_text_key = "It is out of reach from inside the cell. Part of you is relieved."
 open_text_key = "It is a mushroom. There is nothing in it to open, or that should be opened."
 close_text_key = "It is not something that closes. As far as you know."
 give_text_key = "You have nothing to offer it. You hope it wants nothing from you."
@@ -81,8 +81,8 @@ polygon = PackedVector2Array(-6, -13, 5, -13, 12, -5, 12, 0, 1, 6, 4, 13, -1, 17
 position = Vector2(232, 126)
 object_name = "book"
 examine_text_key = "It seems the old book you found in that filthy attic."
-use_text_key = "You cannot reach it from here. The bars are in the way."
-take_text_key = "You stretch your arm between the bars. It is still far out of reach."
+use_text_key = "You cannot reach it from inside the cell."
+take_text_key = "From inside the cell, it is far out of your reach."
 open_text_key = "You would have to reach it first."
 close_text_key = "It is already closed."
 give_text_key = "A book needs nothing from you."
@@ -113,7 +113,7 @@ talk_to_text_key = "The lock stays silent. Better that way."
 [node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/CellDoorLock" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-23, -23, 23, -23, 23, 23, -23, 23)
 
-[node name="FarDoor" parent="ViewBehindBars/InteractiveObjects" unique_id=1138011476 instance=ExtResource("1_qcjp4")]
+[node name="CorridorDoor" parent="ViewBehindBars/InteractiveObjects" unique_id=1138011476 instance=ExtResource("1_qcjp4")]
 position = Vector2(313, 92)
 object_name = "corridor door"
 examine_text_key = "A heavy wooden door at the end of the corridor. You cannot guess where it leads."
@@ -125,9 +125,9 @@ give_text_key = "There is nobody there to give anything to... Not yet."
 push_text_key = "It is at the far end of the corridor. Your arms are not that long."
 pull_text_key = "From here, you cannot even see whether it has a handle."
 talk_to_text_key = "You call out. Only your own echo answers from the end of the corridor."
-go_to_text_key = "You wish you could. But there is a locked gate between you and that door."
+go_to_text_key = "Step out of the cell first."
 
-[node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/FarDoor" index="0" unique_id=1098636323]
+[node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/CorridorDoor" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-12, 24, 28, 24, 28, -23, 25, -29, 20, -33, 14, -36, 8, -37, 1, -36, -4, -33, -9, -29, -12, -22)
 
 [node name="CellDoorLockOpen" parent="ViewBehindBars/InteractiveObjects" unique_id=508421070 instance=ExtResource("1_qcjp4")]
@@ -185,6 +185,6 @@ text = "Localización 2"
 [editable path="ViewBehindBars/InteractiveObjects/Mushroom"]
 [editable path="ViewBehindBars/InteractiveObjects/Book"]
 [editable path="ViewBehindBars/InteractiveObjects/CellDoorLock"]
-[editable path="ViewBehindBars/InteractiveObjects/FarDoor"]
+[editable path="ViewBehindBars/InteractiveObjects/CorridorDoor"]
 [editable path="ViewBehindBars/InteractiveObjects/CellDoorLockOpen"]
 [editable path="ViewBehindBars/InteractiveObjects/SideDoor"]

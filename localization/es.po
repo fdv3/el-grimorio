@@ -183,8 +183,8 @@ msgstr "Su luz late despacio y te parece ver formas que se retuercen dentro. Te 
 msgid "Use it for what? You cannot reach it from here, and you are glad of that."
 msgstr "¿Usarla para qué? Desde aquí no llegas, y te alegras."
 
-msgid "It is on the other side of the bars. Part of you is relieved."
-msgstr "Está al otro lado de la reja. Una parte de ti respira aliviada."
+msgid "It is out of reach from inside the cell. Part of you is relieved."
+msgstr "Desde la celda no llegas hasta ella. Una parte de ti respira aliviada."
 
 msgid "It is a mushroom. There is nothing in it to open, or that should be opened."
 msgstr "Es una seta. No hay nada en ella que abrir, ni que deba abrirse."
@@ -212,11 +212,11 @@ msgstr "¿Hablar con una seta? Mejor no. Podría contestar."
 msgid "It seems the old book you found in that filthy attic."
 msgstr "Parece el libro viejo que encontraste en aquel sucio desván."
 
-msgid "You cannot reach it from here. The bars are in the way."
-msgstr "Desde aquí no llegas. La reja se interpone."
+msgid "You cannot reach it from inside the cell."
+msgstr "Desde dentro de la celda no llegas."
 
-msgid "You stretch your arm between the bars. It is still far out of reach."
-msgstr "Estiras el brazo entre los barrotes. Aún queda muy lejos."
+msgid "From inside the cell, it is far out of your reach."
+msgstr "Desde la celda, queda muy lejos de tu alcance."
 
 msgid "You would have to reach it first."
 msgstr "Primero tendrías que alcanzarlo."
@@ -267,9 +267,6 @@ msgstr "Desde aquí ni siquiera ves si tiene tirador."
 
 msgid "You call out. Only your own echo answers from the end of the corridor."
 msgstr "Llamas en voz alta. Solo responde tu eco desde el fondo del pasillo."
-
-msgid "You wish you could. But there is a locked gate between you and that door."
-msgstr "Ojalá pudieras. Pero entre tú y esa puerta hay una reja cerrada."
 
 
 # ==============
