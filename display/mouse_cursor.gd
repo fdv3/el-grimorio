@@ -9,9 +9,24 @@ func _ready() -> void:
   # An invisible system cursor instead of MOUSE_MODE_HIDDEN, which on macOS sometimes fails
   # to restore the system cursor when the mouse leaves or re-enters the window.
   var blank: Image = Image.create_empty(1, 1, false, Image.FORMAT_RGBA8)
-  Input.set_custom_mouse_cursor(ImageTexture.create_from_image(blank))
+  var blank_texture: ImageTexture = ImageTexture.create_from_image(blank)
+  for shape in range(Input.CURSOR_HELP + 1):
+    Input.set_custom_mouse_cursor(blank_texture, shape)
   get_window().mouse_exited.connect(cursor.hide)
   get_window().mouse_entered.connect(cursor.show)
+
+func _input(event: InputEvent) -> void:
+  var motion: InputEventMouseMotion = event as InputEventMouseMotion
+  if motion != null and get_viewport().get_visible_rect().has_point(motion.position):
+    _refresh_system_cursor()
+
+## On macOS a fast entry into the window can leave the system arrow on screen, even after the
+## mouse_entered signal. The system only applies the cursor when its shape changes, so
+## switching shape and back forces the blank one again. Only inside the window: macOS keeps
+## sending motion events for a moment after the mouse leaves, and they would hide its cursor.
+func _refresh_system_cursor() -> void:
+  DisplayServer.cursor_set_shape(DisplayServer.CURSOR_CROSS)
+  DisplayServer.cursor_set_shape(DisplayServer.CURSOR_ARROW)
 
 func _process(_delta: float) -> void:
   cursor.position = get_viewport().get_mouse_position().floor()
