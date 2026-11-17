@@ -141,11 +141,13 @@ func execute_action_on_item(item: Item) -> void:
         _selected_item = item
         message_display_requested.emit(_build_context_message())
       else:
-        show_result(tr("Nothing happens."))
+        show_result(item.get_response(_selected_action, "Nothing happens."))
+    GameConstants.ACTION_TAKE when item is InventoryItem:
+      show_result(item.get_response(_selected_action, "It is already in your inventory."))
     GameConstants.ACTION_GO_TO:
       return
     _:
-      show_result(tr("You cannot do that with this object."))
+      show_result(item.get_response(_selected_action, "You cannot do that with this object."))
 
 func _use_selected_item_on(object: InteractiveObject) -> String:
   # The selection can change while the effect plays, so keep the item used.

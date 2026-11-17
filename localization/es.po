@@ -124,6 +124,9 @@ msgstr "La cerradura ya está abierta."
 msgid "You cannot lock it again without the key."
 msgstr "No puedes volver a cerrarla sin la llave."
 
+msgid "It is already in your inventory."
+msgstr "Ya está en tu inventario."
+
 
 # ==
 # UI

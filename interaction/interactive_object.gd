@@ -12,6 +12,10 @@ signal object_left_clicked(object: InteractiveObject)
     input_pickable = value
 ## Item the player gets with Take. Empty: Take only shows its text.
 @export var inventory_item: InventoryItem
+@export var is_navigable: bool = false
+@export var destination_view: View
+
+@export_group("Responses")
 @export var examine_text_key: String = ""
 @export var use_text_key: String = ""
 @export var take_text_key: String = ""
@@ -23,8 +27,6 @@ signal object_left_clicked(object: InteractiveObject)
 @export var talk_to_text_key: String = ""
 ## Shown when the player uses Go to on this object and it does not lead anywhere. Empty: Go to ignores the object.
 @export var go_to_text_key: String = ""
-@export var is_navigable: bool = false
-@export var destination_view: View
 
 var _sound_player: AudioStreamPlayer = null
 

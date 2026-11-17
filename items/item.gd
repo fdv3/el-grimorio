@@ -11,3 +11,37 @@ extends Resource
 @export var effect: String = ""
 ## Strength of the effect: it only works on targets (e.g. locks) of this level or lower.
 @export var level: int = 1
+
+@export_group("Responses")
+@export var use_text_key: String = ""
+@export var take_text_key: String = ""
+@export var open_text_key: String = ""
+@export var close_text_key: String = ""
+@export var give_text_key: String = ""
+@export var push_text_key: String = ""
+@export var pull_text_key: String = ""
+@export var talk_to_text_key: String = ""
+
+## Answer to [param action_id] on this item in the action bar. Examine uses the description instead.
+func get_response(action_id: String, default_text: String) -> String:
+  var key: String = ""
+  match action_id:
+    GameConstants.ACTION_USE:
+      key = use_text_key
+    GameConstants.ACTION_TAKE:
+      key = take_text_key
+    GameConstants.ACTION_OPEN:
+      key = open_text_key
+    GameConstants.ACTION_CLOSE:
+      key = close_text_key
+    GameConstants.ACTION_GIVE:
+      key = give_text_key
+    GameConstants.ACTION_PUSH:
+      key = push_text_key
+    GameConstants.ACTION_PULL:
+      key = pull_text_key
+    GameConstants.ACTION_TALK_TO:
+      key = talk_to_text_key
+  if key.is_empty():
+    return tr(default_text)
+  return tr(key)
