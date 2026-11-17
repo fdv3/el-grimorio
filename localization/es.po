@@ -127,6 +127,9 @@ msgstr "No puedes volver a cerrarla sin la llave."
 msgid "It is already in your inventory."
 msgstr "Ya está en tu inventario."
 
+msgid "You would have to pick it up first."
+msgstr "Tendrías que cogerlo primero."
+
 
 # ==
 # UI

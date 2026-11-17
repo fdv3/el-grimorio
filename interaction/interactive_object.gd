@@ -31,19 +31,21 @@ signal object_left_clicked(object: InteractiveObject)
 var _sound_player: AudioStreamPlayer = null
 
 func _ready() -> void:
+  if object_name.is_empty() and inventory_item != null:
+    object_name = inventory_item.item_name
   mouse_entered.connect(_on_mouse_entered)
   mouse_exited.connect(_on_mouse_exited)
   input_event.connect(_on_input_event)
 
 func examine() -> String:
-  if examine_text_key.is_empty():
-    return tr("There is nothing remarkable about this object.")
-  return tr(examine_text_key)
+  if examine_text_key.is_empty() and inventory_item != null:
+    return tr(inventory_item.description)
+  return _respond(examine_text_key, GameConstants.ACTION_EXAMINE, "There is nothing remarkable about this object.")
 
 func use() -> String:
-  if use_text_key.is_empty():
-    return tr("You cannot do that with this object.")
-  return tr(use_text_key)
+  if use_text_key.is_empty() and inventory_item != null:
+    return tr("You would have to pick it up first.")
+  return _respond(use_text_key, GameConstants.ACTION_USE, "You cannot do that with this object.")
 
 func take() -> String:
   if take_text_key.is_empty():
@@ -51,34 +53,30 @@ func take() -> String:
   return tr(take_text_key)
 
 func open() -> String:
-  if open_text_key.is_empty():
-    return tr("You cannot open this object.")
-  return tr(open_text_key)
+  return _respond(open_text_key, GameConstants.ACTION_OPEN, "You cannot open this object.")
 
 func close() -> String:
-  if close_text_key.is_empty():
-    return tr("You cannot close this object.")
-  return tr(close_text_key)
+  return _respond(close_text_key, GameConstants.ACTION_CLOSE, "You cannot close this object.")
 
 func give() -> String:
-  if give_text_key.is_empty():
-    return tr("You cannot give anything to this object.")
-  return tr(give_text_key)
+  return _respond(give_text_key, GameConstants.ACTION_GIVE, "You cannot give anything to this object.")
 
 func push() -> String:
-  if push_text_key.is_empty():
-    return tr("You cannot push this object.")
-  return tr(push_text_key)
+  return _respond(push_text_key, GameConstants.ACTION_PUSH, "You cannot push this object.")
 
 func pull() -> String:
-  if pull_text_key.is_empty():
-    return tr("You cannot pull this object.")
-  return tr(pull_text_key)
+  return _respond(pull_text_key, GameConstants.ACTION_PULL, "You cannot pull this object.")
 
 func talk_to() -> String:
-  if talk_to_text_key.is_empty():
-    return tr("You cannot talk to this object.")
-  return tr(talk_to_text_key)
+  return _respond(talk_to_text_key, GameConstants.ACTION_TALK_TO, "You cannot talk to this object.")
+
+## Own text if it has one; otherwise, the answer of the item it becomes in the inventory.
+func _respond(own_key: String, action_id: String, default_text: String) -> String:
+  if not own_key.is_empty():
+    return tr(own_key)
+  if inventory_item != null:
+    return inventory_item.get_response(action_id, default_text)
+  return tr(default_text)
 
 func _on_mouse_entered() -> void:
   object_mouse_entered.emit(self)

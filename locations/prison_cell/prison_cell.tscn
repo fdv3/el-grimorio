@@ -207,17 +207,12 @@ polygon = PackedVector2Array(32, -31, 32, -22, 28, -16, 11, -11, 11, -2, 17, 5, 
 
 [node name="Book" parent="ViewBeyondBars/InteractiveObjects" unique_id=19426154 instance=ExtResource("1_qcjp4")]
 position = Vector2(130, 130)
-object_name = "book"
 inventory_item = ExtResource("12_mv0bg")
-examine_text_key = "It is the old book you found in that filthy attic."
 use_text_key = "Better take it with you before anyone comes back."
 take_text_key = "You take the book. It is colder than it should be."
-open_text_key = "You lift the cover. The symbols on the pages seem to move when you look away. You close it."
-close_text_key = "It is already closed."
 give_text_key = "A book needs nothing from you."
 push_text_key = "You slide it a little across the table. Nothing happens."
 pull_text_key = "You pull it to the edge of the table. You might as well take it."
-talk_to_text_key = "Books speak; they do not listen. And this one, closed, says nothing."
 
 [node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/Book" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(17, 19, 40, -1, 38, -21, -9, -22, -41, 1, -41, 15, -36, 20, -14, 23)
@@ -229,17 +224,11 @@ centered = false
 
 [node name="Bottle" parent="ViewBeyondBars/InteractiveObjects" unique_id=138497404 instance=ExtResource("1_qcjp4")]
 position = Vector2(50, 106)
-object_name = "bottle"
 inventory_item = ExtResource("13_4gu5d")
-examine_text_key = "A corked bottle of thick blue liquid. It smells faintly of ozone."
-use_text_key = "Drink an unknown liquid you found in a dungeon? Not yet."
 take_text_key = "You take the bottle. The liquid stirs, as if it had noticed you."
-open_text_key = "Better not uncork it without a good reason."
-close_text_key = "It is already corked."
 give_text_key = "There is nobody here to give it to."
 push_text_key = "If you push it, it will fall off the table."
 pull_text_key = "You pull it closer. You might as well take it."
-talk_to_text_key = "The liquid does not answer. You are almost sure."
 
 [node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/Bottle" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-15, 43, 17, 43, 24, 37, 24, 0, 11, -12, 11, -21, 16, -25, 16, -30, 12, -32, 12, -42, 8, -46, -5, -46, -9, -43, -9, -32, -12, -29, -12, -23, -7, -21, -7, -12, -21, 0, -21, 37)
