@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://c3ijyckdjghf" path="res://locations/prison_cell/view_beyond_bars.png" id="11_8pwqn"]
 [ext_resource type="Texture2D" uid="uid://cp41pt2m4phdw" path="res://locations/prison_cell/book.png" id="12_nrbi5"]
 [ext_resource type="Texture2D" uid="uid://cgsgnosnci43n" path="res://locations/prison_cell/potion.png" id="13_rdpn1"]
+[ext_resource type="Texture2D" uid="uid://dkx28t4vs2a6c" path="res://locations/prison_cell/view_through_side_door.png" id="14_mgb4w"]
 
 [node name="PrisonCell" type="Node2D" unique_id=63731835 node_paths=PackedStringArray("default_view")]
 script = ExtResource("1_3ogqv")
@@ -285,6 +286,58 @@ talk_to_text_key = "The lock stays silent. Better that way."
 [node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/CorridorDoorLock" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-10, 14, 9, 14, 9, -11, 0, -14, -10, -10)
 
+[node name="SideDoor" parent="ViewBeyondBars/InteractiveObjects" unique_id=320316084 node_paths=PackedStringArray("destination_view") instance=ExtResource("1_qcjp4")]
+position = Vector2(558, 190)
+object_name = "side door"
+examine_text_key = "A barred door in the side wall. Something hangs in the darkness behind it."
+use_text_key = "Doors are for opening and going through."
+take_text_key = "It is set into the wall. It is not going anywhere."
+open_text_key = "It is locked. And something tells you it is better that way."
+close_text_key = "It is already closed, and locked."
+give_text_key = "Whatever is in there is in no state to take anything."
+push_text_key = "You push. The bars do not give. Something inside creaks softly."
+pull_text_key = "You pull. The bars do not give an inch."
+talk_to_text_key = "You call through the bars. No answer. Only a smell you would rather not recognise."
+is_navigable = true
+destination_view = NodePath("../../../ViewThroughSideDoor")
+
+[node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/SideDoor" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(-12, 24, 68, 71, 68, -241, 57, -259, 41, -269, 24, -269, 7, -259, -4, -243, -12, -216)
+
+[node name="SideDoorLock" parent="ViewBeyondBars/InteractiveObjects" unique_id=794114621 instance=ExtResource("1_qcjp4")]
+position = Vector2(614, 115)
+script = ExtResource("3_ksh20")
+lock_level = 100
+is_locked = true
+too_strong_text_key = "Whatever is behind this door was meant to stay there."
+unlock_sound = null
+object_name = "lock"
+examine_text_key = "An old, rusty lock, crusted with something dark."
+use_text_key = "You have nothing to open it with."
+take_text_key = "It is firmly fixed to the door."
+open_text_key = "It will not open. You are not sure you want it to."
+close_text_key = "It is already locked. Good."
+give_text_key = "A lock only accepts one thing: its key."
+push_text_key = "You push it. It does not even move."
+pull_text_key = "You pull at it. It holds firm."
+talk_to_text_key = "The lock stays silent. Better that way."
+
+[node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/SideDoorLock" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(-12, 23, 10, 27, 10, -23, -12, -25)
+
+[node name="ViewThroughSideDoor" type="Node2D" parent="." unique_id=1235879703]
+visible = false
+script = ExtResource("6_dxs40")
+
+[node name="Background" type="Node2D" parent="ViewThroughSideDoor" unique_id=1498338372]
+
+[node name="Image" type="Sprite2D" parent="ViewThroughSideDoor/Background" unique_id=116086523]
+position = Vector2(-160, -114)
+texture = ExtResource("14_mgb4w")
+centered = false
+
+[node name="InteractiveObjects" type="Node2D" parent="ViewThroughSideDoor" unique_id=1445437496]
+
 [editable path="ViewBehindBars/InteractiveObjects/CellDoor"]
 [editable path="ViewBehindBars/InteractiveObjects/Mushroom"]
 [editable path="ViewBehindBars/InteractiveObjects/Book"]
@@ -297,3 +350,5 @@ polygon = PackedVector2Array(-10, 14, 9, 14, 9, -11, 0, -14, -10, -10)
 [editable path="ViewBeyondBars/InteractiveObjects/Bottle"]
 [editable path="ViewBeyondBars/InteractiveObjects/CorridorDoor"]
 [editable path="ViewBeyondBars/InteractiveObjects/CorridorDoorLock"]
+[editable path="ViewBeyondBars/InteractiveObjects/SideDoor"]
+[editable path="ViewBeyondBars/InteractiveObjects/SideDoorLock"]

@@ -492,3 +492,49 @@ msgstr "Tiras de ella. Aguanta firme."
 
 msgid "This lock will only yield to its own key."
 msgstr "Esta cerradura solo cederá ante su propia llave."
+
+
+# ======================
+# SIDE DOOR (UP CLOSE)
+# ======================
+
+msgid "A barred door in the side wall. Something hangs in the darkness behind it."
+msgstr "Una puerta de barrotes en la pared lateral. Algo cuelga en la oscuridad tras ella."
+
+msgid "It is set into the wall. It is not going anywhere."
+msgstr "Está empotrada en el muro. No va a ir a ninguna parte."
+
+msgid "It is locked. And something tells you it is better that way."
+msgstr "Está cerrada con llave. Y algo te dice que es mejor así."
+
+msgid "It is already closed, and locked."
+msgstr "Ya está cerrada, y con llave."
+
+msgid "Whatever is in there is in no state to take anything."
+msgstr "Lo que hay ahí dentro no está en condiciones de coger nada."
+
+msgid "You push. The bars do not give. Something inside creaks softly."
+msgstr "Empujas. Los barrotes no ceden. Algo cruje suavemente dentro."
+
+msgid "You pull. The bars do not give an inch."
+msgstr "Tiras. Los barrotes no ceden ni un milímetro."
+
+msgid "You call through the bars. No answer. Only a smell you would rather not recognise."
+msgstr "Llamas entre los barrotes. Nadie responde. Solo un olor que preferirías no reconocer."
+
+
+# ==============
+# SIDE DOOR LOCK
+# ==============
+
+msgid "An old, rusty lock, crusted with something dark."
+msgstr "Una cerradura vieja y oxidada, cubierta de algo oscuro."
+
+msgid "It will not open. You are not sure you want it to."
+msgstr "No se abre. No estás seguro de querer que se abra."
+
+msgid "It is already locked. Good."
+msgstr "Ya está cerrada con llave. Mejor."
+
+msgid "Whatever is behind this door was meant to stay there."
+msgstr "Lo que haya tras esta puerta debía quedarse ahí."
