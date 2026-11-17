@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://8834y8d5sqws" path="res://locations/prison_cell/cell_door_closed.png" id="6_gmsqs"]
 [ext_resource type="AudioStream" uid="uid://ccrbjnhjl07cg" path="res://interaction/door_hinge.wav" id="6_n4phu"]
 [ext_resource type="Texture2D" uid="uid://c3ijyckdjghf" path="res://locations/prison_cell/view_beyond_bars.png" id="11_8pwqn"]
+[ext_resource type="Resource" uid="uid://ntjjx0t6kksi" path="res://items/objects/book.tres" id="12_mv0bg"]
 [ext_resource type="Texture2D" uid="uid://cp41pt2m4phdw" path="res://locations/prison_cell/book.png" id="12_nrbi5"]
 [ext_resource type="Resource" uid="uid://bsx2ssktyeivk" path="res://items/objects/bottle.tres" id="13_4gu5d"]
 [ext_resource type="Texture2D" uid="uid://cgsgnosnci43n" path="res://locations/prison_cell/potion.png" id="13_rdpn1"]
@@ -207,6 +208,7 @@ polygon = PackedVector2Array(32, -31, 32, -22, 28, -16, 11, -11, 11, -2, 17, 5, 
 [node name="Book" parent="ViewBeyondBars/InteractiveObjects" unique_id=19426154 instance=ExtResource("1_qcjp4")]
 position = Vector2(130, 130)
 object_name = "book"
+inventory_item = ExtResource("12_mv0bg")
 examine_text_key = "It is the old book you found in that filthy attic."
 use_text_key = "Better take it with you before anyone comes back."
 take_text_key = "You take the book. It is colder than it should be."

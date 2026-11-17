@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="InventoryItem" format=3 uid="uid://ntjjx0t6kksi"]
+
+[ext_resource type="Texture2D" uid="uid://da715mns1ogoh" path="res://items/objects/book.png" id="1_dwhb4"]
+[ext_resource type="Script" uid="uid://d25xcfmob34q" path="res://items/inventory_item.gd" id="1_ld4o0"]
+
+[resource]
+script = ExtResource("1_ld4o0")
+id = "book"
+item_name = "book"
+icon = ExtResource("1_dwhb4")
+description = "It is the old book you found in that filthy attic."
+needs_target = false
+metadata/_custom_type_script = "uid://d25xcfmob34q"
