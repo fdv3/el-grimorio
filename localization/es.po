@@ -412,8 +412,8 @@ msgstr "¿Beber un líquido desconocido encontrado en una mazmorra? Todavía no.
 msgid "You take the bottle. The liquid stirs, as if it had noticed you."
 msgstr "Coges el frasco. El líquido se agita, como si se hubiera dado cuenta."
 
-msgid "Better not uncork it until you know what it is."
-msgstr "Mejor no destaparlo hasta saber qué es."
+msgid "Better not uncork it without a good reason."
+msgstr "Mejor no destaparlo sin un buen motivo."
 
 msgid "It is already corked."
 msgstr "Ya está tapado."

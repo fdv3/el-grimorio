@@ -43,6 +43,8 @@ open_image = NodePath("Open")
 revealed_objects = [NodePath("../CellDoorLockOpen"), NodePath("../SideDoor")]
 hinge_sound = ExtResource("6_n4phu")
 object_name = "cell door"
+is_navigable = true
+destination_view = NodePath("../../../ViewBeyondBars")
 examine_text_key = "The cell door, made of the same rusty iron as the bars."
 use_text_key = "Doors are for opening and going through."
 take_text_key = "It is hinged to the bars. It is not going anywhere."
@@ -50,8 +52,6 @@ give_text_key = "There is nobody at the door to give anything to."
 push_text_key = "The iron creaks under your hands."
 pull_text_key = "You shake the door. The whole gate rattles, but nothing more."
 talk_to_text_key = "You shout for help through the bars... Silence."
-is_navigable = true
-destination_view = NodePath("../../../ViewBeyondBars")
 
 [node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/CellDoor" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-134, -268, 134, -268, 134, 116, -134, 116)
@@ -234,7 +234,7 @@ inventory_item = ExtResource("13_4gu5d")
 examine_text_key = "A corked bottle of thick blue liquid. It smells faintly of ozone."
 use_text_key = "Drink an unknown liquid you found in a dungeon? Not yet."
 take_text_key = "You take the bottle. The liquid stirs, as if it had noticed you."
-open_text_key = "Better not uncork it until you know what it is."
+open_text_key = "Better not uncork it without a good reason."
 close_text_key = "It is already corked."
 give_text_key = "There is nobody here to give it to."
 push_text_key = "If you push it, it will fall off the table."
@@ -257,6 +257,7 @@ is_open = false
 revealed_objects = []
 hinge_sound = null
 object_name = "corridor door"
+is_navigable = true
 examine_text_key = "A heavy wooden door. The only way out of here, as far as you can see."
 use_text_key = "Doors are for opening and going through."
 take_text_key = "You are trying to get out, not to take the door with you."
@@ -264,7 +265,6 @@ give_text_key = "There is nobody behind it to give anything to. You hope."
 push_text_key = "You lean on the wood. It is thick and solid."
 pull_text_key = "You pull at the edge of the door. It does not move."
 talk_to_text_key = "You put your ear to the wood. Nothing on the other side. Or nothing that breathes."
-is_navigable = true
 
 [node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/CorridorDoor" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-12, 24, 69, 24, 69, -67, 64, -76, 56, -87, 44, -94, 28, -96, 15, -94, 3, -88, -6, -79, -12, -68)
@@ -293,6 +293,8 @@ polygon = PackedVector2Array(-10, 14, 9, 14, 9, -11, 0, -14, -10, -10)
 [node name="SideDoor" parent="ViewBeyondBars/InteractiveObjects" unique_id=320316084 node_paths=PackedStringArray("destination_view") instance=ExtResource("1_qcjp4")]
 position = Vector2(558, 190)
 object_name = "side door"
+is_navigable = true
+destination_view = NodePath("../../../ViewThroughSideDoor")
 examine_text_key = "A barred door in the side wall. Something hangs in the darkness behind it."
 use_text_key = "Doors are for opening and going through."
 take_text_key = "It is set into the wall. It is not going anywhere."
@@ -302,8 +304,6 @@ give_text_key = "Whatever is in there is in no state to take anything."
 push_text_key = "You push. The bars do not give. Something inside creaks softly."
 pull_text_key = "You pull. The bars do not give an inch."
 talk_to_text_key = "You call through the bars. No answer. Only a smell you would rather not recognise."
-is_navigable = true
-destination_view = NodePath("../../../ViewThroughSideDoor")
 
 [node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/SideDoor" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-12, 24, 68, 71, 68, -241, 57, -259, 41, -269, 24, -269, 7, -259, -4, -243, -12, -216)
