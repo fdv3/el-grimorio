@@ -130,6 +130,12 @@ msgstr "Ya está en tu inventario."
 msgid "You would have to pick it up first."
 msgstr "Tendrías que cogerlo primero."
 
+msgid "You recover {amount} essence."
+msgstr "Recuperas {amount} de esencia."
+
+msgid "You lose {amount} essence."
+msgstr "Pierdes {amount} de esencia."
+
 
 # ==
 # UI
@@ -432,6 +438,9 @@ msgstr "Lo acercas. Ya puestos, podrías cogerlo."
 
 msgid "The liquid does not answer. You are almost sure."
 msgstr "El líquido no contesta. Casi seguro."
+
+msgid "You uncork the bottle and drink. An icy tingle runs through your veins."
+msgstr "Destapas el frasco y bebes. Un hormigueo helado te recorre las venas."
 
 
 # ===========================

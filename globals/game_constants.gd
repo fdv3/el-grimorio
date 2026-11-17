@@ -31,3 +31,8 @@ const NAME_TAG_SPELL: String = "spell"
 const EFFECT_OPEN_LOCKS: String = "open_locks"
 ## Tag that marks the result of an action, so the message bar can color it apart from the context line.
 const MESSAGE_TAG_RESULT: String = "result"
+const FACT_BOTTLE_RESTORES_ESSENCE: String = "bottle_restores_essence"
+## Every fact the player can find out. Character warns about any fact not listed here.
+const FACTS: Array[String] = [
+  FACT_BOTTLE_RESTORES_ESSENCE
+]

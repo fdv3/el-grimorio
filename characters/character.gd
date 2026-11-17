@@ -30,6 +30,8 @@ var _humanity: int = GameConstants.MAX_HUMANITY
     humanity_changed.emit()
 var inventory: Inventory = Inventory.new()
 var _learned_spells: Array[Spell] = []
+## Facts the character has found out, from GameConstants.FACTS.
+var _known_facts: Array[String] = []
 
 func _ready() -> void:
   inventory.money = starting_money
@@ -60,3 +62,16 @@ func spend_essence(amount: int) -> bool:
     return false
   essence -= amount
   return true
+
+func learn_fact(fact: String) -> void:
+  _check_fact(fact)
+  if not _known_facts.has(fact):
+    _known_facts.append(fact)
+
+func knows(fact: String) -> bool:
+  _check_fact(fact)
+  return _known_facts.has(fact)
+
+func _check_fact(fact: String) -> void:
+  if not GameConstants.FACTS.has(fact):
+    push_warning("Unknown fact \"%s\": add it to GameConstants.FACTS." % fact)

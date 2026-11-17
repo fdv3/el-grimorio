@@ -1,10 +1,13 @@
-[gd_resource type="Resource" script_class="InventoryItem" format=3 uid="uid://bsx2ssktyeivk"]
+[gd_resource type="Resource" script_class="EssencePotion" format=3 uid="uid://bsx2ssktyeivk"]
 
 [ext_resource type="Texture2D" uid="uid://byoovmce0ddav" path="res://items/objects/bottle.png" id="1_hyb5m"]
-[ext_resource type="Script" uid="uid://d25xcfmob34q" path="res://items/inventory_item.gd" id="1_jigk2"]
+[ext_resource type="Script" uid="uid://d118f0so7fb0i" path="res://items/essence_potion.gd" id="2_hyb5m"]
 
 [resource]
-script = ExtResource("1_jigk2")
+script = ExtResource("2_hyb5m")
+essence_change = 2
+required_fact = "bottle_restores_essence"
+drink_text_key = "You uncork the bottle and drink. An icy tingle runs through your veins."
 id = "bottle"
 item_name = "bottle"
 icon = ExtResource("1_hyb5m")

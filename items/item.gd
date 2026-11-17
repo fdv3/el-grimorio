@@ -45,3 +45,7 @@ func get_response(action_id: String, default_text: String) -> String:
   if key.is_empty():
     return tr(default_text)
   return tr(key)
+
+## Use on an item that does not need a target. Override it in items that do something.
+func use_alone(_player: PlayerCharacter) -> String:
+  return get_response(GameConstants.ACTION_USE, "Nothing happens.")
