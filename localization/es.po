@@ -426,3 +426,23 @@ msgstr "Lo acercas. Ya puestos, podrías cogerlo."
 
 msgid "The liquid does not answer. You are almost sure."
 msgstr "El líquido no contesta. Casi seguro."
+
+
+# ===========================
+# GLOWING MUSHROOM (UP CLOSE)
+# ===========================
+
+msgid "Up close, its light pulses like a slow heartbeat. Something moves under the cap."
+msgstr "De cerca, su luz late como un corazón lento. Algo se mueve bajo el sombrerillo."
+
+msgid "You do not want to know what it could be used for."
+msgstr "No quieres saber para qué podría servir."
+
+msgid "You reach for it. Your hand stops on its own, an inch away."
+msgstr "Alargas la mano. Se detiene sola, a un dedo de distancia."
+
+msgid "Touch it? No way!"
+msgstr "¿Tocarla? ¡Ni hablar!"
+
+msgid "You get closer. For a moment, you think it whispers your name."
+msgstr "Te acercas. Por un instante, crees que susurra tu nombre."
