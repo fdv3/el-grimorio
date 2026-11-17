@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="InventoryItem" format=3 uid="uid://bsx2ssktyeivk"]
+
+[ext_resource type="Texture2D" uid="uid://byoovmce0ddav" path="res://items/objects/bottle.png" id="1_hyb5m"]
+[ext_resource type="Script" uid="uid://d25xcfmob34q" path="res://items/inventory_item.gd" id="1_jigk2"]
+
+[resource]
+script = ExtResource("1_jigk2")
+id = "bottle"
+item_name = "bottle"
+icon = ExtResource("1_hyb5m")
+description = "A corked bottle of thick blue liquid. It smells faintly of ozone."
+needs_target = false
+metadata/_custom_type_script = "uid://d25xcfmob34q"

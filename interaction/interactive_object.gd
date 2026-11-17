@@ -10,7 +10,8 @@ signal object_left_clicked(object: InteractiveObject)
   set(value):
     is_active = value
     input_pickable = value
-@export var inventory_icon: Texture2D
+## Item the player gets with Take. Empty: Take only shows its text.
+@export var inventory_item: InventoryItem
 @export var examine_text_key: String = ""
 @export var use_text_key: String = ""
 @export var take_text_key: String = ""
@@ -89,8 +90,13 @@ func _on_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> voi
       object_left_clicked.emit(self)
       get_viewport().set_input_as_handled() # Does not stop _unhandled_input() handlers: they run earlier and have already received this click.
 
-func is_inventory_item() -> bool:
-  return inventory_icon != null
+## Removes the object from the scene and returns the item it becomes in the inventory, or null if it cannot be taken.
+func pick_up() -> InventoryItem:
+  if inventory_item == null:
+    return null
+  is_active = false
+  hide()
+  return inventory_item
 
 ## Returns why [param item] has no effect on this object, or an empty string if it has one.
 ## Separate from receive_item() so the essence (in case of a spell) can be checked before the effect is applied.

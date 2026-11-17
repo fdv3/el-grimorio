@@ -96,6 +96,9 @@ func execute_action(object: InteractiveObject) -> void:
         message = object.use()
     GameConstants.ACTION_TAKE:
       message = object.take()
+      var item: InventoryItem = object.pick_up()
+      if item != null:
+        _player_character.inventory.add_item(item)
     GameConstants.ACTION_OPEN:
       message = object.open()
     GameConstants.ACTION_CLOSE:

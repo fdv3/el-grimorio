@@ -12,6 +12,7 @@
 [ext_resource type="AudioStream" uid="uid://ccrbjnhjl07cg" path="res://interaction/door_hinge.wav" id="6_n4phu"]
 [ext_resource type="Texture2D" uid="uid://c3ijyckdjghf" path="res://locations/prison_cell/view_beyond_bars.png" id="11_8pwqn"]
 [ext_resource type="Texture2D" uid="uid://cp41pt2m4phdw" path="res://locations/prison_cell/book.png" id="12_nrbi5"]
+[ext_resource type="Resource" uid="uid://bsx2ssktyeivk" path="res://items/objects/bottle.tres" id="13_4gu5d"]
 [ext_resource type="Texture2D" uid="uid://cgsgnosnci43n" path="res://locations/prison_cell/potion.png" id="13_rdpn1"]
 [ext_resource type="Texture2D" uid="uid://dkx28t4vs2a6c" path="res://locations/prison_cell/view_through_side_door.png" id="14_mgb4w"]
 
@@ -227,6 +228,7 @@ centered = false
 [node name="Bottle" parent="ViewBeyondBars/InteractiveObjects" unique_id=138497404 instance=ExtResource("1_qcjp4")]
 position = Vector2(50, 106)
 object_name = "bottle"
+inventory_item = ExtResource("13_4gu5d")
 examine_text_key = "A corked bottle of thick blue liquid. It smells faintly of ozone."
 use_text_key = "Drink an unknown liquid you found in a dungeon? Not yet."
 take_text_key = "You take the bottle. The liquid stirs, as if it had noticed you."
