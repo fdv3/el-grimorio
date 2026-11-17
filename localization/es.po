@@ -446,3 +446,49 @@ msgstr "¿Tocarla? ¡Ni hablar!"
 
 msgid "You get closer. For a moment, you think it whispers your name."
 msgstr "Te acercas. Por un instante, crees que susurra tu nombre."
+
+
+# ===========================
+# CORRIDOR DOOR (UP CLOSE)
+# ===========================
+
+msgid "A heavy wooden door. The only way out of here, as far as you can see."
+msgstr "Una pesada puerta de madera. La única salida, por lo que ves."
+
+msgid "You are trying to get out, not to take the door with you."
+msgstr "Intentas salir, no llevarte la puerta."
+
+msgid "There is nobody behind it to give anything to. You hope."
+msgstr "No hay nadie al otro lado a quien darle nada. Eso esperas."
+
+msgid "You lean on the wood. It is thick and solid."
+msgstr "Te apoyas en la madera. Es gruesa y maciza."
+
+msgid "You pull at the edge of the door. It does not move."
+msgstr "Tiras del borde de la puerta. No se mueve."
+
+msgid "You put your ear to the wood. Nothing on the other side. Or nothing that breathes."
+msgstr "Pegas la oreja a la madera. Nada al otro lado. O nada que respire."
+
+
+# ==================
+# CORRIDOR DOOR LOCK
+# ==================
+
+msgid "A lock newer than the door, solid and well oiled. Someone takes care of it."
+msgstr "Una cerradura más nueva que la puerta, sólida y bien engrasada. Alguien la cuida."
+
+msgid "You have nothing to open it with."
+msgstr "No tienes con qué abrirla."
+
+msgid "Not without its key. Wherever it is."
+msgstr "No sin su llave. Esté donde esté."
+
+msgid "You push it. It does not even move."
+msgstr "La empujas. Ni siquiera se mueve."
+
+msgid "You pull at it. It holds firm."
+msgstr "Tiras de ella. Aguanta firme."
+
+msgid "This lock will only yield to its own key."
+msgstr "Esta cerradura solo cederá ante su propia llave."
