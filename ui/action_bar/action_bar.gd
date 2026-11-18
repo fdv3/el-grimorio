@@ -19,8 +19,6 @@ signal hovered_item_changed(item: Item)
 @onready var inventory_panel: InventoryPanel = %InventoryPanel
 @onready var hud_panel: HUDPanel = %HUDPanel
 
-var _player_character: PlayerCharacter
-
 func _ready() -> void:
   navigation_panel.action_selected.connect(_on_action_selected)
   navigation_panel.go_back_pressed.connect(_on_go_back_pressed)
@@ -64,8 +62,5 @@ func _color_tags(message: String) -> String:
   return message
 
 func set_player_character(new_player: PlayerCharacter) -> void:
-  if _player_character == new_player:
-    return
-  _player_character = new_player
-  inventory_panel.set_player_character(_player_character)
-  hud_panel.set_player_character(_player_character)
+  inventory_panel.set_player_character(new_player)
+  hud_panel.set_player_character(new_player)
