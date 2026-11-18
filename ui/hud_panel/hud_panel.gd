@@ -1,8 +1,8 @@
 class_name HUDPanel
 extends PanelContainer
 
-signal spell_selected(spell: Spell)
-signal spell_hovered(spell: Spell)
+signal spell_selected(spell: Item)
+signal spell_hovered(spell: Item)
 
 @onready var essence_amount: Label = %Essence/Amount
 @onready var humanity_amount: Label = %Humanity/Header/Amount
@@ -17,10 +17,10 @@ func _ready() -> void:
   spell_carousel.item_hovered.connect(_on_spell_hovered)
 
 func _on_spell_selected(item: Item) -> void:
-  spell_selected.emit(item as Spell)
+  spell_selected.emit(item)
 
 func _on_spell_hovered(item: Item) -> void:
-  spell_hovered.emit(item as Spell)
+  spell_hovered.emit(item)
 
 func _refresh_spell_view() -> void:
   spell_carousel.set_items(_player_character.get_learned_spells())

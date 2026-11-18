@@ -1,8 +1,8 @@
 class_name InventoryPanel
 extends PanelContainer
 
-signal item_selected(item: InventoryItem)
-signal item_hovered(item: InventoryItem)
+signal item_selected(item: Item)
+signal item_hovered(item: Item)
 
 @onready var money_amount: Label = %InventoryContent/MoneySlot/Amount
 @onready var item_carousel: Carousel = %InventoryContent/ItemCarousel
@@ -18,10 +18,10 @@ func _refresh_inventory_view() -> void:
   item_carousel.set_items(_player_character.inventory.get_items())
 
 func _on_item_selected(item: Item) -> void:
-  item_selected.emit(item as InventoryItem)
+  item_selected.emit(item)
 
 func _on_item_hovered(item: Item) -> void:
-  item_hovered.emit(item as InventoryItem)
+  item_hovered.emit(item)
 
 func set_player_character(new_player: PlayerCharacter) -> void:
   _player_character = new_player
