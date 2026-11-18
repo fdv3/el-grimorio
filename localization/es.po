@@ -161,6 +161,12 @@ msgstr "Abrir cerraduras I"
 msgid "A simple spell that opens ordinary locks."
 msgstr "Un hechizo sencillo que abre cerraduras corrientes."
 
+msgid "Telekinesis"
+msgstr "Telequinesis"
+
+msgid "It draws to you an object you cannot reach."
+msgstr "Atrae hacia ti un objeto que no alcanzas."
+
 
 # ==============================
 # PRISON CELL - VIEW BEHIND BARS
