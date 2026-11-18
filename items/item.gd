@@ -11,6 +11,8 @@ extends Resource
 @export var effect: String = ""
 ## Strength of the effect: it only works on targets (e.g. locks) of this level or lower.
 @export var level: int = 1
+## Page shown in the overlay when the item is used or opened. Empty: the item has no page.
+@export var page_scene: PackedScene
 
 @export_group("Responses")
 @export var use_text_key: String = ""

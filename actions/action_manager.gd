@@ -6,6 +6,8 @@ extends Node
 ## [param message] is already translated, with names marked as [object], [item] or [spell], and results as [result].
 signal message_display_requested(message: String)
 signal navigation_requested(destination_view: View)
+signal page_requested(page_scene: PackedScene)
+signal page_close_requested
 
 var _selected_action: String = ""
 ## Item waiting for its target after "Use X with".
@@ -19,6 +21,8 @@ var _showing_result: bool = false
 var _player_character: PlayerCharacter = null
 ## True while a spell effect plays: new actions are ignored until its result is shown.
 var _is_busy: bool = false
+## Item whose page is shown in the overlay, or null.
+var _open_page_item: Item = null
 
 func select_action(action_id: String) -> void:
   if _is_busy:
@@ -47,6 +51,10 @@ func set_hovered_item(item: Item) -> void:
     return
   _hovered_item = item
   _refresh_hover_message(item != null)
+
+## Called when the overlay closes, whatever closed it (Close, a click outside or Esc).
+func clear_open_page() -> void:
+  _open_page_item = null
 
 ## A result stays when the mouse leaves something and is replaced when it enters something else.
 func _refresh_hover_message(entered: bool) -> void:
@@ -134,6 +142,13 @@ func execute_action_on_item(item: Item) -> void:
     show_result(tr("Nothing happens."))
     return
   match _selected_action:
+    GameConstants.ACTION_USE, GameConstants.ACTION_OPEN when item.page_scene != null:
+      _open_page_item = item
+      show_result("")
+      page_requested.emit(item.page_scene)
+    GameConstants.ACTION_CLOSE when item == _open_page_item:
+      show_result("")
+      page_close_requested.emit()
     GameConstants.ACTION_EXAMINE:
       show_result(tr(item.description))
     GameConstants.ACTION_USE:

@@ -6,6 +6,7 @@ extends Node2D
 @onready var current_location: Location = $Locations/PrisonCell
 @onready var action_bar: ActionBar = %ActionBar
 @onready var player_character: PlayerCharacter = $PlayerCharacter
+@onready var overlay: Overlay = %Overlay
 
 func _ready() -> void:
   navigation_manager.initialize(current_location.default_view)
@@ -21,6 +22,9 @@ func _ready() -> void:
   interaction_manager.background_clicked.connect(action_manager.cancel_action)
   action_manager.message_display_requested.connect(action_bar.show_message)
   action_manager.navigation_requested.connect(navigation_manager.change_view)
+  action_manager.page_requested.connect(overlay.open)
+  action_manager.page_close_requested.connect(overlay.close)
+  overlay.closed.connect(action_manager.clear_open_page)
 
 func _on_go_back_requested() -> void:
   action_manager.show_result(navigation_manager.go_back())

@@ -200,6 +200,7 @@ position = Vector2(130, 130)
 inventory_item = ExtResource("12_mv0bg")
 use_text_key = "Better take it with you before anyone comes back."
 take_text_key = "You take the book. It is colder than it should be."
+open_text_key = "You lift the cover. The symbols on the pages seem to move when you look away. You close it."
 give_text_key = "A book needs nothing from you."
 push_text_key = "You slide it a little across the table. Nothing happens."
 pull_text_key = "You pull it to the edge of the table. You might as well take it."

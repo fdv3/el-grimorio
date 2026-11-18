@@ -3,16 +3,19 @@ extends Control
 ## Shows a page (open book, note...) over the play area and dims the scene. The action bar stays visible.
 ## A click outside the page or Esc closes it.
 
+signal closed
+
 @onready var _content: CenterContainer = $Content
 
-func open(page: Control) -> void:
+func open(page_scene: PackedScene) -> void:
   _clear_content()
-  _content.add_child(page)
+  _content.add_child(page_scene.instantiate())
   show()
 
 func close() -> void:
   _clear_content()
   hide()
+  closed.emit()
 
 func _clear_content() -> void:
   for child in _content.get_children():

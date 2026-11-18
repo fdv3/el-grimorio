@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://da715mns1ogoh" path="res://items/objects/book.png" id="1_dwhb4"]
 [ext_resource type="Script" uid="uid://d25xcfmob34q" path="res://items/inventory_item.gd" id="1_ld4o0"]
+[ext_resource type="PackedScene" uid="uid://bxplmpomstodj" path="res://items/objects/book_page.tscn" id="2_b350j"]
 
 [resource]
 script = ExtResource("1_ld4o0")
@@ -10,8 +11,7 @@ item_name = "book"
 icon = ExtResource("1_dwhb4")
 description = "It is the old book you found in that filthy attic."
 needs_target = false
-use_text_key = "You lift the cover. The symbols on the pages seem to move when you look away. You close it."
-open_text_key = "You lift the cover. The symbols on the pages seem to move when you look away. You close it."
+page_scene = ExtResource("2_b350j")
 close_text_key = "It is already closed."
 talk_to_text_key = "Books speak; they do not listen. And this one, closed, says nothing."
 metadata/_custom_type_script = "uid://d25xcfmob34q"
