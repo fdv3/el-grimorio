@@ -565,3 +565,78 @@ msgstr "Ya está cerrada con llave. Mejor."
 
 msgid "Whatever is behind this door was meant to stay there."
 msgstr "Lo que haya tras esta puerta debía quedarse ahí."
+
+
+# ====================================
+# PRISON CELL - VIEW THROUGH SIDE DOOR
+# ====================================
+
+msgid "corpse"
+msgstr "cadáver"
+
+msgid "pentagram"
+msgstr "pentagrama"
+
+
+# ======
+# CORPSE
+# ======
+
+msgid "It seems that the poor man hid something in his mouth."
+msgstr "Parece que el pobre hombre ocultó algo en la boca."
+
+msgid "You would have to get much closer. And you are glad you cannot."
+msgstr "Tendrías que acercarte mucho más. Y te alegras de no poder."
+
+msgid "You cannot reach him from here."
+msgstr "No lo alcanzas desde aquí."
+
+msgid "His mouth is already open. You would rather not look any closer."
+msgstr "Ya tiene la boca abierta. Preferirías no mirar más de cerca."
+
+msgid "You would close his eyes, if he still had them."
+msgstr "Le cerrarías los ojos, si aún los tuviera."
+
+msgid "He does not need anything anymore."
+msgstr "Ya no necesita nada."
+
+msgid "You cannot reach him. And even if you could, you would not."
+msgstr "No llegas hasta él. Y aunque pudieras, no lo harías."
+
+msgid "The bars stand between you and him. For once, you are grateful."
+msgstr "Los barrotes se interponen entre él y tú. Por una vez, lo agradeces."
+
+msgid "You stammer something. The chains creak, as if he turned to listen."
+msgstr "Balbuceas algo. Las cadenas crujen, como si se volviera a escucharte."
+
+
+# =========
+# PENTAGRAM
+# =========
+
+msgid "A pentagram painted in blood, ringed with burnt-out candles. Someone performed a ritual here."
+msgstr "Un pentagrama pintado con sangre, rodeado de velas consumidas. Aquí alguien hizo un ritual."
+
+msgid "You know enough about the occult not to meddle with a ritual you do not understand."
+msgstr "Sabes lo bastante de ocultismo para no tocar un ritual que no entiendes."
+
+msgid "Not even the candles. Nothing from that circle is coming with you."
+msgstr "Ni siquiera las velas. Nada de ese círculo va a irse contigo."
+
+msgid "Some circles are drawn to keep something in. Better not to break this one."
+msgstr "Algunos círculos se trazan para encerrar algo. Mejor no romper este."
+
+msgid "The circle is already closed. That is what worries you."
+msgstr "El círculo ya está cerrado. Eso es lo que te preocupa."
+
+msgid "You have no offering for it. And you do not want to know what it would accept."
+msgstr "No tienes ofrenda para él. Y no quieres saber cuál aceptaría."
+
+msgid "It is painted on the floor. And you would rather not set foot in it."
+msgstr "Está pintado en el suelo. Y preferirías no poner un pie dentro."
+
+msgid "There is nothing to pull. Only blood, long dried."
+msgstr "No hay nada de lo que tirar. Solo sangre, seca hace tiempo."
+
+msgid "You read the symbols under your breath. You stop before the last one."
+msgstr "Lees los símbolos en voz baja. Te detienes antes del último."

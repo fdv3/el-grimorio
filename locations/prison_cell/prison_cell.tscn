@@ -312,6 +312,38 @@ centered = false
 
 [node name="InteractiveObjects" type="Node2D" parent="ViewThroughSideDoor" unique_id=1445437496]
 
+[node name="Pentagram" parent="ViewThroughSideDoor/InteractiveObjects" unique_id=860756262 instance=ExtResource("1_qcjp4")]
+position = Vector2(318, 212)
+object_name = "pentagram"
+examine_text_key = "A pentagram painted in blood, ringed with burnt-out candles. Someone performed a ritual here."
+use_text_key = "You know enough about the occult not to meddle with a ritual you do not understand."
+take_text_key = "Not even the candles. Nothing from that circle is coming with you."
+open_text_key = "Some circles are drawn to keep something in. Better not to break this one."
+close_text_key = "The circle is already closed. That is what worries you."
+give_text_key = "You have no offering for it. And you do not want to know what it would accept."
+push_text_key = "It is painted on the floor. And you would rather not set foot in it."
+pull_text_key = "There is nothing to pull. Only blood, long dried."
+talk_to_text_key = "You read the symbols under your breath. You stop before the last one."
+
+[node name="CollisionPolygon2D" parent="ViewThroughSideDoor/InteractiveObjects/Pentagram" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(-130, 33, -60, 46, 2, 51, 92, 41, 167, 18, 164, 2, 135, -12, 75, -27, 74, -40, 70, -47, 63, -41, 62, -27, 2, -29, -58, -28, -58, -34, -64, -41, -72, -34, -73, -26, -129, -17, -150, -8, -161, -2, -163, 10, -167, 17, -150, 27)
+
+[node name="Corpse" parent="ViewThroughSideDoor/InteractiveObjects" unique_id=211268138 instance=ExtResource("1_qcjp4")]
+position = Vector2(322, 109)
+object_name = "corpse"
+examine_text_key = "It seems that the poor man hid something in his mouth."
+use_text_key = "You would have to get much closer. And you are glad you cannot."
+take_text_key = "You cannot reach him from here."
+open_text_key = "His mouth is already open. You would rather not look any closer."
+close_text_key = "You would close his eyes, if he still had them."
+give_text_key = "He does not need anything anymore."
+push_text_key = "You cannot reach him. And even if you could, you would not."
+pull_text_key = "The bars stand between you and him. For once, you are grateful."
+talk_to_text_key = "You stammer something. The chains creak, as if he turned to listen."
+
+[node name="CollisionPolygon2D" parent="ViewThroughSideDoor/InteractiveObjects/Corpse" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(-21, -74, -33, -113, -42, -116, -47, -107, -33, -37, -30, -65, -19, -20, -14, -17, -19, -12, -23, 38, -18, 40, -17, 70, -13, 70, -15, 96, -2, 103, 13, 96, 11, 75, 20, 10, 14, -20, 21, -36, 20, -54, 28, -66, 30, -42, 44, -102, 41, -116, 27, -113, 28, -102, 18, -76, 8, -66, 0, -75, -11, -79)
+
 [editable path="ViewBehindBars/InteractiveObjects/CellDoor"]
 [editable path="ViewBehindBars/InteractiveObjects/Mushroom"]
 [editable path="ViewBehindBars/InteractiveObjects/Book"]
@@ -326,3 +358,5 @@ centered = false
 [editable path="ViewBeyondBars/InteractiveObjects/CorridorDoorLock"]
 [editable path="ViewBeyondBars/InteractiveObjects/SideDoor"]
 [editable path="ViewBeyondBars/InteractiveObjects/SideDoorLock"]
+[editable path="ViewThroughSideDoor/InteractiveObjects/Pentagram"]
+[editable path="ViewThroughSideDoor/InteractiveObjects/Corpse"]
