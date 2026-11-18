@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://okoyuq0dggqm"]
+
+[ext_resource type="PackedScene" uid="uid://c70q51l1xs0rq" path="res://interaction/interactive_object.tscn" id="1_hw7ip"]
+[ext_resource type="Script" uid="uid://cgr0cun32ndj8" path="res://interaction/door.gd" id="2_13n3y"]
+
+[node name="Door" unique_id=653375417 node_paths=PackedStringArray("revealed_objects") instance=ExtResource("1_hw7ip")]
+script = ExtResource("2_13n3y")
+is_open = false
+revealed_objects = []
+hinge_sound = null

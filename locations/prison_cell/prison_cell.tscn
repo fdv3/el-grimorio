@@ -3,9 +3,9 @@
 [ext_resource type="Script" uid="uid://f4scqmpwykk2" path="res://locations/location.gd" id="1_3ogqv"]
 [ext_resource type="PackedScene" uid="uid://c70q51l1xs0rq" path="res://interaction/interactive_object.tscn" id="1_qcjp4"]
 [ext_resource type="Texture2D" uid="uid://c4vi6fn0w26cu" path="res://locations/prison_cell/view_behind_bars.png" id="2_htq1v"]
-[ext_resource type="Script" uid="uid://ciqnldg225kiu" path="res://interaction/lock.gd" id="3_ksh20"]
+[ext_resource type="PackedScene" uid="uid://dyjjeaw28ls1c" path="res://interaction/lock.tscn" id="3_lock"]
 [ext_resource type="Texture2D" uid="uid://bhivuwfexn6o4" path="res://locations/prison_cell/cell_door_open.png" id="3_o4kis"]
-[ext_resource type="Script" uid="uid://cgr0cun32ndj8" path="res://interaction/door.gd" id="4_jq28t"]
+[ext_resource type="PackedScene" uid="uid://okoyuq0dggqm" path="res://interaction/door.tscn" id="4_door"]
 [ext_resource type="AudioStream" uid="uid://div50rw78vrr" path="res://interaction/lock_open.wav" id="6_d04p3"]
 [ext_resource type="Script" uid="uid://cl31mt00bj10l" path="res://locations/view.gd" id="6_dxs40"]
 [ext_resource type="Texture2D" uid="uid://8834y8d5sqws" path="res://locations/prison_cell/cell_door_closed.png" id="6_gmsqs"]
@@ -33,11 +33,9 @@ centered = false
 
 [node name="InteractiveObjects" type="Node2D" parent="ViewBehindBars" unique_id=2110665811]
 
-[node name="CellDoor" parent="ViewBehindBars/InteractiveObjects" unique_id=308380720 node_paths=PackedStringArray("lock", "closed_image", "open_image", "revealed_objects", "destination_view") instance=ExtResource("1_qcjp4")]
+[node name="CellDoor" parent="ViewBehindBars/InteractiveObjects" unique_id=308380720 node_paths=PackedStringArray("lock", "closed_image", "open_image", "revealed_objects", "destination_view") instance=ExtResource("4_door")]
 position = Vector2(320, 154)
-script = ExtResource("4_jq28t")
 lock = NodePath("../CellDoorLock")
-is_open = false
 closed_image = NodePath("Closed")
 open_image = NodePath("Open")
 revealed_objects = [NodePath("../CellDoorLockOpen"), NodePath("../SideDoor")]
@@ -99,12 +97,8 @@ talk_to_text_key = "Books speak; they do not listen. And this one, closed, says 
 [node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/Book" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(1, 13, 12, 2, 12, -8, -13, -8, -26, 3, -26, 13)
 
-[node name="CellDoorLock" parent="ViewBehindBars/InteractiveObjects" unique_id=1039184319 instance=ExtResource("1_qcjp4")]
+[node name="CellDoorLock" parent="ViewBehindBars/InteractiveObjects" unique_id=1039184319 instance=ExtResource("3_lock")]
 position = Vector2(426, 145)
-script = ExtResource("3_ksh20")
-lock_level = 1
-is_locked = true
-too_strong_text_key = ""
 unlock_sound = ExtResource("6_d04p3")
 object_name = "lock"
 examine_text_key = "A big, rusty lock."
@@ -137,13 +131,9 @@ go_to_text_key = "Step out of the cell first."
 [node name="CollisionPolygon2D" parent="ViewBehindBars/InteractiveObjects/CorridorDoor" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-12, 24, 28, 24, 28, -23, 25, -29, 20, -33, 14, -36, 8, -37, 1, -36, -4, -33, -9, -29, -12, -22)
 
-[node name="CellDoorLockOpen" parent="ViewBehindBars/InteractiveObjects" unique_id=508421070 instance=ExtResource("1_qcjp4")]
+[node name="CellDoorLockOpen" parent="ViewBehindBars/InteractiveObjects" unique_id=508421070 instance=ExtResource("3_lock")]
 position = Vector2(322, 133)
-script = ExtResource("3_ksh20")
-lock_level = 1
 is_locked = false
-too_strong_text_key = ""
-unlock_sound = null
 object_name = "lock"
 examine_text_key = "A big, rusty lock."
 use_text_key = "You have nothing to open or pick it with. They emptied your pockets."
@@ -238,13 +228,9 @@ position = Vector2(-25, -48)
 texture = ExtResource("13_rdpn1")
 centered = false
 
-[node name="CorridorDoor" parent="ViewBeyondBars/InteractiveObjects" unique_id=869412868 node_paths=PackedStringArray("lock", "revealed_objects") instance=ExtResource("1_qcjp4")]
+[node name="CorridorDoor" parent="ViewBeyondBars/InteractiveObjects" unique_id=869412868 node_paths=PackedStringArray("lock") instance=ExtResource("4_door")]
 position = Vector2(293, 81)
-script = ExtResource("4_jq28t")
 lock = NodePath("../CorridorDoorLock")
-is_open = false
-revealed_objects = []
-hinge_sound = null
 object_name = "corridor door"
 is_navigable = true
 examine_text_key = "A heavy wooden door. The only way out of here, as far as you can see."
@@ -258,13 +244,10 @@ talk_to_text_key = "You put your ear to the wood. Nothing on the other side. Or 
 [node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/CorridorDoor" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-12, 24, 69, 24, 69, -67, 64, -76, 56, -87, 44, -94, 28, -96, 15, -94, 3, -88, -6, -79, -12, -68)
 
-[node name="CorridorDoorLock" parent="ViewBeyondBars/InteractiveObjects" unique_id=912858178 instance=ExtResource("1_qcjp4")]
+[node name="CorridorDoorLock" parent="ViewBeyondBars/InteractiveObjects" unique_id=912858178 instance=ExtResource("3_lock")]
 position = Vector2(350, 59)
-script = ExtResource("3_ksh20")
 lock_level = 100
-is_locked = true
 too_strong_text_key = "This lock will only yield to its own key."
-unlock_sound = null
 object_name = "lock"
 examine_text_key = "A lock newer than the door, solid and well oiled. Someone takes care of it."
 use_text_key = "You have nothing to open it with."
@@ -297,13 +280,10 @@ talk_to_text_key = "You call through the bars. No answer. Only a smell you would
 [node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/SideDoor" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-12, 24, 68, 71, 68, -241, 57, -259, 41, -269, 24, -269, 7, -259, -4, -243, -12, -216)
 
-[node name="SideDoorLock" parent="ViewBeyondBars/InteractiveObjects" unique_id=794114621 instance=ExtResource("1_qcjp4")]
+[node name="SideDoorLock" parent="ViewBeyondBars/InteractiveObjects" unique_id=794114621 instance=ExtResource("3_lock")]
 position = Vector2(614, 115)
-script = ExtResource("3_ksh20")
 lock_level = 100
-is_locked = true
 too_strong_text_key = "Whatever is behind this door was meant to stay there."
-unlock_sound = null
 object_name = "lock"
 examine_text_key = "An old, rusty lock, crusted with something dark."
 use_text_key = "You have nothing to open it with."

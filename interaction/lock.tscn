@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dyjjeaw28ls1c"]
+
+[ext_resource type="PackedScene" uid="uid://c70q51l1xs0rq" path="res://interaction/interactive_object.tscn" id="1_f6uea"]
+[ext_resource type="Script" uid="uid://ciqnldg225kiu" path="res://interaction/lock.gd" id="2_6e086"]
+
+[node name="Lock" unique_id=653375417 instance=ExtResource("1_f6uea")]
+script = ExtResource("2_6e086")
+lock_level = 1
+is_locked = true
+too_strong_text_key = ""
+unlock_sound = null
