@@ -39,6 +39,7 @@ project/assembly_name="El Grimorio"
 
 [gui]
 
+timers/tooltip_delay_sec=0.75
 theme/custom="uid://c8wo375hv30er"
 
 [internationalization]

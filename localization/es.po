@@ -167,6 +167,12 @@ msgstr "Telequinesis"
 msgid "It draws to you an object you cannot reach."
 msgstr "Atrae hacia ti un objeto que no alcanzas."
 
+msgid "Level {level}"
+msgstr "Nivel {level}"
+
+msgid "Essence -{cost}"
+msgstr "Esencia -{cost}"
+
 
 # ==============================
 # PRISON CELL - VIEW BEHIND BARS

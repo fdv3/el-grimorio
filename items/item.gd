@@ -51,3 +51,7 @@ func get_response(action_id: String, default_text: String) -> String:
 ## Use on an item that does not need a target. Override it in items that do something.
 func use_alone(_player: PlayerCharacter) -> String:
   return get_response(GameConstants.ACTION_USE, "Nothing happens.")
+
+## Numbers shown in the slot's tooltip. Empty: no tooltip.
+func get_stats_text() -> String:
+  return ""

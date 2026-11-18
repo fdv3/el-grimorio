@@ -5,3 +5,9 @@ extends Item
 @export var essence_cost: int = 0
 ## Played on the target when the spell has an effect. Empty: the spell has no visual effect.
 @export var cast_effect: PackedScene
+
+func get_stats_text() -> String:
+  var lines: PackedStringArray = [tr("Level {level}").format({"level": level})]
+  if essence_cost != 0:
+    lines.append(tr("Essence -{cost}").format({"cost": essence_cost}))
+  return "\n".join(lines)
