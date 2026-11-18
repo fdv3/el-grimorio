@@ -30,7 +30,7 @@ func _ready() -> void:
   for i in range(visible_slot_count):
     var slot: ItemSlot = slot_scene.instantiate()
     slot.custom_minimum_size = slot_minimum_size
-    slot.slot_selected.connect(_on_slot_selected)
+    slot.pressed.connect(_on_slot_pressed.bind(slot))
     slot.mouse_entered.connect(_on_slot_mouse_entered.bind(slot))
     slot.mouse_exited.connect(_on_slot_mouse_exited)
     slot_container.add_child(slot)
@@ -59,7 +59,7 @@ func _on_next_button_pressed() -> void:
   _scroll_index += 1
   _refresh()
 
-func _on_slot_selected(slot: ItemSlot) -> void:
+func _on_slot_pressed(slot: ItemSlot) -> void:
   if slot.item != null:
     item_selected.emit(slot.item)
 

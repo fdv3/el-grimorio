@@ -44,17 +44,8 @@ func learn_spell(spell: Spell) -> void:
   _learned_spells.append(spell)
   learned_spells_changed.emit()
 
-func forget_spell(spell: Spell) -> void:
-  if spell == null or not _learned_spells.has(spell):
-    return
-  _learned_spells.erase(spell)
-  learned_spells_changed.emit()
-
 func get_learned_spells() -> Array[Spell]:
   return _learned_spells.duplicate() # Returns a copy so callers cannot modify the internal list.
-
-func get_learned_spell_count() -> int:
-  return _learned_spells.size()
 
 ## Spends [param amount] only if there is enough. Returns whether it was spent.
 func spend_essence(amount: int) -> bool:

@@ -44,9 +44,6 @@ func remove_item(item_id: String) -> bool:
 func get_items() -> Array[InventoryItem]:
   return _items.duplicate() # Returns a copy so callers cannot modify the internal list.
 
-func get_item_count() -> int:
-  return _items.size()
-
 func has_item(item_id: String) -> bool:
   for item in _items:
     if item.id == item_id:
