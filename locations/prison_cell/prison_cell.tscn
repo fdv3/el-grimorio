@@ -16,6 +16,7 @@
 [ext_resource type="Resource" uid="uid://bsx2ssktyeivk" path="res://items/objects/bottle.tres" id="13_4gu5d"]
 [ext_resource type="Texture2D" uid="uid://cgsgnosnci43n" path="res://locations/prison_cell/potion.png" id="13_rdpn1"]
 [ext_resource type="Texture2D" uid="uid://dkx28t4vs2a6c" path="res://locations/prison_cell/view_through_side_door.png" id="14_mgb4w"]
+[ext_resource type="PackedScene" uid="uid://de5lnhf32jft0" path="res://effects/glint/glint.tscn" id="17_mh1rd"]
 
 [node name="PrisonCell" type="Node2D" unique_id=63731835 node_paths=PackedStringArray("default_view")]
 script = ExtResource("1_3ogqv")
@@ -309,6 +310,9 @@ script = ExtResource("6_dxs40")
 position = Vector2(-160, -114)
 texture = ExtResource("14_mgb4w")
 centered = false
+
+[node name="MouthGlint" parent="ViewThroughSideDoor/Background" unique_id=705780124 instance=ExtResource("17_mh1rd")]
+position = Vector2(318, 58)
 
 [node name="InteractiveObjects" type="Node2D" parent="ViewThroughSideDoor" unique_id=1445437496]
 
