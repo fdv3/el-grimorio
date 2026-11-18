@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://dtwprqshnamxt"]
+
+[ext_resource type="Script" uid="uid://undsk7ykl6h7" path="res://ui/overlay/overlay.gd" id="1_ib06m"]
+
+[node name="Overlay" type="Control" unique_id=71579698]
+visible = false
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_bottom = 90.0
+script = ExtResource("1_ib06m")
+
+[node name="TranslucentBackground" type="ColorRect" parent="." unique_id=805070943]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="Content" type="CenterContainer" parent="." unique_id=1269870728]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -320.0
+offset_top = -270.0
+offset_right = 320.0
+mouse_filter = 2
