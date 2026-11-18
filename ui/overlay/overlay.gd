@@ -4,13 +4,27 @@ extends Control
 ## A click outside the page or Esc closes it.
 
 signal closed
+## Re-emitted from pages that show items, such as the grimoire, so Main only connects to the overlay.
+signal item_clicked(item: Item)
+signal hovered_item_changed(item: Item)
 
 @onready var _content: CenterContainer = $Content
 
 func open(page_scene: PackedScene) -> void:
   _clear_content()
-  _content.add_child(page_scene.instantiate())
+  var page: Control = page_scene.instantiate()
+  _content.add_child(page)
+  if page.has_signal("item_clicked"):
+    page.connect("item_clicked", _on_page_item_clicked)
+  if page.has_signal("item_hovered"):
+    page.connect("item_hovered", _on_page_item_hovered)
   show()
+
+func _on_page_item_clicked(item: Item) -> void:
+  item_clicked.emit(item)
+
+func _on_page_item_hovered(item: Item) -> void:
+  hovered_item_changed.emit(item)
 
 func close() -> void:
   _clear_content()

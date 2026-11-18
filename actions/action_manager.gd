@@ -154,6 +154,9 @@ func execute_action_on_item(item: Item) -> void:
     GameConstants.ACTION_USE:
       if item.needs_target:
         _selected_item = item
+        # The target is in the scene, which an open page covers.
+        if _open_page_item != null:
+          page_close_requested.emit()
         message_display_requested.emit(_build_context_message())
       else:
         show_result(item.use_alone(_player_character))
