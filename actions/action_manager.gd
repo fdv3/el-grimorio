@@ -8,6 +8,8 @@ signal message_display_requested(message: String)
 signal navigation_requested(destination_view: View)
 signal page_requested(page_scene: PackedScene)
 signal page_close_requested
+signal grimoire_opened(spells: Array[Spell])
+signal grimoire_closed
 
 var _selected_action: String = ""
 ## Item waiting for its target after "Use X with".
@@ -23,6 +25,8 @@ var _player_character: PlayerCharacter = null
 var _is_busy: bool = false
 ## Item whose page is shown in the overlay, or null.
 var _open_page_item: Item = null
+## Grimoire whose spells are shown above the inventory, or null.
+var _open_grimoire: Grimoire = null
 
 func select_action(action_id: String) -> void:
   if _is_busy:
@@ -142,6 +146,14 @@ func execute_action_on_item(item: Item) -> void:
     show_result(tr("Nothing happens."))
     return
   match _selected_action:
+    GameConstants.ACTION_USE, GameConstants.ACTION_OPEN when item is Grimoire:
+      _open_grimoire = item as Grimoire
+      show_result("")
+      grimoire_opened.emit(_open_grimoire.spells)
+    GameConstants.ACTION_CLOSE when item == _open_grimoire:
+      _open_grimoire = null
+      show_result("")
+      grimoire_closed.emit()
     GameConstants.ACTION_USE, GameConstants.ACTION_OPEN when item.page_scene != null:
       _open_page_item = item
       show_result("")

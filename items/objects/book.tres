@@ -1,17 +1,17 @@
-[gd_resource type="Resource" script_class="InventoryItem" format=3 uid="uid://ntjjx0t6kksi"]
+[gd_resource type="Resource" script_class="Grimoire" format=3 uid="uid://ntjjx0t6kksi"]
 
 [ext_resource type="Texture2D" uid="uid://da715mns1ogoh" path="res://items/objects/book.png" id="1_dwhb4"]
-[ext_resource type="Script" uid="uid://d25xcfmob34q" path="res://items/inventory_item.gd" id="1_ld4o0"]
-[ext_resource type="PackedScene" uid="uid://bxplmpomstodj" path="res://items/objects/book_page.tscn" id="2_b350j"]
+[ext_resource type="Script" uid="uid://cken6ggiti6tp" path="res://items/grimoire.gd" id="2_je72h"]
+[ext_resource type="Script" uid="uid://dbb1f3la5rvex" path="res://items/spell.gd" id="3_htm7g"]
+[ext_resource type="Resource" uid="uid://cbvnts72dvbhe" path="res://items/spells/telekinesis.tres" id="4_vk6ln"]
 
 [resource]
-script = ExtResource("1_ld4o0")
+script = ExtResource("2_je72h")
+spells = Array[ExtResource("3_htm7g")]([ExtResource("4_vk6ln")])
 id = "book"
 item_name = "book"
 icon = ExtResource("1_dwhb4")
 description = "It is the old book you found in that filthy attic."
 needs_target = false
-page_scene = ExtResource("2_b350j")
 close_text_key = "It is already closed."
 talk_to_text_key = "Books speak; they do not listen. And this one, closed, says nothing."
-metadata/_custom_type_script = "uid://d25xcfmob34q"

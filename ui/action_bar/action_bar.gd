@@ -58,3 +58,9 @@ func _color_tags(message: String) -> String:
 func set_player_character(new_player: PlayerCharacter) -> void:
   inventory_panel.set_player_character(new_player)
   hud_panel.set_player_character(new_player)
+
+func show_grimoire(spells: Array[Spell]) -> void:
+  inventory_panel.show_grimoire(spells)
+
+func hide_grimoire() -> void:
+  inventory_panel.hide_grimoire()

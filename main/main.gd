@@ -24,6 +24,8 @@ func _ready() -> void:
   action_manager.navigation_requested.connect(navigation_manager.change_view)
   action_manager.page_requested.connect(overlay.open)
   action_manager.page_close_requested.connect(overlay.close)
+  action_manager.grimoire_opened.connect(action_bar.show_grimoire)
+  action_manager.grimoire_closed.connect(action_bar.hide_grimoire)
   overlay.closed.connect(action_manager.clear_open_page)
   overlay.item_clicked.connect(action_manager.execute_action_on_item)
   overlay.hovered_item_changed.connect(action_manager.set_hovered_item)

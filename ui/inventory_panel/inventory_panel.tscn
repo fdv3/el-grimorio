@@ -13,18 +13,26 @@ script = ExtResource("1_avmd0")
 
 [node name="InventoryBox" type="VBoxContainer" parent="." unique_id=956799603]
 layout_mode = 2
+theme_override_constants/separation = 6
 alignment = 1
 
-[node name="InventoryLabel" type="Label" parent="InventoryBox" unique_id=1112996473]
+[node name="GrimoireRow" type="HBoxContainer" parent="InventoryBox" unique_id=2091788911]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+
+[node name="InventoryLabel" type="Label" parent="InventoryBox/GrimoireRow" unique_id=1112996473]
 auto_translate_mode = 1
 layout_mode = 2
+size_flags_horizontal = 3
 text = "Inventory"
-horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Spacer" type="Control" parent="InventoryBox" unique_id=690251103]
-custom_minimum_size = Vector2(0, 6)
+[node name="GrimoireCarousel" parent="InventoryBox/GrimoireRow" unique_id=1309025180 instance=ExtResource("3_0mjcg")]
+unique_name_in_owner = true
+visible = false
 layout_mode = 2
+visible_slot_count = 7
+slot_minimum_size = Vector2(18, 18)
 
 [node name="InventoryContent" type="HBoxContainer" parent="InventoryBox" unique_id=156163123]
 unique_name_in_owner = true
@@ -56,7 +64,7 @@ text = "0"
 horizontal_alignment = 2
 vertical_alignment = 1
 
-[node name="ItemCarousel" parent="InventoryBox/InventoryContent" unique_id=1309025180 instance=ExtResource("3_0mjcg")]
+[node name="ItemCarousel" parent="InventoryBox/InventoryContent" unique_id=312324328 instance=ExtResource("3_0mjcg")]
 layout_mode = 2
 slot_minimum_size = Vector2(34, 34)
 previous_icon = ExtResource("5_4st4y")
