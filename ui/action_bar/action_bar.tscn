@@ -1,10 +1,21 @@
 [gd_scene format=3 uid="uid://dc5mr1ypo4w4s"]
 
 [ext_resource type="Script" uid="uid://duknj43knasop" path="res://ui/action_bar/action_bar.gd" id="1_05t8j"]
+[ext_resource type="FontFile" uid="uid://britoutco7tyt" path="res://assets/fonts/grimorio_5x8_primigenio_ojos.ttf" id="2_yb4m6"]
 [ext_resource type="PackedScene" uid="uid://2tqst5hkan4w" path="res://ui/navigation_panel/navigation_panel.tscn" id="2_yuk8s"]
 [ext_resource type="PackedScene" uid="uid://cp2xwgrc63csl" path="res://ui/action_panel/action_panel.tscn" id="3_k7vts"]
+[ext_resource type="FontFile" uid="uid://bgjpb20tvu21g" path="res://assets/fonts/corrupta/grimorio_5x8_primigenio_ojos_corrupta_01.ttf" id="3_p1o5u"]
+[ext_resource type="FontFile" uid="uid://b1xxby127liie" path="res://assets/fonts/corrupta/grimorio_5x8_primigenio_ojos_corrupta_02.ttf" id="4_awqoj"]
 [ext_resource type="PackedScene" uid="uid://be758ax8cyknu" path="res://ui/inventory_panel/inventory_panel.tscn" id="4_k7vts"]
+[ext_resource type="FontFile" uid="uid://cxn5moh6emvgu" path="res://assets/fonts/corrupta/grimorio_5x8_primigenio_ojos_corrupta_03.ttf" id="5_npd4v"]
 [ext_resource type="PackedScene" uid="uid://d3sda16p14df6" path="res://ui/hud_panel/hud_panel.tscn" id="5_yuk8s"]
+[ext_resource type="FontFile" uid="uid://dirgn0isp3k0p" path="res://assets/fonts/corrupta/grimorio_5x8_primigenio_ojos_corrupta_04.ttf" id="6_fxvxs"]
+[ext_resource type="FontFile" uid="uid://b75foatd47k7o" path="res://assets/fonts/corrupta/grimorio_5x8_primigenio_ojos_corrupta_05.ttf" id="7_4kigy"]
+[ext_resource type="FontFile" uid="uid://dyq424i354nrr" path="res://assets/fonts/corrupta/grimorio_5x8_primigenio_ojos_corrupta_06.ttf" id="8_deehm"]
+[ext_resource type="FontFile" uid="uid://yoerhtyxicwo" path="res://assets/fonts/corrupta/grimorio_5x8_primigenio_ojos_corrupta_07.ttf" id="9_etr1s"]
+[ext_resource type="FontFile" uid="uid://ddelcputn6trk" path="res://assets/fonts/corrupta/grimorio_5x8_primigenio_ojos_corrupta_08.ttf" id="10_oux36"]
+[ext_resource type="FontFile" uid="uid://dag05aqx8m3xi" path="res://assets/fonts/corrupta/grimorio_5x8_primigenio_ojos_corrupta_09.ttf" id="11_vdyyu"]
+[ext_resource type="FontFile" uid="uid://q8stt4jsrhqf" path="res://assets/fonts/corrupta/grimorio_5x8_primigenio_ojos_corrupta_10.ttf" id="12_1lyxn"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c4dkk"]
 bg_color = Color(0.1254902, 0.14117648, 0.16862746, 1)
@@ -26,6 +37,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 0
 script = ExtResource("1_05t8j")
+corruption_fonts = Array[Font]([ExtResource("2_yb4m6"), ExtResource("3_p1o5u"), ExtResource("4_awqoj"), ExtResource("5_npd4v"), ExtResource("6_fxvxs"), ExtResource("7_4kigy"), ExtResource("8_deehm"), ExtResource("9_etr1s"), ExtResource("10_oux36"), ExtResource("11_vdyyu"), ExtResource("12_1lyxn")])
 
 [node name="Layout" type="VBoxContainer" parent="." unique_id=579515183]
 layout_mode = 1

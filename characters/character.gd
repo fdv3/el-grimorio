@@ -54,6 +54,10 @@ func spend_essence(amount: int) -> bool:
   essence -= amount
   return true
 
+func get_corruption_level() -> int:
+  @warning_ignore("integer_division")
+  return (GameConstants.MAX_HUMANITY - _humanity) / 10
+
 func learn_fact(fact: String) -> void:
   _check_fact(fact)
   if not _known_facts.has(fact):

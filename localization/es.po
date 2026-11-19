@@ -139,6 +139,9 @@ msgstr "Recuperas {amount} de esencia."
 msgid "You lose {amount} essence."
 msgstr "Pierdes {amount} de esencia."
 
+msgid "You lose {amount} humanity."
+msgstr "Pierdes {amount} de humanidad."
+
 
 # ==
 # UI
@@ -588,6 +591,9 @@ msgstr "llave"
 
 msgid "An old iron key, still wet."
 msgstr "Una vieja llave de hierro, todavía húmeda."
+
+msgid "What you see turns your stomach. Something inside you breaks."
+msgstr "Lo que ves te revuelve el estómago. Algo dentro de ti se quiebra."
 
 
 # ======

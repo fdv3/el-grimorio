@@ -124,11 +124,12 @@ func execute_action(object: InteractiveObject) -> void:
     GameConstants.ACTION_TALK_TO:
       message = object.talk_to()
     GameConstants.ACTION_GO_TO:
-      # An object that ignores Go to keeps the action Go to selected, so the player can pick another one.
+      # An object that ignores "Go to" keeps the action "Go to" selected, so the player can pick another one.
       if not object.responds_to_go_to():
         return
       message = object.get_go_to_rejection()
       if message.is_empty():
+        message = _enter_view(object.destination_view)
         navigation_requested.emit(object.destination_view)
   show_result(message)
 
@@ -221,3 +222,16 @@ func _mark_object_name(object: InteractiveObject) -> String:
 func _mark_item_name(item: Item) -> String:
   var tag: String = GameConstants.NAME_TAG_SPELL if item is Spell else GameConstants.NAME_TAG_ITEM
   return "[%s]%s[/%s]" % [tag, tr(item.item_name), tag]
+
+## Marks [param view] as visited and, the first time, charges its humanity cost. Returns the text to show, or "".
+func _enter_view(view: View) -> String:
+  if view.is_visited:
+    return ""
+  view.is_visited = true
+  var parts: PackedStringArray = []
+  if not view.first_visit_text_key.is_empty():
+    parts.append(tr(view.first_visit_text_key))
+  if view.first_visit_humanity_loss > 0:
+    _player_character.humanity -= view.first_visit_humanity_loss
+    parts.append(tr("You lose {amount} humanity.").format({"amount": view.first_visit_humanity_loss}))
+  return " ".join(parts)

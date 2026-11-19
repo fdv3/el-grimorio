@@ -12,6 +12,8 @@ signal hovered_item_changed(item: Item)
 @export var item_name_color: Color = Color("8be04e")
 @export var spell_name_color: Color = Color("ff7a3d")
 @export var result_text_color: Color = Color("e8d8a8")
+## Index = corruption level: 0 the clean font, 1 to 10 Corrupta 01 to 10.
+@export var corruption_fonts: Array[Font] = []
 
 @onready var message_label: RichTextLabel = %MessageLabel
 @onready var navigation_panel: NavigationPanel = %NavigationPanel
@@ -58,6 +60,13 @@ func _color_tags(message: String) -> String:
 func set_player_character(new_player: PlayerCharacter) -> void:
   inventory_panel.set_player_character(new_player)
   hud_panel.set_player_character(new_player)
+  new_player.humanity_changed.connect(_update_font.bind(new_player))
+  _update_font(new_player)
+
+## Changes the default font of the project theme, so it reaches every text of the UI.
+func _update_font(player: PlayerCharacter) -> void:
+  var level: int = clampi(player.get_corruption_level(), 0, corruption_fonts.size() - 1)
+  ThemeDB.get_project_theme().default_font = corruption_fonts[level]
 
 func show_grimoire(spells: Array[Spell]) -> void:
   inventory_panel.show_grimoire(spells)
