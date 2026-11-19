@@ -121,8 +121,11 @@ msgstr "La cerradura está abierta."
 msgid "The lock is already open."
 msgstr "La cerradura ya está abierta."
 
-msgid "You cannot lock it again without the key."
-msgstr "No puedes volver a cerrarla sin la llave."
+msgid "It took a lot to open it. Better not."
+msgstr "Ha costado mucho abrirla. Mejor no."
+
+msgid "The lock is already open, and it is better not to lock it again."
+msgstr "La cerradura ya está abierta y no conviene volver a cerrarla."
 
 msgid "It is already in your inventory."
 msgstr "Ya está en tu inventario."
@@ -519,6 +522,9 @@ msgstr "Tiras de ella. Aguanta firme."
 
 msgid "This lock will only yield to its own key."
 msgstr "Esta cerradura solo cederá ante su propia llave."
+
+msgid "The key turns. The lock opens."
+msgstr "La llave gira. La cerradura se abre."
 
 
 # ======================

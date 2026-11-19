@@ -16,7 +16,10 @@
 [ext_resource type="Resource" uid="uid://bsx2ssktyeivk" path="res://items/objects/bottle.tres" id="13_4gu5d"]
 [ext_resource type="Texture2D" uid="uid://cgsgnosnci43n" path="res://locations/prison_cell/potion.png" id="13_rdpn1"]
 [ext_resource type="Texture2D" uid="uid://dkx28t4vs2a6c" path="res://locations/prison_cell/view_through_side_door.png" id="14_mgb4w"]
+[ext_resource type="AudioStream" uid="uid://cbj7k8hieqfcd" path="res://interaction/corridor_door_creak.wav" id="16_0e60g"]
+[ext_resource type="Texture2D" uid="uid://dn7l2s2w07hwc" path="res://locations/prison_cell/corridor_door_open.png" id="17_57x2m"]
 [ext_resource type="PackedScene" uid="uid://de5lnhf32jft0" path="res://effects/glint/glint.tscn" id="17_mh1rd"]
+[ext_resource type="AudioStream" uid="uid://caw8qihg0487g" path="res://interaction/corridor_lock_unlock.wav" id="18_57x2m"]
 [ext_resource type="Script" uid="uid://iry6oubfq0o1" path="res://locations/prison_cell/corpse.gd" id="18_gpfny"]
 [ext_resource type="Resource" uid="uid://8jfbemy8fj1p" path="res://items/objects/key.tres" id="19_r3ivv"]
 
@@ -232,9 +235,11 @@ position = Vector2(-25, -48)
 texture = ExtResource("13_rdpn1")
 centered = false
 
-[node name="CorridorDoor" parent="ViewBeyondBars/InteractiveObjects" unique_id=869412868 node_paths=PackedStringArray("lock") instance=ExtResource("4_door")]
+[node name="CorridorDoor" parent="ViewBeyondBars/InteractiveObjects" unique_id=869412868 node_paths=PackedStringArray("lock", "open_image") instance=ExtResource("4_door")]
 position = Vector2(293, 81)
 lock = NodePath("../CorridorDoorLock")
+open_image = NodePath("Open")
+hinge_sound = ExtResource("16_0e60g")
 object_name = "corridor door"
 is_navigable = true
 examine_text_key = "A heavy wooden door. The only way out of here, as far as you can see."
@@ -248,10 +253,18 @@ talk_to_text_key = "You put your ear to the wood. Nothing on the other side. Or 
 [node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/CorridorDoor" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-12, 24, 69, 24, 69, -67, 64, -76, 56, -87, 44, -94, 28, -96, 15, -94, 3, -88, -6, -79, -12, -68)
 
+[node name="Open" type="Sprite2D" parent="ViewBeyondBars/InteractiveObjects/CorridorDoor" unique_id=1507765609]
+visible = false
+position = Vector2(-12, -93)
+texture = ExtResource("17_57x2m")
+centered = false
+
 [node name="CorridorDoorLock" parent="ViewBeyondBars/InteractiveObjects" unique_id=912858178 instance=ExtResource("3_lock")]
 position = Vector2(350, 59)
 lock_level = 100
 too_strong_text_key = "This lock will only yield to its own key."
+unlock_sound = ExtResource("18_57x2m")
+key_item = ExtResource("19_r3ivv")
 object_name = "lock"
 examine_text_key = "A lock newer than the door, solid and well oiled. Someone takes care of it."
 use_text_key = "You have nothing to open it with."

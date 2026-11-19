@@ -8,8 +8,14 @@ extends InteractiveObject
 @export var too_strong_text_key: String = ""
 ## Played when the lock opens.
 @export var unlock_sound: AudioStream
+## Opens this lock whatever its level.
+@export var key_item: InventoryItem
 
 func get_item_rejection(item: Item) -> String:
+  if key_item != null and item == key_item:
+    if is_locked:
+      return ""
+    return tr("The lock is already open, and it is better not to lock it again.")
   if not is_locked or item.effect != GameConstants.EFFECT_OPEN_LOCKS:
     return super(item)
   if item.level < lock_level:
@@ -18,9 +24,11 @@ func get_item_rejection(item: Item) -> String:
     return tr(too_strong_text_key)
   return ""
 
-func receive_item(_item: Item) -> String:
+func receive_item(item: Item) -> String:
   is_locked = false
   play_sound(unlock_sound)
+  if item == key_item:
+    return tr("The key turns. The lock opens.")
   return tr("The lock gives way.")
 
 func examine() -> String:
@@ -36,7 +44,7 @@ func open() -> String:
 func close() -> String:
   if is_locked:
     return super()
-  return tr("You cannot lock it again without the key.")
+  return tr("It took a lot to open it. Better not.")
 
 func use() -> String:
   if is_locked:
