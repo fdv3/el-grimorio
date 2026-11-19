@@ -577,6 +577,12 @@ msgstr "cadáver"
 msgid "pentagram"
 msgstr "pentagrama"
 
+msgid "key"
+msgstr "llave"
+
+msgid "An old iron key, still wet."
+msgstr "Una vieja llave de hierro, todavía húmeda."
+
 
 # ======
 # CORPSE
@@ -608,6 +614,12 @@ msgstr "Los barrotes se interponen entre él y tú. Por una vez, lo agradeces."
 
 msgid "You stammer something. The chains creak, as if he turned to listen."
 msgstr "Balbuceas algo. Las cadenas crujen, como si se volviera a escucharte."
+
+msgid "Something slides out from between his teeth and flies into your hand: a key."
+msgstr "Algo se desliza entre sus dientes y vuela hasta tu mano: una llave."
+
+msgid "His mouth hangs open, empty now. Whatever he was hiding is yours."
+msgstr "Tiene la boca abierta, ahora vacía. Lo que escondía es tuyo."
 
 
 # =========

@@ -107,6 +107,10 @@ func get_item_rejection(_item: Item) -> String:
 func receive_item(_item: Item) -> String:
   return ""
 
+## Item the player gets after receive_item(), or null.
+func release_item() -> InventoryItem:
+  return null
+
 ## True if Go to does something with this object: it leads somewhere or explains why it does not.
 func responds_to_go_to() -> bool:
   return is_navigable or not go_to_text_key.is_empty()

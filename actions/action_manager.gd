@@ -193,6 +193,9 @@ func _use_selected_item_on(object: InteractiveObject) -> String:
     await object.play_cast_effect(spell)
     _is_busy = false
   var result: String = object.receive_item(item)
+  var released: InventoryItem = object.release_item()
+  if released != null:
+    _player_character.inventory.add_item(released)
   if spell != null and spell.essence_cost > 0:
     result += " " + tr("You have spent {cost} essence.").format({"cost": spell.essence_cost})
   return result

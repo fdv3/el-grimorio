@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="InventoryItem" format=3 uid="uid://8jfbemy8fj1p"]
+
+[ext_resource type="Script" uid="uid://d25xcfmob34q" path="res://items/inventory_item.gd" id="1_pktqb"]
+[ext_resource type="Texture2D" uid="uid://day6t60c1epwm" path="res://items/objects/key.png" id="1_tv72a"]
+
+[resource]
+script = ExtResource("1_pktqb")
+id = "key"
+item_name = "key"
+icon = ExtResource("1_tv72a")
+description = "An old iron key, still wet."
+metadata/_custom_type_script = "uid://d25xcfmob34q"

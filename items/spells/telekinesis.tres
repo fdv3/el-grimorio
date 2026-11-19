@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="Spell" format=3 uid="uid://cbvnts72dvbhe"]
 
-[ext_resource type="PackedScene" uid="uid://do0j7pta0thhj" path="res://effects/spell_sparkles/spell_sparkles.tscn" id="1_57so7"]
+[ext_resource type="PackedScene" uid="uid://cmmq8yixpv7me" path="res://effects/spell_field/spell_field.tscn" id="1_57so7"]
 [ext_resource type="Script" uid="uid://dbb1f3la5rvex" path="res://items/spell.gd" id="1_mntma"]
 [ext_resource type="Texture2D" uid="uid://cl03vh3mo61oj" path="res://items/spells/telekinesis.png" id="2_gjr1n"]
 
@@ -12,5 +12,6 @@ id = "telekinesis"
 item_name = "Telekinesis"
 icon = ExtResource("2_gjr1n")
 description = "It draws to you an object you cannot reach."
+effect = "telekinesis"
 level = 3
 metadata/_custom_type_script = "uid://dbb1f3la5rvex"
