@@ -6,9 +6,9 @@ extends InteractiveObject
 @export var lock: Lock
 @export var is_open: bool = false
 ## Drawn over the background while the door is closed. Empty: the door only changes its text.
-@export var closed_image: Node2D
+@export var closed_image: Sprite2D
 ## Drawn over the background while the door is open. Empty: the door only changes its text.
-@export var open_image: Node2D
+@export var open_image: Sprite2D
 ## Objects hidden behind the closed door: they only respond while it is open.
 @export var revealed_objects: Array[InteractiveObject] = []
 ## Played when the door opens or closes.
