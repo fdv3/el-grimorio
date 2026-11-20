@@ -159,6 +159,8 @@ func execute_action_on_item(item: Item) -> void:
       grimoire_closed.emit()
     GameConstants.ACTION_USE, GameConstants.ACTION_OPEN when item.page_scene != null:
       _open_page_item = item
+      if item is Note:
+        _player_character.learn_fact((item as Note).fact)
       show_result("")
       page_requested.emit(item.page_scene)
     GameConstants.ACTION_CLOSE when item == _open_page_item:

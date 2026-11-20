@@ -1,18 +1,21 @@
-[gd_resource type="Resource" script_class="InventoryItem" format=3 uid="uid://7pwulyav5chn"]
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://7pwulyav5chn"]
 
 [ext_resource type="Texture2D" uid="uid://cfgfrimevxdbo" path="res://items/objects/note.png" id="1_fqkha"]
-[ext_resource type="Script" uid="uid://d25xcfmob34q" path="res://items/inventory_item.gd" id="1_utrp0"]
+[ext_resource type="PackedScene" uid="uid://daykul1xhk7in" path="res://items/objects/note_page.tscn" id="2_7frps"]
+[ext_resource type="Script" uid="uid://cr6p1wlaoiogc" path="res://items/note.gd" id="2_fqkha"]
 
 [resource]
-script = ExtResource("1_utrp0")
+script = ExtResource("2_fqkha")
+fact = "bottle_restores_essence"
 id = "note"
 item_name = "note"
 icon = ExtResource("1_fqkha")
 description = "A yellowed paper, tightly rolled up. There is something written on it."
 needs_target = false
+page_scene = ExtResource("2_7frps")
 close_text_key = "It could not be rolled up any tighter."
 give_text_key = "There is nobody to give it to."
 push_text_key = "You smooth it out a little. It curls up again at once."
 pull_text_key = "Better not. The paper is old and brittle."
 talk_to_text_key = "You are talking to a piece of paper. This place is getting to you."
-metadata/_custom_type_script = "uid://d25xcfmob34q"
+metadata/_custom_type_script = "uid://cr6p1wlaoiogc"

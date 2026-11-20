@@ -470,6 +470,32 @@ msgid "You are talking to a piece of paper. This place is getting to you."
 msgstr "Le estás hablando a un papel. Este lugar empieza a afectarte."
 
 
+# ===========
+# NOTE (TEXT)
+# ===========
+
+msgid ""
+"To whoever reads this:\n"
+"\n"
+"blue is the essence\n"
+"that dwells in things,\n"
+"because it is made\n"
+"of sea and sky.\n"
+"\n"
+"If the key stays hidden,\n"
+"you may yet escape."
+msgstr ""
+"A quien lea esto:\n"
+"\n"
+"azul es la esencia que\n"
+"habita en las cosas,\n"
+"pues está hecha\n"
+"de mar y de cielo.\n"
+"\n"
+"Si no descubren la llave,\n"
+"quizás puedas escapar."
+
+
 # ====================
 # THE GRIMOIRE (TABLE)
 # ====================

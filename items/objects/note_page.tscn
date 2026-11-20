@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://daykul1xhk7in"]
+
+[ext_resource type="Texture2D" uid="uid://bh1a4pcoug1vb" path="res://items/objects/note_paper.png" id="1_7bdbe"]
+[ext_resource type="FontFile" uid="uid://csgv811auubsa" path="res://assets/fonts/grimorio_5x8_delirio.ttf" id="2_3wok0"]
+
+[node name="NotePage" type="TextureRect" unique_id=544646121]
+mouse_filter = 0
+texture = ExtResource("1_7bdbe")
+
+[node name="Text" type="Label" parent="." unique_id=124480507]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 14.0
+offset_right = -16.0
+offset_bottom = -14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.27450982, 0.23529412, 0.23529412, 1)
+theme_override_fonts/font = ExtResource("2_3wok0")
+text = "To whoever reads this:
+
+blue is the essence
+that dwells in things,
+because it is made
+of sea and sky.
+
+If the key stays hidden,
+you may yet escape."
+
+[node name="Signature" type="Label" parent="." unique_id=87911581]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -58.0
+offset_top = -27.0
+offset_right = -16.0
+offset_bottom = -15.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.27450982, 0.23529412, 0.23529412, 1)
+theme_override_fonts/font = ExtResource("2_3wok0")
+text = "— E. W."
+horizontal_alignment = 2
