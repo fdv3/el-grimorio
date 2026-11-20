@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="InventoryItem" format=3 uid="uid://7pwulyav5chn"]
+
+[ext_resource type="Script" uid="uid://d25xcfmob34q" path="res://items/inventory_item.gd" id="1_utrp0"]
+
+[resource]
+script = ExtResource("1_utrp0")
+id = "note"
+item_name = "note"
+description = "A yellowed paper, tightly rolled up. There is something written on it."
+needs_target = false
+metadata/_custom_type_script = "uid://d25xcfmob34q"

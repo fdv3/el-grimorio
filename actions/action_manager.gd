@@ -111,6 +111,8 @@ func execute_action(object: InteractiveObject) -> void:
       var item: InventoryItem = object.pick_up()
       if item != null:
         _player_character.inventory.add_item(item)
+        if object.take_humanity_loss > 0:
+          message += " " + _lose_humanity(object.take_humanity_loss)
     GameConstants.ACTION_OPEN:
       message = object.open()
     GameConstants.ACTION_CLOSE:
@@ -232,6 +234,10 @@ func _enter_view(view: View) -> String:
   if not view.first_visit_text_key.is_empty():
     parts.append(tr(view.first_visit_text_key))
   if view.first_visit_humanity_loss > 0:
-    _player_character.humanity -= view.first_visit_humanity_loss
-    parts.append(tr("You lose {amount} humanity.").format({"amount": view.first_visit_humanity_loss}))
+    parts.append(_lose_humanity(view.first_visit_humanity_loss))
   return " ".join(parts)
+
+## Takes [param amount] from the player's humanity and returns the text that says so.
+func _lose_humanity(amount: int) -> String:
+  _player_character.humanity -= amount
+  return tr("You lose {amount} humanity.").format({"amount": amount})

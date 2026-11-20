@@ -14,6 +14,8 @@ signal object_left_clicked(object: InteractiveObject)
 @export var inventory_item: InventoryItem
 @export var is_navigable: bool = false
 @export var destination_view: View
+## Humanity lost when Take gives the player an item.
+@export var take_humanity_loss: int = 0
 
 @export_group("Responses")
 @export var examine_text_key: String = ""

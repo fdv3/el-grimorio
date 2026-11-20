@@ -399,8 +399,60 @@ msgstr "Primero sal de la celda."
 msgid "You decide it is better not to push your luck by going back to the cell."
 msgstr "Decides que es mejor no tentar a la suerte volviendo a la celda."
 
+msgid "skull"
+msgstr "calavera"
+
+msgid "note"
+msgstr "nota"
+
 msgid "bottle"
 msgstr "frasco"
+
+
+# =====
+# SKULL
+# =====
+
+msgid "Something sticks out of one of its eye sockets. It looks like paper."
+msgstr "Algo asoma de una de sus cuencas. Parece papel."
+
+msgid "You push your fingers into the eye socket and pull out a rolled-up paper."
+msgstr "Metes los dedos en la cuenca y sacas un papel enrollado."
+
+msgid "You are not taking a skull with you."
+msgstr "No vas a llevarte una calavera."
+
+msgid "An empty skull. You would rather not touch it again."
+msgstr "Una calavera vacía. Prefieres no volver a tocarla."
+
+msgid "You would rather not imagine what it could be used for."
+msgstr "Prefieres no imaginar para qué podría servir."
+
+msgid "There is nothing to open. Just hollow bone."
+msgstr "No hay nada que abrir. Solo hueso hueco."
+
+msgid "Its jaws will never close again."
+msgstr "Sus mandíbulas no volverán a cerrarse."
+
+msgid "Whoever this was does not need anything anymore."
+msgstr "Quienquiera que fuese ya no necesita nada."
+
+msgid "You would rather not disturb the dead."
+msgstr "Prefieres no molestar a los muertos."
+
+msgid "It is wedged among the other bones."
+msgstr "Está encajada entre los demás huesos."
+
+msgid "You ask who it was. For a moment, you think you hear an answer."
+msgstr "Le preguntas quién fue. Por un momento crees oír la respuesta."
+
+
+# ====
+# NOTE
+# ====
+
+msgid "A yellowed paper, tightly rolled up. There is something written on it."
+msgstr "Un papel amarillento, muy enrollado. Tiene algo escrito."
 
 
 # ====================

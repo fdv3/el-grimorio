@@ -22,6 +22,8 @@
 [ext_resource type="AudioStream" uid="uid://caw8qihg0487g" path="res://interaction/corridor_lock_unlock.wav" id="18_57x2m"]
 [ext_resource type="Script" uid="uid://iry6oubfq0o1" path="res://locations/prison_cell/corpse.gd" id="18_gpfny"]
 [ext_resource type="Resource" uid="uid://8jfbemy8fj1p" path="res://items/objects/key.tres" id="19_r3ivv"]
+[ext_resource type="Script" uid="uid://gtwbio37lpkn" path="res://locations/prison_cell/skull.gd" id="20_jwx37"]
+[ext_resource type="Resource" uid="uid://7pwulyav5chn" path="res://items/objects/note.tres" id="21_7utcl"]
 
 [node name="PrisonCell" type="Node2D" unique_id=63731835 node_paths=PackedStringArray("default_view")]
 script = ExtResource("1_3ogqv")
@@ -315,6 +317,25 @@ talk_to_text_key = "The lock stays silent. Better that way."
 [node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/SideDoorLock" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-12, 23, 10, 27, 10, -23, -12, -25)
 
+[node name="Skull" parent="ViewBeyondBars/InteractiveObjects" unique_id=788596851 instance=ExtResource("1_qcjp4")]
+position = Vector2(171, 68)
+script = ExtResource("20_jwx37")
+hidden_item = ExtResource("21_7utcl")
+object_name = "skull"
+take_humanity_loss = 5
+examine_text_key = "Something sticks out of one of its eye sockets. It looks like paper."
+use_text_key = "You would rather not imagine what it could be used for."
+take_text_key = "You are not taking a skull with you."
+open_text_key = "There is nothing to open. Just hollow bone."
+close_text_key = "Its jaws will never close again."
+give_text_key = "Whoever this was does not need anything anymore."
+push_text_key = "You would rather not disturb the dead."
+pull_text_key = "It is wedged among the other bones."
+talk_to_text_key = "You ask who it was. For a moment, you think you hear an answer."
+
+[node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/Skull" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(11, -6, 4, -13, -5, -13, -9, -7, -9, 1, -17, 2, -17, 12, 15, 7, 15, 3, 11, 1)
+
 [node name="ViewThroughSideDoor" type="Node2D" parent="." unique_id=1235879703]
 visible = false
 script = ExtResource("6_dxs40")
@@ -382,5 +403,6 @@ polygon = PackedVector2Array(-19, -74, -31, -113, -40, -116, -45, -107, -31, -37
 [editable path="ViewBeyondBars/InteractiveObjects/CorridorDoorLock"]
 [editable path="ViewBeyondBars/InteractiveObjects/SideDoor"]
 [editable path="ViewBeyondBars/InteractiveObjects/SideDoorLock"]
+[editable path="ViewBeyondBars/InteractiveObjects/Skull"]
 [editable path="ViewThroughSideDoor/InteractiveObjects/Pentagram"]
 [editable path="ViewThroughSideDoor/InteractiveObjects/Corpse"]
