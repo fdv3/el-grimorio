@@ -454,6 +454,21 @@ msgstr "Le preguntas quién fue. Por un momento crees oír la respuesta."
 msgid "A yellowed paper, tightly rolled up. There is something written on it."
 msgstr "Un papel amarillento, muy enrollado. Tiene algo escrito."
 
+msgid "It could not be rolled up any tighter."
+msgstr "Más enrollada no puede estar."
+
+msgid "There is nobody to give it to."
+msgstr "No hay nadie a quien dársela."
+
+msgid "You smooth it out a little. It curls up again at once."
+msgstr "La alisas un poco. Vuelve a enrollarse enseguida."
+
+msgid "Better not. The paper is old and brittle."
+msgstr "Mejor no. El papel es viejo y quebradizo."
+
+msgid "You are talking to a piece of paper. This place is getting to you."
+msgstr "Le estás hablando a un papel. Este lugar empieza a afectarte."
+
 
 # ====================
 # THE GRIMOIRE (TABLE)

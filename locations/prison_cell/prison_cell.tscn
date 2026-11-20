@@ -24,6 +24,7 @@
 [ext_resource type="Resource" uid="uid://8jfbemy8fj1p" path="res://items/objects/key.tres" id="19_r3ivv"]
 [ext_resource type="Script" uid="uid://gtwbio37lpkn" path="res://locations/prison_cell/skull.gd" id="20_jwx37"]
 [ext_resource type="Resource" uid="uid://7pwulyav5chn" path="res://items/objects/note.tres" id="21_7utcl"]
+[ext_resource type="Texture2D" uid="uid://dk3nxs62ik8x7" path="res://locations/prison_cell/note_corner.png" id="22_7utcl"]
 
 [node name="PrisonCell" type="Node2D" unique_id=63731835 node_paths=PackedStringArray("default_view")]
 script = ExtResource("1_3ogqv")
@@ -317,10 +318,11 @@ talk_to_text_key = "The lock stays silent. Better that way."
 [node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/SideDoorLock" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-12, 23, 10, 27, 10, -23, -12, -25)
 
-[node name="Skull" parent="ViewBeyondBars/InteractiveObjects" unique_id=788596851 instance=ExtResource("1_qcjp4")]
+[node name="Skull" parent="ViewBeyondBars/InteractiveObjects" unique_id=788596851 node_paths=PackedStringArray("note_corner") instance=ExtResource("1_qcjp4")]
 position = Vector2(171, 68)
 script = ExtResource("20_jwx37")
 hidden_item = ExtResource("21_7utcl")
+note_corner = NodePath("NoteCorner")
 object_name = "skull"
 take_humanity_loss = 5
 examine_text_key = "Something sticks out of one of its eye sockets. It looks like paper."
@@ -335,6 +337,11 @@ talk_to_text_key = "You ask who it was. For a moment, you think you hear an answ
 
 [node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/Skull" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(11, -6, 4, -13, -5, -13, -9, -7, -9, 1, -17, 2, -17, 12, 15, 7, 15, 3, 11, 1)
+
+[node name="NoteCorner" type="Sprite2D" parent="ViewBeyondBars/InteractiveObjects/Skull" unique_id=756567613]
+position = Vector2(-7, -4)
+texture = ExtResource("22_7utcl")
+centered = false
 
 [node name="ViewThroughSideDoor" type="Node2D" parent="." unique_id=1235879703]
 visible = false
