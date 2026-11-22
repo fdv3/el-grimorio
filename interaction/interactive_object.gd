@@ -17,8 +17,8 @@ signal object_left_clicked(object: InteractiveObject)
 ## Location that "Go to" takes the player to, entering its default view. Written as the node name under Locations (e.g. "Corridor").
 ## Only for exits to another location: destination_view cannot point at a node in a different scene.
 @export var destination_location: String = ""
-## Humanity lost when Take gives the player an item.
-@export var take_humanity_loss: int = 0
+## Humanity changed when Take gives the player an item: positive recovers it, negative takes it.
+@export var take_humanity_change: int = 0
 ## Essence that Absorb Essence takes from this object; 0 once absorbed.
 ## Only scene objects have essence: an object that can be taken must keep 0.
 @export var essence: int = 0

@@ -6,6 +6,6 @@ extends Node2D
 @export var go_back_text_key: String = ""
 ## Text shown the first time the player enters this view. Empty: nothing.
 @export var first_visit_text_key: String = ""
-## Humanity lost the first time the player enters this view.
-@export var first_visit_humanity_loss: int = 0
+## Humanity changed the first time the player enters this view: positive recovers it, negative takes it.
+@export var first_visit_humanity_change: int = 0
 var is_visited: bool = false

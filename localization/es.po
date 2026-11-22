@@ -142,6 +142,9 @@ msgstr "Pierdes {amount} de esencia."
 msgid "You lose {amount} humanity."
 msgstr "Pierdes {amount} de humanidad."
 
+msgid "You recover {amount} humanity."
+msgstr "Recuperas {amount} de humanidad."
+
 
 # ==
 # UI
@@ -769,3 +772,11 @@ msgstr "No hay nada de lo que tirar. Solo sangre, seca hace tiempo."
 
 msgid "You read the symbols under your breath. You stop before the last one."
 msgstr "Lees los símbolos en voz baja. Te detienes antes del último."
+
+
+# ========
+# CORRIDOR
+# ========
+
+msgid "You step out into the corridor. You feel slightly relieved."
+msgstr "Sales al pasillo. Te sientes ligeramente aliviado."

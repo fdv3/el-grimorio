@@ -11,6 +11,8 @@ default_view = NodePath("ViewCorridor")
 [node name="ViewCorridor" type="Node2D" parent="." unique_id=1766929505]
 visible = false
 script = ExtResource("2_qpum8")
+first_visit_text_key = "You step out into the corridor. You feel slightly relieved."
+first_visit_humanity_change = 3
 metadata/_custom_type_script = "uid://cl31mt00bj10l"
 
 [node name="Background" type="Node2D" parent="ViewCorridor" unique_id=214780669]

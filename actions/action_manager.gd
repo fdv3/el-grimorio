@@ -112,8 +112,8 @@ func execute_action(object: InteractiveObject) -> void:
       var item: InventoryItem = object.pick_up()
       if item != null:
         _player_character.inventory.add_item(item)
-        if object.take_humanity_loss > 0:
-          message += " " + _lose_humanity(object.take_humanity_loss)
+        if object.take_humanity_change != 0:
+          message += " " + _change_humanity(object.take_humanity_change)
     GameConstants.ACTION_OPEN:
       message = object.open()
     GameConstants.ACTION_CLOSE:
@@ -227,7 +227,7 @@ func _absorb_essence(object: InteractiveObject, spell: Spell) -> String:
   var parts: PackedStringArray = [
     tr("A cold current flows into you."),
     tr("You recover {amount} essence.").format({"amount": amount}),
-    _lose_humanity(amount * spell.humanity_cost_per_essence),
+    _change_humanity(-amount * spell.humanity_cost_per_essence),
   ]
   return " ".join(parts)
 
@@ -249,8 +249,8 @@ func enter_view(view: View) -> void:
   var parts: PackedStringArray = []
   if not view.first_visit_text_key.is_empty():
     parts.append(tr(view.first_visit_text_key))
-  if view.first_visit_humanity_loss > 0:
-    parts.append(_lose_humanity(view.first_visit_humanity_loss))
+  if view.first_visit_humanity_change != 0:
+    parts.append(_change_humanity(view.first_visit_humanity_change))
   if not parts.is_empty():
     show_result(" ".join(parts))
 
@@ -266,7 +266,9 @@ func _mark_item_name(item: Item) -> String:
   var tag: String = GameConstants.NAME_TAG_SPELL if item is Spell else GameConstants.NAME_TAG_ITEM
   return "[%s]%s[/%s]" % [tag, tr(item.item_name), tag]
 
-## Takes [param amount] from the player's humanity and returns the text that says so.
-func _lose_humanity(amount: int) -> String:
-  _player_character.humanity -= amount
-  return tr("You lose {amount} humanity.").format({"amount": amount})
+## Changes the player's humanity by [param amount] (negative takes it away) and returns the text that says so.
+func _change_humanity(amount: int) -> String:
+  _player_character.humanity += amount
+  if amount < 0:
+    return tr("You lose {amount} humanity.").format({"amount": -amount})
+  return tr("You recover {amount} humanity.").format({"amount": amount})

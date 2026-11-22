@@ -325,7 +325,7 @@ script = ExtResource("20_jwx37")
 hidden_item = ExtResource("21_7utcl")
 note_corner = NodePath("NoteCorner")
 object_name = "skull"
-take_humanity_loss = 5
+take_humanity_change = -5
 examine_text_key = "Something sticks out of one of its eye sockets. It looks like paper."
 use_text_key = "You would rather not imagine what it could be used for."
 take_text_key = "You are not taking a skull with you."
@@ -348,7 +348,7 @@ centered = false
 visible = false
 script = ExtResource("6_dxs40")
 first_visit_text_key = "What you see turns your stomach. Something inside you breaks."
-first_visit_humanity_loss = 10
+first_visit_humanity_change = -10
 
 [node name="Background" type="Node2D" parent="ViewThroughSideDoor" unique_id=1498338372]
 
