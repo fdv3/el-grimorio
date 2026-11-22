@@ -10,6 +10,7 @@
 [ext_resource type="Script" uid="uid://un1swebh18lr" path="res://navigation/navigation_manager.gd" id="5_6q06x"]
 [ext_resource type="Script" uid="uid://dbb1f3la5rvex" path="res://items/spell.gd" id="5_grrlh"]
 [ext_resource type="Resource" uid="uid://b6i6yq1lao7ii" path="res://items/spells/open_locks_1.tres" id="6_0i4oc"]
+[ext_resource type="PackedScene" uid="uid://myiv6qxmfocg" path="res://locations/corridor/corridor.tscn" id="6_fwcvl"]
 [ext_resource type="Script" uid="uid://rq006inhpet2" path="res://actions/action_manager.gd" id="7_4dugh"]
 
 [node name="Main" type="Node2D" unique_id=1552971160]
@@ -63,6 +64,8 @@ layout_mode = 1
 [node name="Locations" type="Node" parent="." unique_id=728337912]
 
 [node name="PrisonCell" parent="Locations" unique_id=63731835 instance=ExtResource("3_l3cfh")]
+
+[node name="Corridor" parent="Locations" unique_id=1035278610 instance=ExtResource("6_fwcvl")]
 
 [node name="PlayerCharacter" type="Node" parent="." unique_id=2098959476]
 script = ExtResource("4_ow5a4")
