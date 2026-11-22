@@ -1,6 +1,9 @@
 class_name NavigationManager
 extends Node
 
+## Emitted when change_view() shows a view. Not when going back: returning is never a first visit.
+signal view_entered(view: View)
+
 ## Node whose children are the locations, so change_location() can find them by name.
 @export var location_root: Node
 
@@ -18,6 +21,7 @@ func change_view(target_view: View) -> void:
     _current_view.hide()
   _current_view = target_view
   _current_view.show()
+  view_entered.emit(_current_view)
 
 func go_back() -> String:
   if _current_view != null and not _current_view.go_back_text_key.is_empty():
