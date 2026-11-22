@@ -30,6 +30,7 @@ const NAME_TAG_ITEM: String = "item"
 const NAME_TAG_SPELL: String = "spell"
 const EFFECT_OPEN_LOCKS: String = "open_locks"
 const EFFECT_TELEKINESIS: String = "telekinesis"
+const EFFECT_ABSORB_ESSENCE: String = "absorb_essence"
 ## Tag that marks the result of an action, so the message bar can color it apart from the context line.
 const MESSAGE_TAG_RESULT: String = "result"
 const FACT_BOTTLE_RESTORES_ESSENCE: String = "bottle_restores_essence"

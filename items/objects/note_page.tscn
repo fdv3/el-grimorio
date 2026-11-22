@@ -28,7 +28,7 @@ because it is made
 of sea and sky.
 
 If the key stays hidden,
-you may yet escape."
+I may yet escape."
 
 [node name="Signature" type="Label" parent="." unique_id=87911581]
 layout_mode = 1

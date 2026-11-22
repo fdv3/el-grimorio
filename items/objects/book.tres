@@ -4,10 +4,11 @@
 [ext_resource type="Script" uid="uid://cken6ggiti6tp" path="res://items/grimoire.gd" id="2_je72h"]
 [ext_resource type="Script" uid="uid://dbb1f3la5rvex" path="res://items/spell.gd" id="3_htm7g"]
 [ext_resource type="Resource" uid="uid://cbvnts72dvbhe" path="res://items/spells/telekinesis.tres" id="4_vk6ln"]
+[ext_resource type="Resource" uid="uid://dlvv8fxmg3x48" path="res://items/spells/absorb_essence.tres" id="5_htm7g"]
 
 [resource]
 script = ExtResource("2_je72h")
-spells = Array[ExtResource("3_htm7g")]([ExtResource("4_vk6ln")])
+spells = Array[ExtResource("3_htm7g")]([ExtResource("4_vk6ln"), ExtResource("5_htm7g")])
 id = "book"
 item_name = "book"
 icon = ExtResource("1_dwhb4")

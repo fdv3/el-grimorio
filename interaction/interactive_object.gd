@@ -16,6 +16,9 @@ signal object_left_clicked(object: InteractiveObject)
 @export var destination_view: View
 ## Humanity lost when Take gives the player an item.
 @export var take_humanity_loss: int = 0
+## Essence that Absorb Essence takes from this object; 0 once absorbed.
+## Only scene objects have essence: an object that can be taken must keep 0.
+@export var essence: int = 0
 
 @export_group("Responses")
 @export var examine_text_key: String = ""
@@ -35,6 +38,8 @@ var _sound_player: AudioStreamPlayer = null
 func _ready() -> void:
   if object_name.is_empty() and inventory_item != null:
     object_name = inventory_item.item_name
+  if essence > 0 and inventory_item != null:
+    push_warning("%s can be taken and has essence: only scene objects can be absorbed." % name)
   mouse_entered.connect(_on_mouse_entered)
   mouse_exited.connect(_on_mouse_exited)
   input_event.connect(_on_input_event)

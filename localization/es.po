@@ -173,11 +173,23 @@ msgstr "Telequinesis"
 msgid "It draws to you an object you cannot reach."
 msgstr "Atrae hacia ti un objeto que no alcanzas."
 
+msgid "Absorb Essence"
+msgstr "Absorber esencia"
+
+msgid "It draws out the essence that dwells in things. Something from you goes with it."
+msgstr "Extrae la esencia que habita en las cosas. Algo de ti se va con ella."
+
+msgid "A cold current flows into you."
+msgstr "Una corriente fría fluye hacia ti."
+
 msgid "Level {level}"
 msgstr "Nivel {level}"
 
 msgid "Essence -{cost}"
 msgstr "Esencia -{cost}"
+
+msgid "Humanity -{cost} per essence"
+msgstr "Humanidad -{cost} por esencia"
 
 
 # ==============================
@@ -483,7 +495,7 @@ msgid ""
 "of sea and sky.\n"
 "\n"
 "If the key stays hidden,\n"
-"you may yet escape."
+"I may yet escape."
 msgstr ""
 "A quien lea esto:\n"
 "\n"
@@ -493,7 +505,7 @@ msgstr ""
 "de mar y de cielo.\n"
 "\n"
 "Si no descubren la llave,\n"
-"quizás puedas escapar."
+"quizás pueda escapar."
 
 
 # ====================

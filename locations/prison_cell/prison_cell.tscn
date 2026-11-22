@@ -383,6 +383,7 @@ script = ExtResource("18_gpfny")
 hidden_item = ExtResource("19_r3ivv")
 glint = NodePath("../../Background/MouthGlint")
 object_name = "corpse"
+essence = 1
 examine_text_key = "It seems that the poor man hid something in his mouth."
 use_text_key = "You would have to get much closer. And you are glad you cannot."
 take_text_key = "You cannot reach him from here."

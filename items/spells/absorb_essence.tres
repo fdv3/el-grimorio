@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Spell" format=3 uid="uid://dlvv8fxmg3x48"]
+
+[ext_resource type="Texture2D" uid="uid://csntovu1kambv" path="res://items/spells/absorb_essence.png" id="1_gb486"]
+[ext_resource type="Script" uid="uid://dbb1f3la5rvex" path="res://items/spell.gd" id="1_jnpm4"]
+[ext_resource type="PackedScene" uid="uid://5rposhf5api4" path="res://effects/spell_absorb/spell_absorb.tscn" id="1_np5yv"]
+
+[resource]
+script = ExtResource("1_jnpm4")
+humanity_cost_per_essence = 3
+cast_effect = ExtResource("1_np5yv")
+id = "absorb_essence"
+item_name = "Absorb Essence"
+icon = ExtResource("1_gb486")
+description = "It draws out the essence that dwells in things. Something from you goes with it."
+effect = "absorb_essence"
+level = 4
+metadata/_custom_type_script = "uid://dbb1f3la5rvex"

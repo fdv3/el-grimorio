@@ -187,10 +187,12 @@ func execute_action_on_item(item: Item) -> void:
 func _use_selected_item_on(object: InteractiveObject) -> String:
   # The selection can change while the effect plays, so keep the item used.
   var item: Item = _selected_item
+  var spell := item as Spell
+  if spell != null and spell.effect == GameConstants.EFFECT_ABSORB_ESSENCE:
+    return await _absorb_essence(object, spell)
   var rejection: String = object.get_item_rejection(item)
   if not rejection.is_empty():
     return rejection
-  var spell := item as Spell
   if spell != null:
     if not _player_character.spend_essence(spell.essence_cost):
       return tr("You do not have enough essence.")
@@ -204,6 +206,24 @@ func _use_selected_item_on(object: InteractiveObject) -> String:
   if spell != null and spell.essence_cost > 0:
     result += " " + tr("You have spent {cost} essence.").format({"cost": spell.essence_cost})
   return result
+
+## Takes all the essence of [param object] and charges its humanity cost.
+## Here and not in the objects because it works the same on any of them and gives the essence to the player.
+func _absorb_essence(object: InteractiveObject, spell: Spell) -> String:
+  if object.essence <= 0:
+    return tr("Nothing happens.")
+  var amount: int = object.essence
+  object.essence = 0
+  _is_busy = true
+  await object.play_cast_effect(spell)
+  _is_busy = false
+  _player_character.essence += amount
+  var parts: PackedStringArray = [
+    tr("A cold current flows into you."),
+    tr("You recover {amount} essence.").format({"amount": amount}),
+    _lose_humanity(amount * spell.humanity_cost_per_essence),
+  ]
+  return " ".join(parts)
 
 ## Clears the selected action and shows [param message] until the mouse enters something else.
 ## An empty message just clears the bar.
