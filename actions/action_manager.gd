@@ -6,6 +6,7 @@ extends Node
 ## [param message] is already translated, with names marked as [object], [item] or [spell], and results as [result].
 signal message_display_requested(message: String)
 signal navigation_requested(destination_view: View)
+signal location_requested(location_name: String)
 signal page_requested(page_scene: PackedScene)
 signal page_close_requested
 signal grimoire_opened(spells: Array[Spell])
@@ -131,8 +132,11 @@ func execute_action(object: InteractiveObject) -> void:
         return
       message = object.get_go_to_rejection()
       if message.is_empty():
-        message = _enter_view(object.destination_view)
-        navigation_requested.emit(object.destination_view)
+        if not object.destination_location.is_empty():
+          location_requested.emit(object.destination_location)
+        else:
+          message = _enter_view(object.destination_view)
+          navigation_requested.emit(object.destination_view)
   show_result(message)
 
 func execute_action_on_item(item: Item) -> void:

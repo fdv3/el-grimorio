@@ -14,6 +14,9 @@ signal object_left_clicked(object: InteractiveObject)
 @export var inventory_item: InventoryItem
 @export var is_navigable: bool = false
 @export var destination_view: View
+## Location that "Go to" takes the player to, entering its default view. Written as the node name under Locations (e.g. "Corridor").
+## Only for exits to another location: destination_view cannot point at a node in a different scene.
+@export var destination_location: String = ""
 ## Humanity lost when Take gives the player an item.
 @export var take_humanity_loss: int = 0
 ## Essence that Absorb Essence takes from this object; 0 once absorbed.
@@ -40,6 +43,8 @@ func _ready() -> void:
     object_name = inventory_item.item_name
   if essence > 0 and inventory_item != null:
     push_warning("%s can be taken and has essence: only scene objects can be absorbed." % name)
+  if destination_view != null and not destination_location.is_empty():
+    push_warning("%s has both destination_view and destination_location: only destination_location is used." % name)
   mouse_entered.connect(_on_mouse_entered)
   mouse_exited.connect(_on_mouse_exited)
   input_event.connect(_on_input_event)
@@ -126,8 +131,8 @@ func responds_to_go_to() -> bool:
 func get_go_to_rejection() -> String:
   if not is_navigable:
     return tr(go_to_text_key)
-  if destination_view == null:
-    push_warning("%s is navigable but has no destination_view." % name)
+  if destination_view == null and destination_location.is_empty():
+    push_warning("%s is navigable but has no destination_view or destination_location." % name)
     return tr("You cannot go there.")
   return ""
 

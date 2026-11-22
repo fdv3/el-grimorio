@@ -245,6 +245,7 @@ open_image = NodePath("Open")
 hinge_sound = ExtResource("16_0e60g")
 object_name = "corridor door"
 is_navigable = true
+destination_location = "Corridor"
 examine_text_key = "A heavy wooden door. The only way out of here, as far as you can see."
 use_text_key = "Doors are for opening and going through."
 take_text_key = "You are trying to get out, not to take the door with you."

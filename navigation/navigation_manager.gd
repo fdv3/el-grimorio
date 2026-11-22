@@ -1,6 +1,9 @@
 class_name NavigationManager
 extends Node
 
+## Node whose children are the locations, so change_location() can find them by name.
+@export var location_root: Node
+
 var _current_view: View = null
 var _view_history: Array[View] = []
 
@@ -34,3 +37,10 @@ func initialize(initial_view: View) -> void:
     return
   _current_view = initial_view
   _current_view.show()
+
+func change_location(location_name: String) -> void:
+  var location := location_root.get_node_or_null(location_name) as Location
+  if location == null:
+    push_warning("NavigationManager: location '%s' not found." % location_name)
+    return
+  change_view(location.default_view)

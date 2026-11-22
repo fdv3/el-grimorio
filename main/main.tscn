@@ -77,8 +77,9 @@ humanity = 100
 script = ExtResource("3_k2fmo")
 object_root = NodePath("../Locations")
 
-[node name="NavigationManager" type="Node" parent="." unique_id=87185225]
+[node name="NavigationManager" type="Node" parent="." unique_id=87185225 node_paths=PackedStringArray("location_root")]
 script = ExtResource("5_6q06x")
+location_root = NodePath("../Locations")
 
 [node name="ActionManager" type="Node" parent="." unique_id=76138410]
 script = ExtResource("7_4dugh")
