@@ -25,6 +25,7 @@
 [ext_resource type="Script" uid="uid://gtwbio37lpkn" path="res://locations/prison_cell/skull.gd" id="20_jwx37"]
 [ext_resource type="Resource" uid="uid://7pwulyav5chn" path="res://items/objects/note.tres" id="21_7utcl"]
 [ext_resource type="Texture2D" uid="uid://dk3nxs62ik8x7" path="res://locations/prison_cell/note_corner.png" id="22_7utcl"]
+[ext_resource type="AudioStream" uid="uid://o4wcgtejwla0" path="res://locations/prison_cell/dungeon_ambience.ogg" id="26_lh1od"]
 
 [node name="PrisonCell" type="Node2D" unique_id=63731835 node_paths=PackedStringArray("default_view")]
 script = ExtResource("1_3ogqv")
@@ -397,6 +398,11 @@ talk_to_text_key = "You stammer something. The chains creak, as if he turned to 
 
 [node name="CollisionPolygon2D" parent="ViewThroughSideDoor/InteractiveObjects/Corpse" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-19, -74, -31, -113, -40, -116, -45, -107, -31, -37, -28, -65, -17, -20, -12, -17, -17, -12, -21, 38, -16, 40, -15, 70, -11, 70, -13, 96, 0, 103, 15, 96, 13, 75, 22, 10, 16, -20, 23, -36, 22, -54, 30, -66, 32, -42, 46, -102, 43, -116, 29, -113, 30, -102, 20, -76, 10, -66, 2, -75, -9, -79)
+
+[node name="Ambience" type="AudioStreamPlayer" parent="." unique_id=1865710444]
+stream = ExtResource("26_lh1od")
+volume_db = -11.0
+autoplay = true
 
 [editable path="ViewBehindBars/InteractiveObjects/CellDoor"]
 [editable path="ViewBehindBars/InteractiveObjects/Mushroom"]
