@@ -45,7 +45,7 @@ theme/custom="uid://c8wo375hv30er"
 [internationalization]
 
 locale/translations=PackedStringArray("res://localization/es.po")
-locale/test="es_ES"
+locale/test.editor="es_ES"
 
 [physics]
 
