@@ -14,7 +14,7 @@ config/name="El Grimorio"
 config/version="0.1.0"
 run/main_scene="uid://culn206x7f4mt"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="uid://dih6g87bp7415"
 
 [autoload]
 
