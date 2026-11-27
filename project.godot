@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="El Grimorio"
-config/version="0.1.0"
+config/version="0.2.0"
 run/main_scene="uid://culn206x7f4mt"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="uid://dih6g87bp7415"
