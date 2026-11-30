@@ -21,7 +21,6 @@ custom_minimum_size = Vector2(0, 18)
 layout_mode = 2
 
 [node name="InventoryLabel" type="Label" parent="InventoryBox/GrimoireRow" unique_id=1112996473]
-auto_translate_mode = 1
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Inventory"

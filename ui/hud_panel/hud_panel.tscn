@@ -24,7 +24,6 @@ unique_name_in_owner = true
 layout_mode = 2
 
 [node name="Label" type="Label" parent="HUDMargin/HUDBox/Essence" unique_id=1333351873]
-auto_translate_mode = 1
 layout_mode = 2
 text = "Essence"
 
@@ -42,7 +41,6 @@ layout_mode = 2
 layout_mode = 2
 
 [node name="Label" type="Label" parent="HUDMargin/HUDBox/Humanity/Header" unique_id=1371640605]
-auto_translate_mode = 1
 layout_mode = 2
 text = "Humanity"
 
