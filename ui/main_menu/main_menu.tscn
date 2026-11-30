@@ -5,6 +5,63 @@
 [ext_resource type="PackedScene" uid="uid://culn206x7f4mt" path="res://main/main.tscn" id="2_joh67"]
 [ext_resource type="FontFile" uid="uid://7sn6qx04w0fv" path="res://assets/fonts/grimorio_5x8_primigenio_ojos_sangrante.ttf" id="2_omy8q"]
 [ext_resource type="FontFile" uid="uid://xcnefuprygf2" path="res://assets/fonts/grimorio_5x8_primigenio_ojos_sangrante_red.ttf" id="3_i5wg5"]
+[ext_resource type="Texture2D" uid="uid://ksis6higsfly" path="res://ui/main_menu/menu_eyes.png" id="4_joh67"]
+[ext_resource type="Script" uid="uid://crkdkry18yimd" path="res://ui/main_menu/menu_eyes.gd" id="5_u184e"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_joh67"]
+atlas = ExtResource("4_joh67")
+region = Rect2(56, 0, 56, 26)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6mijq"]
+atlas = ExtResource("4_joh67")
+region = Rect2(112, 0, 56, 26)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w2r0d"]
+atlas = ExtResource("4_joh67")
+region = Rect2(168, 0, 56, 26)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4e78x"]
+atlas = ExtResource("4_joh67")
+region = Rect2(224, 0, 56, 26)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s4pem"]
+atlas = ExtResource("4_joh67")
+region = Rect2(280, 0, 56, 26)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u184e"]
+atlas = ExtResource("4_joh67")
+region = Rect2(0, 0, 56, 26)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s2e1h"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_joh67")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6mijq")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_w2r0d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4e78x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s4pem")
+}],
+"loop": 0,
+"name": &"blink",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u184e")
+}],
+"loop": 1,
+"name": &"open",
+"speed": 5.0
+}]
 
 [node name="MainMenu" type="Control" unique_id=1193738937]
 layout_mode = 3
@@ -50,6 +107,17 @@ offset_top = -180.0
 offset_right = 320.0
 offset_bottom = 180.0
 mouse_filter = 2
+
+[node name="Eyes" type="AnimatedSprite2D" parent="Frame" unique_id=57428634]
+position = Vector2(345, 112)
+sprite_frames = SubResource("SpriteFrames_s2e1h")
+animation = &"blink"
+autoplay = "open"
+centered = false
+script = ExtResource("5_u184e")
+
+[node name="Timer" type="Timer" parent="Frame/Eyes" unique_id=1755058133]
+one_shot = true
 
 [node name="Title" type="Label" parent="Frame" unique_id=402780251]
 layout_mode = 1
