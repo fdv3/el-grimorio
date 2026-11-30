@@ -28,6 +28,34 @@ region = Rect2(224, 0, 56, 26)
 atlas = ExtResource("4_joh67")
 region = Rect2(280, 0, 56, 26)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_xio0d"]
+atlas = ExtResource("4_joh67")
+region = Rect2(336, 0, 56, 26)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tf5ef"]
+atlas = ExtResource("4_joh67")
+region = Rect2(392, 0, 56, 26)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qao3l"]
+atlas = ExtResource("4_joh67")
+region = Rect2(448, 0, 56, 26)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lknku"]
+atlas = ExtResource("4_joh67")
+region = Rect2(504, 0, 56, 26)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u2jyo"]
+atlas = ExtResource("4_joh67")
+region = Rect2(560, 0, 56, 26)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bpbph"]
+atlas = ExtResource("4_joh67")
+region = Rect2(616, 0, 56, 26)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qewnw"]
+atlas = ExtResource("4_joh67")
+region = Rect2(672, 0, 56, 26)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_u184e"]
 atlas = ExtResource("4_joh67")
 region = Rect2(0, 0, 56, 26)
@@ -53,6 +81,32 @@ animations = [{
 "loop": 0,
 "name": &"blink",
 "speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xio0d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tf5ef")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qao3l")
+}, {
+"duration": 4.0,
+"texture": SubResource("AtlasTexture_lknku")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u2jyo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bpbph")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qewnw")
+}],
+"loop": 0,
+"name": &"glow",
+"speed": 8.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -111,7 +165,7 @@ mouse_filter = 2
 [node name="Eyes" type="AnimatedSprite2D" parent="Frame" unique_id=57428634]
 position = Vector2(345, 112)
 sprite_frames = SubResource("SpriteFrames_s2e1h")
-animation = &"blink"
+animation = &"open"
 autoplay = "open"
 centered = false
 script = ExtResource("5_u184e")
