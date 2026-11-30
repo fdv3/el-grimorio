@@ -160,6 +160,23 @@ msgid "Humanity"
 msgstr "Humanidad"
 
 
+# =========
+# MAIN MENU
+# =========
+
+msgid "The Grimoire"
+msgstr "El Grimorio"
+
+msgid "Play"
+msgstr "Jugar"
+
+msgid "Options"
+msgstr "Opciones"
+
+msgid "Quit"
+msgstr "Salir"
+
+
 # ======
 # SPELLS
 # ======

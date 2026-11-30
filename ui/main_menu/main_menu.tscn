@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://c5c0ynpv7q2h2"]
+
+[ext_resource type="Script" uid="uid://d2shdmhalpr4k" path="res://ui/main_menu/main_menu.gd" id="1_3c04x"]
+[ext_resource type="Texture2D" uid="uid://b820tes5sgjs1" path="res://ui/main_menu/main_menu_background.png" id="1_uhj5c"]
+[ext_resource type="PackedScene" uid="uid://culn206x7f4mt" path="res://main/main.tscn" id="2_joh67"]
+[ext_resource type="FontFile" uid="uid://7sn6qx04w0fv" path="res://assets/fonts/grimorio_5x8_primigenio_ojos_sangrante.ttf" id="2_omy8q"]
+[ext_resource type="FontFile" uid="uid://xcnefuprygf2" path="res://assets/fonts/grimorio_5x8_primigenio_ojos_sangrante_red.ttf" id="3_i5wg5"]
+
+[node name="MainMenu" type="Control" unique_id=1193738937]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_3c04x")
+game_scene = ExtResource("2_joh67")
+
+[node name="Backdrop" type="ColorRect" parent="." unique_id=868862304]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.039215688, 0.023529412, 0.023529412, 1)
+
+[node name="Background" type="TextureRect" parent="." unique_id=1193341796]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_uhj5c")
+expand_mode = 1
+stretch_mode = 3
+
+[node name="Frame" type="Control" parent="." unique_id=17872]
+layout_mode = 1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -320.0
+offset_top = -180.0
+offset_right = 320.0
+offset_bottom = 180.0
+mouse_filter = 2
+
+[node name="Title" type="Label" parent="Frame" unique_id=402780251]
+layout_mode = 1
+offset_left = 16.0
+offset_top = 4.0
+offset_right = 436.0
+offset_bottom = 76.0
+theme_override_colors/font_color = Color(0.9098039, 0.84705883, 0.65882355, 1)
+theme_override_colors/font_shadow_color = Color(0.039215688, 0.023529412, 0.023529412, 1)
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 6
+theme_override_fonts/font = ExtResource("2_omy8q")
+theme_override_font_sizes/font_size = 72
+text = "The Grimoire"
+
+[node name="TitleBlood" type="Label" parent="Frame/Title" unique_id=44859574]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.6392157, 0.09411765, 0.09411765, 1)
+theme_override_fonts/font = ExtResource("3_i5wg5")
+theme_override_font_sizes/font_size = 72
+text = "The Grimoire"
+
+[node name="Buttons" type="VBoxContainer" parent="Frame" unique_id=697735912]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -16.0
+offset_top = -16.0
+offset_right = -16.0
+offset_bottom = -16.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="PlayButton" type="Button" parent="Frame/Buttons" unique_id=2103693708]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 8
+theme_type_variation = &"ActionButton"
+theme_override_font_sizes/font_size = 36
+text = "Play"
+
+[node name="OptionsButton" type="Button" parent="Frame/Buttons" unique_id=1191347932]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 8
+theme_type_variation = &"ActionButton"
+theme_override_font_sizes/font_size = 36
+text = "Options"
+
+[node name="QuitButton" type="Button" parent="Frame/Buttons" unique_id=1978281937]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 8
+theme_type_variation = &"ActionButton"
+theme_override_font_sizes/font_size = 36
+text = "Quit"
