@@ -20,6 +20,7 @@ config/icon="uid://dih6g87bp7415"
 
 ScreenScaler="*uid://cpaax7rhj523s"
 MouseCursor="*uid://ce51r384e4p4p"
+Settings="*uid://cndamrxtho6k6"
 
 [display]
 

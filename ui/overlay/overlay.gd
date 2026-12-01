@@ -1,11 +1,25 @@
 class_name Overlay
 extends Control
-## Shows a page (open book, note...) over the play area and dims the scene. The action bar stays visible.
+## Shows a page (a note, the options panel...) and dims everything behind it.
+## The page is centred on the play area above the action bar, or on the whole overlay with
+## center_on_screen. What the overlay covers depends on its anchors where it is instanced:
+## in the game it leaves the action bar visible.
 ## A click outside the page or Esc closes it.
 
 signal closed
 
+## Colour of the background behind the page.
+@export var dim_color: Color = Color(0, 0, 0, 0.6)
+## Centres the page on the whole overlay instead of on the play area above the action bar.
+@export var center_on_screen: bool = false
+
 @onready var _content: CenterContainer = $Content
+@onready var _background: ColorRect = $TranslucentBackground
+
+func _ready() -> void:
+  _background.color = dim_color
+  if center_on_screen:
+    _content.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 
 func open(page_scene: PackedScene) -> void:
   _clear_content()

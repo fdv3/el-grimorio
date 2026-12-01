@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cevvqg2ffuqg6"]
+
+[node name="OptionsMenu" type="PanelContainer" unique_id=1567847656]
+custom_minimum_size = Vector2(126, 100)
+offset_right = 40.0
+offset_bottom = 40.0
+theme_type_variation = &"PanelFrame"
