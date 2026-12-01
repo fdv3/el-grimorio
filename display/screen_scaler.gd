@@ -13,6 +13,8 @@ func _ready() -> void:
   # Keeps adapting to window resizes even while the game is paused.
   process_mode = Node.PROCESS_MODE_ALWAYS
   _base_size = get_tree().root.content_scale_size
+  # Below the base size no integer scale fits: the picture is cropped and stops matching the mouse.
+  get_tree().root.min_size = _base_size
 
 ## Polled instead of using the root's size_changed signal, which reports changes of the canvas,
 ## not of the window: when the window shrinks, Godot may drop to a lower scale without
