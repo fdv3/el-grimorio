@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://ksis6higsfly" path="res://ui/main_menu/menu_eyes.png" id="4_joh67"]
 [ext_resource type="Script" uid="uid://crkdkry18yimd" path="res://ui/main_menu/menu_eyes.gd" id="5_u184e"]
 [ext_resource type="Script" uid="uid://e6mcrnb32df2" path="res://ui/main_menu/lamp_flicker.gd" id="5_w2r0d"]
+[ext_resource type="AudioStream" uid="uid://dajkr4hon10c7" path="res://ui/main_menu/menu_music.ogg" id="10_4e78x"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_joh67"]
 atlas = ExtResource("4_joh67")
@@ -256,3 +257,8 @@ size_flags_horizontal = 8
 theme_type_variation = &"ActionButton"
 theme_override_font_sizes/font_size = 36
 text = "Quit"
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=50165157]
+stream = ExtResource("10_4e78x")
+volume_db = -15.0
+autoplay = true
