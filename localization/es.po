@@ -190,6 +190,9 @@ msgstr "Pantalla completa"
 msgid "Window"
 msgstr "Ventana"
 
+msgid "Language"
+msgstr "Idioma"
+
 
 # ======
 # SPELLS
