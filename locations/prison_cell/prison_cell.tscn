@@ -190,7 +190,7 @@ centered = false
 [node name="InteractiveObjects" type="Node2D" parent="ViewBeyondBars" unique_id=1471782359]
 
 [node name="Mushroom" parent="ViewBeyondBars/InteractiveObjects" unique_id=1299234877 instance=ExtResource("1_qcjp4")]
-position = Vector2(96, 109)
+position = Vector2(109, 105)
 object_name = "strange mushroom"
 examine_text_key = "Up close, its light pulses like a slow heartbeat. Something moves under the cap."
 use_text_key = "You do not want to know what it could be used for."
@@ -203,10 +203,10 @@ pull_text_key = "Pull it up by the roots? Something tells you its roots go much 
 talk_to_text_key = "You get closer. For a moment, you think it whispers your name."
 
 [node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/Mushroom" index="0" unique_id=1098636323]
-polygon = PackedVector2Array(32, -31, 32, -22, 28, -16, 11, -11, 11, -2, 17, 5, -1, 18, -6, 18, -14, 11, -14, 7, -6, -4, -6, -11, -18, -13, -26, -21, -26, -32, -10, -47, 15, -47)
+polygon = PackedVector2Array(29, -28, 29, -19, 26, -15, 10, -11, 10, -3, 15, 3, -1, 16, -7, 14, -12, 10, -13, 5, -6, -4, -6, -11, -17, -13, -24, -21, -24, -29, -10, -43, 15, -43)
 
 [node name="Book" parent="ViewBeyondBars/InteractiveObjects" unique_id=19426154 instance=ExtResource("1_qcjp4")]
-position = Vector2(130, 130)
+position = Vector2(138, 123)
 inventory_item = ExtResource("12_mv0bg")
 use_text_key = "Better take it with you before anyone comes back."
 take_text_key = "You take the book. It is colder than it should be."
@@ -216,15 +216,15 @@ push_text_key = "You slide it a little across the table. Nothing happens."
 pull_text_key = "You pull it to the edge of the table. You might as well take it."
 
 [node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/Book" index="0" unique_id=1098636323]
-polygon = PackedVector2Array(17, 19, 40, -1, 38, -21, -9, -22, -41, 1, -41, 15, -36, 20, -14, 23)
+polygon = PackedVector2Array(34, -7, 34, -12, 35, -19, -10, -19, -36, 3, -36, 11, -34, 14, -32, 16, -19, 16, -19, 20, -12, 17, -8, 18, -4, 16, 16, 16, 37, -1, 37, -5)
 
 [node name="Image" type="Sprite2D" parent="ViewBeyondBars/InteractiveObjects/Book" unique_id=284302886]
-position = Vector2(-42, -22)
+position = Vector2(-37, -19)
 texture = ExtResource("12_nrbi5")
 centered = false
 
 [node name="Bottle" parent="ViewBeyondBars/InteractiveObjects" unique_id=138497404 instance=ExtResource("1_qcjp4")]
-position = Vector2(50, 106)
+position = Vector2(64, 102)
 inventory_item = ExtResource("13_4gu5d")
 take_text_key = "You take the bottle. The liquid stirs, as if it had noticed you."
 give_text_key = "There is nobody here to give it to."
@@ -232,15 +232,15 @@ push_text_key = "If you push it, it will fall off the table."
 pull_text_key = "You pull it closer. You might as well take it."
 
 [node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/Bottle" index="0" unique_id=1098636323]
-polygon = PackedVector2Array(-15, 43, 17, 43, 24, 37, 24, 0, 11, -12, 11, -21, 16, -25, 16, -30, 12, -32, 12, -42, 8, -46, -5, -46, -9, -43, -9, -32, -12, -29, -12, -23, -7, -21, -7, -12, -21, 0, -21, 37)
+polygon = PackedVector2Array(-11, 37, 16, 37, 23, 31, 23, 1, 12, -10, 12, -18, 16, -22, 15, -25, 12, -27, 12, -35, 10, -37, -3, -37, -5, -35, -5, -26, -8, -25, -8, -20, -5, -17, -5, -10, -17, 0, -17, 31)
 
 [node name="Image" type="Sprite2D" parent="ViewBeyondBars/InteractiveObjects/Bottle" unique_id=511936095]
-position = Vector2(-25, -48)
+position = Vector2(-24, -38)
 texture = ExtResource("13_rdpn1")
 centered = false
 
 [node name="CorridorDoor" parent="ViewBeyondBars/InteractiveObjects" unique_id=869412868 node_paths=PackedStringArray("lock", "open_image") instance=ExtResource("4_door")]
-position = Vector2(293, 81)
+position = Vector2(292, 79)
 lock = NodePath("../CorridorDoorLock")
 open_image = NodePath("Open")
 hinge_sound = ExtResource("16_0e60g")
@@ -256,16 +256,16 @@ pull_text_key = "You pull at the edge of the door. It does not move."
 talk_to_text_key = "You put your ear to the wood. Nothing on the other side. Or nothing that breathes."
 
 [node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/CorridorDoor" index="0" unique_id=1098636323]
-polygon = PackedVector2Array(-12, 24, 69, 24, 69, -67, 64, -76, 56, -87, 44, -94, 28, -96, 15, -94, 3, -88, -6, -79, -12, -68)
+polygon = PackedVector2Array(-11, 18, 68, 18, 68, -67, 62, -78, 55, -86, 43, -93, 29, -95, 15, -93, 3, -87, -5, -79, -11, -68)
 
 [node name="Open" type="Sprite2D" parent="ViewBeyondBars/InteractiveObjects/CorridorDoor" unique_id=1507765609]
 visible = false
-position = Vector2(-12, -93)
+position = Vector2(-9, -93)
 texture = ExtResource("17_57x2m")
 centered = false
 
 [node name="CorridorDoorLock" parent="ViewBeyondBars/InteractiveObjects" unique_id=912858178 instance=ExtResource("3_lock")]
-position = Vector2(350, 59)
+position = Vector2(349, 53)
 lock_level = 100
 too_strong_text_key = "This lock will only yield to its own key."
 unlock_sound = ExtResource("18_57x2m")
@@ -282,10 +282,10 @@ pull_text_key = "You pull at it. It holds firm."
 talk_to_text_key = "The lock stays silent. Better that way."
 
 [node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/CorridorDoorLock" index="0" unique_id=1098636323]
-polygon = PackedVector2Array(-10, 14, 9, 14, 9, -11, 0, -14, -10, -10)
+polygon = PackedVector2Array(-10, 14, 9, 14, 9, -8, 0, -13, -10, -8)
 
 [node name="SideDoor" parent="ViewBeyondBars/InteractiveObjects" unique_id=320316084 node_paths=PackedStringArray("destination_view") instance=ExtResource("1_qcjp4")]
-position = Vector2(558, 190)
+position = Vector2(549, 180)
 object_name = "side door"
 is_navigable = true
 destination_view = NodePath("../../../ViewThroughSideDoor")
@@ -300,10 +300,10 @@ pull_text_key = "You pull. The bars do not give an inch."
 talk_to_text_key = "You call through the bars. No answer. Only a smell you would rather not recognise."
 
 [node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/SideDoor" index="0" unique_id=1098636323]
-polygon = PackedVector2Array(-12, 24, 68, 71, 68, -241, 57, -259, 41, -269, 24, -269, 7, -259, -4, -243, -12, -216)
+polygon = PackedVector2Array(-12, 24, 67, 69, 66, -225, 58, -242, 44, -253, 25, -256, 6, -247, -5, -232, -12, -214)
 
 [node name="SideDoorLock" parent="ViewBeyondBars/InteractiveObjects" unique_id=794114621 instance=ExtResource("3_lock")]
-position = Vector2(614, 115)
+position = Vector2(602, 108)
 lock_level = 100
 too_strong_text_key = "Whatever is behind this door was meant to stay there."
 object_name = "lock"
@@ -321,7 +321,7 @@ talk_to_text_key = "The lock stays silent. Better that way."
 polygon = PackedVector2Array(-12, 23, 10, 27, 10, -23, -12, -25)
 
 [node name="Skull" parent="ViewBeyondBars/InteractiveObjects" unique_id=788596851 node_paths=PackedStringArray("note_corner") instance=ExtResource("1_qcjp4")]
-position = Vector2(171, 68)
+position = Vector2(181, 62)
 script = ExtResource("20_jwx37")
 hidden_item = ExtResource("21_7utcl")
 note_corner = NodePath("NoteCorner")
@@ -338,10 +338,10 @@ pull_text_key = "It is wedged among the other bones."
 talk_to_text_key = "You ask who it was. For a moment, you think you hear an answer."
 
 [node name="CollisionPolygon2D" parent="ViewBeyondBars/InteractiveObjects/Skull" index="0" unique_id=1098636323]
-polygon = PackedVector2Array(11, -6, 4, -13, -5, -13, -9, -7, -9, 1, -17, 2, -17, 12, 15, 7, 15, 3, 11, 1)
+polygon = PackedVector2Array(11, -6, 6, -12, -5, -12, -9, -7, -9, 0, -17, 0, -17, 13, 15, 8, 15, 3, 11, 1)
 
 [node name="NoteCorner" type="Sprite2D" parent="ViewBeyondBars/InteractiveObjects/Skull" unique_id=756567613]
-position = Vector2(-7, -4)
+position = Vector2(-8, -3)
 texture = ExtResource("22_7utcl")
 centered = false
 
