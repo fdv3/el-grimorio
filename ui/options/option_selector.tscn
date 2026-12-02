@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://ebqf5k01ihtx"]
+
+[ext_resource type="Script" uid="uid://dg0bowgcgy4tn" path="res://ui/options/option_selector.gd" id="1_yn44q"]
+[ext_resource type="Texture2D" uid="uid://f21yrhi0fy3y" path="res://assets/images/ui/carousel_arrow_large_left.png" id="2_yn44q"]
+[ext_resource type="Texture2D" uid="uid://ndj6ag2ef47e" path="res://assets/images/ui/carousel_arrow_large_right.png" id="3_k2w1l"]
+
+[node name="OptionSelector" type="HBoxContainer" unique_id=1116462769]
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+theme_override_constants/separation = 4
+script = ExtResource("1_yn44q")
+
+[node name="PreviousButton" type="Button" parent="." unique_id=211168098]
+layout_mode = 2
+theme_type_variation = &"CarouselArrow"
+icon = ExtResource("2_yn44q")
+
+[node name="Value" type="Label" parent="." unique_id=1441476915]
+custom_minimum_size = Vector2(102, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9098039, 0.84705883, 0.65882355, 1)
+horizontal_alignment = 1
+
+[node name="NextButton" type="Button" parent="." unique_id=1862874300]
+layout_mode = 2
+theme_type_variation = &"CarouselArrow"
+icon = ExtResource("3_k2w1l")

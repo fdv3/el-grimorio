@@ -177,6 +177,20 @@ msgid "Quit"
 msgstr "Salir"
 
 
+# =======
+# OPTIONS
+# =======
+
+msgid "Display"
+msgstr "Pantalla"
+
+msgid "Fullscreen"
+msgstr "Pantalla completa"
+
+msgid "Window"
+msgstr "Ventana"
+
+
 # ======
 # SPELLS
 # ======

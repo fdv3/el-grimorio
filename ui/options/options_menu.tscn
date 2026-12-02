@@ -1,7 +1,33 @@
 [gd_scene format=3 uid="uid://cevvqg2ffuqg6"]
 
+[ext_resource type="Script" uid="uid://kdbyh11nvqhv" path="res://ui/options/options_menu.gd" id="1_gacm8"]
+[ext_resource type="PackedScene" uid="uid://ebqf5k01ihtx" path="res://ui/options/option_selector.tscn" id="1_o42co"]
+
 [node name="OptionsMenu" type="PanelContainer" unique_id=1567847656]
-custom_minimum_size = Vector2(126, 100)
-offset_right = 40.0
-offset_bottom = 40.0
+anchors_preset = -1
 theme_type_variation = &"PanelFrame"
+script = ExtResource("1_gacm8")
+
+[node name="Margin" type="MarginContainer" parent="." unique_id=1632103692]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 8
+
+[node name="Rows" type="GridContainer" parent="Margin" unique_id=1368489732]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 4
+columns = 2
+
+[node name="DisplayLabel" type="Label" parent="Margin/Rows" unique_id=1135656213]
+layout_mode = 2
+text = "Display"
+
+[node name="DisplaySelector" parent="Margin/Rows" unique_id=1116462769 instance=ExtResource("1_o42co")]
+unique_name_in_owner = true
+layout_mode = 2
+options = PackedStringArray("Fullscreen", "Window")

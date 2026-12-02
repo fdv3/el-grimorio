@@ -12,7 +12,7 @@ func _ready() -> void:
     _apply_fullscreen(true)
 
 func is_fullscreen() -> bool:
-  return _config.get_value("display", "fullscreen", false)
+  return _config.get_value("display", "fullscreen", true)
 
 func set_fullscreen(value: bool) -> void:
   _config.set_value("display", "fullscreen", value)
@@ -20,4 +20,4 @@ func set_fullscreen(value: bool) -> void:
   _apply_fullscreen(value)
 
 func _apply_fullscreen(value: bool) -> void:
-  DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN if value else DisplayServer.WINDOW_MODE_MAXIMIZED)
+  DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_EXCLUSIVE_FULLSCREEN if value else DisplayServer.WINDOW_MODE_MAXIMIZED)
