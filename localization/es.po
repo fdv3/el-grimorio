@@ -193,6 +193,9 @@ msgstr "Ventana"
 msgid "Language"
 msgstr "Idioma"
 
+msgid "Main menu"
+msgstr "Menú principal"
+
 
 # ======
 # SPELLS

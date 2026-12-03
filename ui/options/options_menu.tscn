@@ -16,27 +16,40 @@ theme_override_constants/margin_top = 8
 theme_override_constants/margin_right = 12
 theme_override_constants/margin_bottom = 8
 
-[node name="Rows" type="GridContainer" parent="Margin" unique_id=1368489732]
+[node name="Content" type="VBoxContainer" parent="Margin" unique_id=1355887856]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 6
+
+[node name="Rows" type="GridContainer" parent="Margin/Content" unique_id=1368489732]
 layout_mode = 2
 mouse_filter = 2
 theme_override_constants/h_separation = 6
 theme_override_constants/v_separation = 4
 columns = 2
 
-[node name="DisplayLabel" type="Label" parent="Margin/Rows" unique_id=1135656213]
+[node name="DisplayLabel" type="Label" parent="Margin/Content/Rows" unique_id=1135656213]
 layout_mode = 2
 text = "Display"
 
-[node name="DisplaySelector" parent="Margin/Rows" unique_id=1116462769 instance=ExtResource("1_o42co")]
+[node name="DisplaySelector" parent="Margin/Content/Rows" unique_id=1116462769 instance=ExtResource("1_o42co")]
 unique_name_in_owner = true
 layout_mode = 2
 options = PackedStringArray("Fullscreen", "Window")
 
-[node name="LanguageLabel" type="Label" parent="Margin/Rows" unique_id=380686821]
+[node name="LanguageLabel" type="Label" parent="Margin/Content/Rows" unique_id=380686821]
 layout_mode = 2
 text = "Language"
 
-[node name="LanguageSelector" parent="Margin/Rows" unique_id=373429032 instance=ExtResource("1_o42co")]
+[node name="LanguageSelector" parent="Margin/Content/Rows" unique_id=373429032 instance=ExtResource("1_o42co")]
 unique_name_in_owner = true
 layout_mode = 2
 options = PackedStringArray("English", "Español")
+
+[node name="MainMenuButton" type="Button" parent="Margin/Content" unique_id=1864104620]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+theme_type_variation = &"ActionButton"
+text = "Main menu"

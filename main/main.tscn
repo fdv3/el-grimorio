@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bwu7nhvokykaf" path="res://main/main.gd" id="1_hyk8p"]
 [ext_resource type="Texture2D" uid="uid://xf65me5iyu08" path="res://assets/images/ui/bar_wall.png" id="2_0i4oc"]
+[ext_resource type="PackedScene" uid="uid://cevvqg2ffuqg6" path="res://ui/options/options_menu.tscn" id="2_na0o7"]
 [ext_resource type="PackedScene" uid="uid://dc5mr1ypo4w4s" path="res://ui/action_bar/action_bar.tscn" id="3_6q06x"]
 [ext_resource type="PackedScene" uid="uid://dtwprqshnamxt" path="res://ui/overlay/overlay.tscn" id="3_bsumw"]
 [ext_resource type="Script" uid="uid://c57b7ld1sqe67" path="res://interaction/interaction_manager.gd" id="3_k2fmo"]
@@ -12,9 +13,16 @@
 [ext_resource type="Resource" uid="uid://b6i6yq1lao7ii" path="res://items/spells/open_locks_1.tres" id="6_0i4oc"]
 [ext_resource type="PackedScene" uid="uid://myiv6qxmfocg" path="res://locations/corridor/corridor.tscn" id="6_fwcvl"]
 [ext_resource type="Script" uid="uid://rq006inhpet2" path="res://actions/action_manager.gd" id="7_4dugh"]
+[ext_resource type="Script" uid="uid://c3o2vp8fgats8" path="res://ui/pause_menu/pause_menu.gd" id="14_73k8k"]
 
 [node name="Main" type="Node2D" unique_id=1552971160]
 script = ExtResource("1_hyk8p")
+
+[node name="PauseMenu" type="Node" parent="." unique_id=1495897047 node_paths=PackedStringArray("overlay")]
+process_mode = 3
+script = ExtResource("14_73k8k")
+page = ExtResource("2_na0o7")
+overlay = NodePath("../UI/PauseOverlay")
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=467720687]
 
@@ -60,6 +68,15 @@ mouse_filter = 2
 [node name="ActionBar" parent="UI/Frame" unique_id=438013448 instance=ExtResource("3_6q06x")]
 unique_name_in_owner = true
 layout_mode = 1
+
+[node name="PauseOverlay" parent="UI" unique_id=1234080576 instance=ExtResource("3_bsumw")]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_bottom = 1.0
+offset_bottom = 0.0
+grow_horizontal = 2
+grow_vertical = 2
+center_on_screen = true
 
 [node name="Locations" type="Node" parent="." unique_id=728337912]
 

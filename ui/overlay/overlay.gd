@@ -21,10 +21,12 @@ func _ready() -> void:
   if center_on_screen:
     _content.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 
-func open(page_scene: PackedScene) -> void:
+func open(page_scene: PackedScene) -> Control:
   _clear_content()
-  _content.add_child(page_scene.instantiate())
+  var page: Control = page_scene.instantiate()
+  _content.add_child(page)
   show()
+  return page
 
 func close() -> void:
   _clear_content()
