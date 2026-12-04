@@ -103,4 +103,5 @@ script = ExtResource("7_4dugh")
 metadata/_custom_type_script = "uid://rq006inhpet2"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=160282107]
+process_mode = 3
 position = Vector2(320, 180)
