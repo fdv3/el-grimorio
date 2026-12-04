@@ -13,6 +13,7 @@
 [ext_resource type="Resource" uid="uid://b6i6yq1lao7ii" path="res://items/spells/open_locks_1.tres" id="6_0i4oc"]
 [ext_resource type="PackedScene" uid="uid://myiv6qxmfocg" path="res://locations/corridor/corridor.tscn" id="6_fwcvl"]
 [ext_resource type="Script" uid="uid://rq006inhpet2" path="res://actions/action_manager.gd" id="7_4dugh"]
+[ext_resource type="Script" uid="uid://cfkp8fj3bxi74" path="res://ui/fade_in/fade_in.gd" id="7_5xyti"]
 [ext_resource type="Script" uid="uid://c3o2vp8fgats8" path="res://ui/pause_menu/pause_menu.gd" id="14_73k8k"]
 
 [node name="Main" type="Node2D" unique_id=1552971160]
@@ -68,6 +69,15 @@ mouse_filter = 2
 [node name="ActionBar" parent="UI/Frame" unique_id=438013448 instance=ExtResource("3_6q06x")]
 unique_name_in_owner = true
 layout_mode = 1
+
+[node name="FadeIn" type="ColorRect" parent="UI" unique_id=316460577]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+script = ExtResource("7_5xyti")
 
 [node name="PauseOverlay" parent="UI" unique_id=1234080576 instance=ExtResource("3_bsumw")]
 unique_name_in_owner = true
