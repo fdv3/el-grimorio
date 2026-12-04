@@ -267,7 +267,10 @@ text = "Quit"
 [node name="Music" type="AudioStreamPlayer" parent="." unique_id=50165157]
 stream = ExtResource("10_4e78x")
 volume_db = -15.0
-autoplay = true
+
+[node name="MusicDelay" type="Timer" parent="Music" unique_id=787467672]
+one_shot = true
+autostart = true
 
 [node name="Overlay" parent="." unique_id=71579698 instance=ExtResource("11_s4pem")]
 unique_name_in_owner = true

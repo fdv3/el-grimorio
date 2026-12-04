@@ -10,11 +10,14 @@ extends Control
 @onready var quit_button: Button = %QuitButton
 @onready var options_button: Button = %OptionsButton
 @onready var overlay: Overlay = %Overlay
+@onready var music: AudioStreamPlayer = $Music
+@onready var music_delay: Timer = $Music/MusicDelay
 
 func _ready() -> void:
   play_button.pressed.connect(_on_play_button_pressed)
   quit_button.pressed.connect(_on_quit_button_pressed)
   options_button.pressed.connect(_on_options_button_pressed)
+  music_delay.timeout.connect(music.play)
 
 func _on_play_button_pressed() -> void:
   get_tree().change_scene_to_packed(game_scene)
