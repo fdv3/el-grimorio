@@ -8,11 +8,12 @@ extends Control
 ## Seconds the wake-up message stays fully visible.
 @export var message_hold_time := 4.0
 
-@onready var video: VideoStreamPlayer = $Video
+@onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var wake_label: Label = $WakeLabel
 
 func _ready() -> void:
-  video.finished.connect(_show_wake_message)
+  # unbind(1) drops the animation name, which is passed by animation_finished and _show_wake_message() does not expect.
+  animation_player.animation_finished.connect(_show_wake_message.unbind(1))
 
 func _show_wake_message() -> void:
   var tween := create_tween()
