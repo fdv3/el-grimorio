@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://okoyuq0dggqm" path="res://interaction/door.tscn" id="7_door"]
 [ext_resource type="AudioStream" uid="uid://cbj7k8hieqfcd" path="res://interaction/corridor_door_creak.wav" id="8_1nk8s"]
 [ext_resource type="Texture2D" uid="uid://p2pp2nim55tg" path="res://locations/corridor/west_door_open.png" id="8_7c4fm"]
+[ext_resource type="Texture2D" uid="uid://cp0vwbiqa4vmy" path="res://locations/corridor/east_door_open.png" id="10_ixvri"]
 
 [node name="Corridor" type="Node2D" unique_id=1035278610 node_paths=PackedStringArray("default_view")]
 script = ExtResource("1_vcdwy")
@@ -83,12 +84,27 @@ position = Vector2(-9, -33)
 texture = ExtResource("8_7c4fm")
 centered = false
 
-[node name="EastDoor" parent="ViewCorridor/InteractiveObjects" unique_id=1369379965 instance=ExtResource("4_126qg")]
+[node name="EastDoor" parent="ViewCorridor/InteractiveObjects" unique_id=1369379965 node_paths=PackedStringArray("open_image") instance=ExtResource("7_door")]
 position = Vector2(373, 41)
+open_image = NodePath("Open")
+hinge_sound = ExtResource("8_1nk8s")
 object_name = "east door"
+examine_text_key = "A heavy wooden door bound with iron. The air around it feels colder."
+use_text_key = "Doors are for opening and going through."
+take_text_key = "A door is not something you carry around."
+give_text_key = "There is nobody at the door to give anything to."
+push_text_key = "It is already open as far as it goes."
+pull_text_key = "It opens inwards. Pulling will not help."
+talk_to_text_key = "You call out. A cold draught carries your voice away."
 
 [node name="CollisionPolygon2D" parent="ViewCorridor/InteractiveObjects/EastDoor" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-8, 26, 7, 34, 7, -27, 5, -33, 2, -35, -1, -35, -4, -33, -6, -30, -8, -25)
+
+[node name="Open" type="Sprite2D" parent="ViewCorridor/InteractiveObjects/EastDoor" unique_id=278271781]
+visible = false
+position = Vector2(-6, -34)
+texture = ExtResource("10_ixvri")
+centered = false
 
 [editable path="ViewCorridor/InteractiveObjects/Torch"]
 [editable path="ViewCorridor/InteractiveObjects/SinisterFigure"]
