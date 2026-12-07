@@ -898,3 +898,23 @@ msgstr "¿Tirar de los tentáculos? No, gracias."
 
 msgid "You murmur something. The silence that follows feels heavier."
 msgstr "Murmuras algo. El silencio que sigue se vuelve más pesado."
+
+
+# =========
+# WEST DOOR
+# =========
+
+msgid "A heavy wooden door bound with iron. The air around it feels warmer."
+msgstr "Una pesada puerta de madera con herrajes. El aire a su alrededor parece más cálido."
+
+msgid "A door is not something you carry around."
+msgstr "Una puerta no es algo que se lleve encima."
+
+msgid "It is already open as far as it goes."
+msgstr "Ya está abierta del todo."
+
+msgid "It opens inwards. Pulling will not help."
+msgstr "Se abre hacia dentro. Tirar no sirve de nada."
+
+msgid "You call out. Something in the silence seems to hold its breath."
+msgstr "Llamas en voz alta. Algo en el silencio parece contener el aliento."
