@@ -45,6 +45,15 @@ centered = false
 [node name="SinisterFigure" parent="ViewCorridor/InteractiveObjects" unique_id=457113213 instance=ExtResource("4_126qg")]
 position = Vector2(320, 33)
 object_name = "sinister figure"
+examine_text_key = "A menacing face carved in stone, tentacles around its mouth. You have seen it in a manuscript somewhere."
+use_text_key = "You would rather not find out what it is for."
+take_text_key = "It is carved into the wall. And you do not want such a creature with you."
+open_text_key = "It does not look like it opens."
+close_text_key = "Nothing to close."
+give_text_key = "You have nothing it would want. You hope."
+push_text_key = "Touch it? No, thank you."
+pull_text_key = "Pull at the tentacles? No, thank you."
+talk_to_text_key = "You murmur something. The silence that follows feels heavier."
 
 [node name="CollisionPolygon2D" parent="ViewCorridor/InteractiveObjects/SinisterFigure" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(9, -11, 5, -17, 0, -19, -5, -17, -8, -11, -19, -7, -21, 9, -16, 15, 0, 18, 14, 16, 22, 10, 20, -7)

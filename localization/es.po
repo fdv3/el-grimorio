@@ -866,3 +866,35 @@ msgstr "Aprietas la cabeza carbonizada. Los dedos se te quedan negros de hollín
 
 msgid "You whisper to the torch. It stays dark and silent."
 msgstr "Le susurras a la antorcha. Sigue oscura y en silencio."
+
+
+# ===============
+# SINISTER FIGURE
+# ===============
+
+msgid "A menacing face carved in stone, tentacles around its mouth. You have seen it in a manuscript somewhere."
+msgstr "Un rostro amenazador tallado en piedra, con tentáculos en la boca. Te suena de algún manuscrito."
+
+msgid "You would rather not find out what it is for."
+msgstr "Prefieres no averiguar para qué sirve."
+
+msgid "It is carved into the wall. And you do not want such a creature with you."
+msgstr "Está tallada en el muro. Y no quieres semejante ser contigo."
+
+msgid "It does not look like it opens."
+msgstr "No parece que se abra."
+
+msgid "Nothing to close."
+msgstr "No hay nada que cerrar."
+
+msgid "You have nothing it would want. You hope."
+msgstr "No tienes nada que pueda querer. O eso esperas."
+
+msgid "Touch it? No, thank you."
+msgstr "¿Tocarla? No, gracias."
+
+msgid "Pull at the tentacles? No, thank you."
+msgstr "¿Tirar de los tentáculos? No, gracias."
+
+msgid "You murmur something. The silence that follows feels heavier."
+msgstr "Murmuras algo. El silencio que sigue se vuelve más pesado."
