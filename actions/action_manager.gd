@@ -108,12 +108,7 @@ func execute_action(object: InteractiveObject) -> void:
       else:
         message = object.use()
     GameConstants.ACTION_TAKE:
-      message = object.take()
-      var item: InventoryItem = object.pick_up()
-      if item != null:
-        _player_character.inventory.add_item(item)
-        if object.take_humanity_change != 0:
-          message += " " + _change_humanity(object.take_humanity_change)
+      message = _take(object)
     GameConstants.ACTION_OPEN:
       message = object.open()
     GameConstants.ACTION_CLOSE:
@@ -123,7 +118,7 @@ func execute_action(object: InteractiveObject) -> void:
     GameConstants.ACTION_PUSH:
       message = object.push()
     GameConstants.ACTION_PULL:
-      message = object.pull()
+      message = _take(object) if object.pull_takes else object.pull()
     GameConstants.ACTION_TALK_TO:
       message = object.talk_to()
     GameConstants.ACTION_GO_TO:
@@ -140,6 +135,15 @@ func execute_action(object: InteractiveObject) -> void:
           navigation_requested.emit(object.destination_view)
         return
   show_result(message)
+
+func _take(object: InteractiveObject) -> String:
+  var message: String = object.take()
+  var item: InventoryItem = object.pick_up()
+  if item != null:
+    _player_character.inventory.add_item(item)
+    if object.take_humanity_change != 0:
+      message += " " + _change_humanity(object.take_humanity_change)
+  return message
 
 func execute_action_on_item(item: Item) -> void:
   if item == null:

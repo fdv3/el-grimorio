@@ -838,8 +838,31 @@ msgstr "puerta oeste"
 msgid "east door"
 msgstr "puerta este"
 
+
+# =====
+# TORCH
+# =====
+
 msgid "An extinguished torch. Its head is charred, and it smells like old tar."
 msgstr "Una antorcha apagada. Tiene la cabeza carbonizada y huele a brea vieja."
 
 msgid "You take the torch from its holder. It is cold, but it could still burn."
 msgstr "Coges la antorcha del soporte. Está fría, pero aún podría arder."
+
+msgid "You would have to take it from its holder first."
+msgstr "Tendrías que cogerla del soporte primero."
+
+msgid "It is a torch. There is nothing to open."
+msgstr "Es una antorcha. No hay nada que abrir."
+
+msgid "There is nothing on a torch to close."
+msgstr "Una antorcha no tiene nada que cerrar."
+
+msgid "You tug at the rags wrapped around the shaft. They hold firm."
+msgstr "Tiras de los trapos que envuelven el mango. Aguantan firmes."
+
+msgid "You press the charred head. Your fingers come away black with soot."
+msgstr "Aprietas la cabeza carbonizada. Los dedos se te quedan negros de hollín."
+
+msgid "You whisper to the torch. It stays dark and silent."
+msgstr "Le susurras a la antorcha. Sigue oscura y en silencio."

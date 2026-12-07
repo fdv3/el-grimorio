@@ -19,6 +19,8 @@ signal object_left_clicked(object: InteractiveObject)
 @export var destination_location: String = ""
 ## Humanity changed when Take gives the player an item: positive recovers it, negative takes it.
 @export var take_humanity_change: int = 0
+## If true, Pull takes the object.
+@export var pull_takes: bool = false
 ## Essence that Absorb Essence takes from this object; 0 once absorbed.
 ## Only scene objects have essence: an object that can be taken must keep 0.
 @export var essence: int = 0

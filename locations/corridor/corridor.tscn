@@ -30,6 +30,8 @@ centered = false
 [node name="Torch" parent="ViewCorridor/InteractiveObjects" unique_id=653375417 instance=ExtResource("4_126qg")]
 position = Vector2(490, 58)
 inventory_item = ExtResource("5_eul4j")
+pull_takes = true
+use_text_key = "You would have to take it from its holder first."
 take_text_key = "You take the torch from its holder. It is cold, but it could still burn."
 
 [node name="CollisionPolygon2D" parent="ViewCorridor/InteractiveObjects/Torch" index="0" unique_id=1098636323]
