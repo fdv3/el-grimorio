@@ -826,8 +826,8 @@ msgstr "Lees los símbolos en voz baja. Te detienes antes del último."
 msgid "You step out into the corridor. You feel slightly relieved."
 msgstr "Sales al pasillo. Te sientes ligeramente aliviado."
 
-msgid "torch"
-msgstr "antorcha"
+msgid "unlit torch"
+msgstr "antorcha apagada"
 
 msgid "sinister figure"
 msgstr "figura siniestra"
@@ -843,7 +843,7 @@ msgstr "puerta este"
 # TORCH
 # =====
 
-msgid "An extinguished torch. Its head is charred, and it smells like old tar."
+msgid "An unlit torch. Its head is charred, and it smells like old tar."
 msgstr "Una antorcha apagada. Tiene la cabeza carbonizada y huele a brea vieja."
 
 msgid "You take the torch from its holder. It is cold, but it could still burn."

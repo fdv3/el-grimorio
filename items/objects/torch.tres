@@ -5,10 +5,10 @@
 
 [resource]
 script = ExtResource("1_rws1n")
-id = "torch"
-item_name = "torch"
+id = "unlit_torch"
+item_name = "unlit torch"
 icon = ExtResource("1_5rbye")
-description = "An extinguished torch. Its head is charred, and it smells like old tar."
+description = "An unlit torch. Its head is charred, and it smells like old tar."
 open_text_key = "It is a torch. There is nothing to open."
 close_text_key = "There is nothing on a torch to close."
 give_text_key = "There is nobody to give it to."
