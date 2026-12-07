@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="InventoryItem" format=3 uid="uid://c2o4q8v64a1f6"]
+
+[ext_resource type="Texture2D" uid="uid://cmher6em0tba0" path="res://items/objects/torch.png" id="1_5rbye"]
+[ext_resource type="Script" uid="uid://d25xcfmob34q" path="res://items/inventory_item.gd" id="1_rws1n"]
+
+[resource]
+script = ExtResource("1_rws1n")
+id = "torch"
+item_name = "torch"
+icon = ExtResource("1_5rbye")
+description = "An extinguished torch. Its head is charred, and it smells like old tar."
+metadata/_custom_type_script = "uid://d25xcfmob34q"
