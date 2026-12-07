@@ -14,6 +14,7 @@
 [ext_resource type="PackedScene" uid="uid://myiv6qxmfocg" path="res://locations/corridor/corridor.tscn" id="6_fwcvl"]
 [ext_resource type="Script" uid="uid://rq006inhpet2" path="res://actions/action_manager.gd" id="7_4dugh"]
 [ext_resource type="Script" uid="uid://cfkp8fj3bxi74" path="res://ui/fade_in/fade_in.gd" id="7_5xyti"]
+[ext_resource type="PackedScene" uid="uid://0o4k35ql05mn" path="res://locations/east_cave/east_cave.tscn" id="10_n3o0a"]
 [ext_resource type="Script" uid="uid://c3o2vp8fgats8" path="res://ui/pause_menu/pause_menu.gd" id="14_73k8k"]
 
 [node name="Main" type="Node2D" unique_id=1552971160]
@@ -93,6 +94,8 @@ center_on_screen = true
 [node name="PrisonCell" parent="Locations" unique_id=63731835 instance=ExtResource("3_l3cfh")]
 
 [node name="Corridor" parent="Locations" unique_id=1035278610 instance=ExtResource("6_fwcvl")]
+
+[node name="EastCave" parent="Locations" unique_id=1120270192 instance=ExtResource("10_n3o0a")]
 
 [node name="PlayerCharacter" type="Node" parent="." unique_id=2098959476]
 script = ExtResource("4_ow5a4")
