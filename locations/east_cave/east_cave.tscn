@@ -38,4 +38,21 @@ position = Vector2(-7, -5)
 texture = ExtResource("6_xhhny")
 centered = false
 
+[node name="GapInTheBars" parent="ViewEastCave/InteractiveObjects" unique_id=454267573 instance=ExtResource("4_hqgsv")]
+position = Vector2(323, 152)
+object_name = "gap in the bars"
+examine_text_key = "The bars have been bent apart. It unsettles you to think who, or what, might have got out... or in."
+use_text_key = "Beyond it lies a beach under a storm. You could go through, if you dare."
+take_text_key = "You cannot take a hole with you."
+open_text_key = "It could hardly be more open."
+close_text_key = "You could never bend those bars back. Better not meet whatever did."
+give_text_key = "There is nobody there. Only the wind."
+push_text_key = "You push the bent bars. They do not move an inch."
+pull_text_key = "Whatever bent them was far stronger than you."
+talk_to_text_key = "You shout into the storm. The wind tears the words from your mouth."
+
+[node name="CollisionPolygon2D" parent="ViewEastCave/InteractiveObjects/GapInTheBars" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(-66, 63, 73, 63, 73, -74, -66, -74)
+
 [editable path="ViewEastCave/InteractiveObjects/Matchbox"]
+[editable path="ViewEastCave/InteractiveObjects/GapInTheBars"]

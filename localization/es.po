@@ -974,13 +974,20 @@ msgid "You will not walk blindly into that darkness."
 msgstr "No vas a meterte a ciegas en esa oscuridad."
 
 
+# ==========================
 # EAST CAVE - VIEW EAST CAVE
+# ==========================
 
 msgid "box of matches"
 msgstr "caja de cerillas"
 
+msgid "gap in the bars"
+msgstr "hueco en la reja"
 
+
+# ==============
 # BOX OF MATCHES
+# ==============
 
 msgid "A small box of matches. Somehow, the ones inside are still dry."
 msgstr "Una cajita de cerillas. Por algún motivo, las de dentro siguen secas."
@@ -1005,3 +1012,35 @@ msgstr "Coges la caja. Quien la perdió aquí nunca volvió a buscarla."
 
 msgid "You would have to pick the box up first."
 msgstr "Tendrías que coger la caja primero."
+
+
+# ===============
+# GAP IN THE BARS
+# ===============
+
+msgid "The bars have been bent apart. It unsettles you to think who, or what, might have got out... or in."
+msgstr "Han separado los barrotes. Te inquieta pensar quién o qué ha podido salir... o entrar."
+
+msgid "Beyond it lies a beach under a storm. You could go through, if you dare."
+msgstr "Al otro lado hay una playa bajo la tormenta. Podrías pasar, si te atreves."
+
+msgid "You cannot take a hole with you."
+msgstr "No puedes llevarte un hueco."
+
+msgid "It could hardly be more open."
+msgstr "Más abierto no puede estar."
+
+msgid "You could never bend those bars back. Better not meet whatever did."
+msgstr "Nunca podrías enderezar esos barrotes. Mejor no cruzarte con lo que los dobló."
+
+msgid "There is nobody there. Only the wind."
+msgstr "No hay nadie ahí. Solo el viento."
+
+msgid "You push the bent bars. They do not move an inch."
+msgstr "Empujas los barrotes doblados. No se mueven ni un milímetro."
+
+msgid "Whatever bent them was far stronger than you."
+msgstr "Lo que los dobló era mucho más fuerte que tú."
+
+msgid "You shout into the storm. The wind tears the words from your mouth."
+msgstr "Gritas hacia la tormenta. El viento te arranca las palabras de la boca."
