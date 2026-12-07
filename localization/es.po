@@ -819,9 +819,9 @@ msgid "You read the symbols under your breath. You stop before the last one."
 msgstr "Lees los símbolos en voz baja. Te detienes antes del último."
 
 
-# ========
-# CORRIDOR
-# ========
+# ========================
+# CORRIDOR - VIEW CORRIDOR
+# ========================
 
 msgid "You step out into the corridor. You feel slightly relieved."
 msgstr "Sales al pasillo. Te sientes ligeramente aliviado."
@@ -929,3 +929,46 @@ msgstr "Una pesada puerta de madera con herrajes. El aire a su alrededor parece 
 
 msgid "You call out. A cold draught carries your voice away."
 msgstr "Llamas en voz alta. Una corriente fría se lleva tu voz."
+
+
+# ========================
+# CORRIDOR - VIEW DARKNESS
+# ========================
+
+msgid "darkness"
+msgstr "oscuridad"
+
+
+# ========
+# DARKNESS
+# ========
+
+msgid "A darkness so thick it seems solid. The light from the corridor stops dead at the threshold."
+msgstr "Una oscuridad tan densa que parece sólida. La luz del pasillo se detiene en seco en el umbral."
+
+msgid "There is nothing to use. Only darkness."
+msgstr "No hay nada que usar. Solo oscuridad."
+
+msgid "You reach out and your hand vanishes into the black. You pull it back at once."
+msgstr "Alargas la mano y desaparece en la negrura. La retiras enseguida."
+
+msgid "It is open. That is the problem."
+msgstr "Está abierta. Ese es el problema."
+
+msgid "You cannot close darkness."
+msgstr "La oscuridad no se puede cerrar."
+
+msgid "You are not offering anything to whatever lives in there."
+msgstr "No vas a ofrecer nada a lo que sea que vive ahí dentro."
+
+msgid "Your hand meets nothing."
+msgstr "Tu mano no encuentra nada."
+
+msgid "There is nothing to grab hold of."
+msgstr "No hay nada a lo que agarrarse."
+
+msgid "You ask who is there. The darkness answers with silence. A lurking silence."
+msgstr "Preguntas quién hay ahí. La oscuridad responde con silencio. Un silencio acechante."
+
+msgid "You will not walk blindly into that darkness."
+msgstr "No vas a meterte a ciegas en esa oscuridad."

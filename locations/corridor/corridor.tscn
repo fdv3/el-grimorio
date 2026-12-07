@@ -10,6 +10,7 @@
 [ext_resource type="AudioStream" uid="uid://cbj7k8hieqfcd" path="res://interaction/corridor_door_creak.wav" id="8_1nk8s"]
 [ext_resource type="Texture2D" uid="uid://p2pp2nim55tg" path="res://locations/corridor/west_door_open.png" id="8_7c4fm"]
 [ext_resource type="Texture2D" uid="uid://cp0vwbiqa4vmy" path="res://locations/corridor/east_door_open.png" id="10_ixvri"]
+[ext_resource type="Texture2D" uid="uid://dl8tm0nobtm11" path="res://locations/corridor/view_darkness.png" id="11_cceje"]
 
 [node name="Corridor" type="Node2D" unique_id=1035278610 node_paths=PackedStringArray("default_view")]
 script = ExtResource("1_vcdwy")
@@ -62,11 +63,13 @@ talk_to_text_key = "You murmur something. The silence that follows feels heavier
 [node name="CollisionPolygon2D" parent="ViewCorridor/InteractiveObjects/SinisterFigure" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(9, -11, 5, -17, 0, -19, -5, -17, -8, -11, -19, -7, -21, 9, -16, 15, 0, 18, 14, 16, 22, 10, 20, -7)
 
-[node name="WestDoor" parent="ViewCorridor/InteractiveObjects" unique_id=52007264 node_paths=PackedStringArray("open_image") instance=ExtResource("7_door")]
+[node name="WestDoor" parent="ViewCorridor/InteractiveObjects" unique_id=52007264 node_paths=PackedStringArray("open_image", "destination_view") instance=ExtResource("7_door")]
 position = Vector2(268, 40)
 open_image = NodePath("Open")
 hinge_sound = ExtResource("8_1nk8s")
 object_name = "west door"
+is_navigable = true
+destination_view = NodePath("../../../ViewDarkness")
 examine_text_key = "A heavy wooden door bound with iron. The air around it feels warmer."
 use_text_key = "Doors are for opening and going through."
 take_text_key = "A door is not something you carry around."
@@ -106,7 +109,38 @@ position = Vector2(-6, -34)
 texture = ExtResource("10_ixvri")
 centered = false
 
+[node name="ViewDarkness" type="Node2D" parent="." unique_id=1803401664]
+visible = false
+script = ExtResource("2_qpum8")
+
+[node name="Background" type="Node2D" parent="ViewDarkness" unique_id=350722108]
+
+[node name="Image" type="Sprite2D" parent="ViewDarkness/Background" unique_id=384972944]
+position = Vector2(-160, -114)
+texture = ExtResource("11_cceje")
+centered = false
+
+[node name="InteractiveObjects" type="Node2D" parent="ViewDarkness" unique_id=553926963]
+
+[node name="Darkness" parent="ViewDarkness/InteractiveObjects" unique_id=993152042 instance=ExtResource("4_126qg")]
+position = Vector2(320, 135)
+object_name = "darkness"
+examine_text_key = "A darkness so thick it seems solid. The light from the corridor stops dead at the threshold."
+use_text_key = "There is nothing to use. Only darkness."
+take_text_key = "You reach out and your hand vanishes into the black. You pull it back at once."
+open_text_key = "It is open. That is the problem."
+close_text_key = "You cannot close darkness."
+give_text_key = "You are not offering anything to whatever lives in there."
+push_text_key = "Your hand meets nothing."
+pull_text_key = "There is nothing to grab hold of."
+talk_to_text_key = "You ask who is there. The darkness answers with silence. A lurking silence."
+go_to_text_key = "You will not walk blindly into that darkness."
+
+[node name="CollisionPolygon2D" parent="ViewDarkness/InteractiveObjects/Darkness" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(-320, 135, 320, 135, 320, -135, -320, -135)
+
 [editable path="ViewCorridor/InteractiveObjects/Torch"]
 [editable path="ViewCorridor/InteractiveObjects/SinisterFigure"]
 [editable path="ViewCorridor/InteractiveObjects/WestDoor"]
 [editable path="ViewCorridor/InteractiveObjects/EastDoor"]
+[editable path="ViewDarkness/InteractiveObjects/Darkness"]
