@@ -38,3 +38,5 @@ const FACT_BOTTLE_RESTORES_ESSENCE: String = "bottle_restores_essence"
 const FACTS: Array[String] = [
   FACT_BOTTLE_RESTORES_ESSENCE
 ]
+## Group of the nodes that react to the player's corruption level. They have a corruption_level property, set when the player's humanity changes.
+const GROUP_CORRUPTION: String = "corruption"

@@ -29,6 +29,11 @@ func _ready() -> void:
   action_manager.location_requested.connect(navigation_manager.change_location)
   navigation_manager.view_entered.connect(action_manager.enter_view)
   overlay.closed.connect(action_manager.clear_open_page)
+  player_character.humanity_changed.connect(_on_humanity_changed)
+  _on_humanity_changed()
 
 func _on_go_back_requested() -> void:
   action_manager.show_result(navigation_manager.go_back())
+
+func _on_humanity_changed() -> void:
+  get_tree().set_group(GameConstants.GROUP_CORRUPTION, "corruption_level", player_character.get_corruption_level())
