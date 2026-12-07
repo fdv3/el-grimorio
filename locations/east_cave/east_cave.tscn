@@ -3,6 +3,9 @@
 [ext_resource type="Script" uid="uid://f4scqmpwykk2" path="res://locations/location.gd" id="1_167m1"]
 [ext_resource type="Script" uid="uid://cl31mt00bj10l" path="res://locations/view.gd" id="2_5x2xg"]
 [ext_resource type="Texture2D" uid="uid://cq4tibplvs56w" path="res://locations/east_cave/view_east_cave.png" id="3_5x2xg"]
+[ext_resource type="PackedScene" uid="uid://c70q51l1xs0rq" path="res://interaction/interactive_object.tscn" id="4_hqgsv"]
+[ext_resource type="Resource" uid="uid://cqwejid1pg4gk" path="res://items/objects/matchbox.tres" id="5_xhhny"]
+[ext_resource type="Texture2D" uid="uid://bodtuinegw2l6" path="res://locations/east_cave/matchbox.png" id="6_xhhny"]
 
 [node name="EastCave" type="Node2D" unique_id=1120270192 node_paths=PackedStringArray("default_view")]
 script = ExtResource("1_167m1")
@@ -20,3 +23,19 @@ texture = ExtResource("3_5x2xg")
 centered = false
 
 [node name="InteractiveObjects" type="Node2D" parent="ViewEastCave" unique_id=452702829]
+
+[node name="Matchbox" parent="ViewEastCave/InteractiveObjects" unique_id=653375417 instance=ExtResource("4_hqgsv")]
+position = Vector2(447, 255)
+inventory_item = ExtResource("5_xhhny")
+use_text_key = "You would have to pick the box up first."
+take_text_key = "You pick up the box. Whoever dropped it here never came back for it."
+
+[node name="CollisionPolygon2D" parent="ViewEastCave/InteractiveObjects/Matchbox" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(-1, 8, 11, 2, 3, -7, -10, -2)
+
+[node name="Image" type="Sprite2D" parent="ViewEastCave/InteractiveObjects/Matchbox" unique_id=167171913]
+position = Vector2(-7, -5)
+texture = ExtResource("6_xhhny")
+centered = false
+
+[editable path="ViewEastCave/InteractiveObjects/Matchbox"]

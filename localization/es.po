@@ -972,3 +972,36 @@ msgstr "Preguntas quién hay ahí. La oscuridad responde con silencio. Un silenc
 
 msgid "You will not walk blindly into that darkness."
 msgstr "No vas a meterte a ciegas en esa oscuridad."
+
+
+# EAST CAVE - VIEW EAST CAVE
+
+msgid "box of matches"
+msgstr "caja de cerillas"
+
+
+# BOX OF MATCHES
+
+msgid "A small box of matches. Somehow, the ones inside are still dry."
+msgstr "Una cajita de cerillas. Por algún motivo, las de dentro siguen secas."
+
+msgid "You slide it open just enough to look. The matches are dry."
+msgstr "La abres lo justo para mirar. Las cerillas están secas."
+
+msgid "It is closed. Better keep the matches dry."
+msgstr "Está cerrada. Mejor que las cerillas sigan secas."
+
+msgid "You squeeze it a little. The cardboard is soft with damp."
+msgstr "La aprietas un poco. El cartón está blando por la humedad."
+
+msgid "You shake the box. A few matches rattle inside."
+msgstr "Agitas la caja. Dentro suenan unas cuantas cerillas."
+
+msgid "Matches do not talk. They burn, which is better."
+msgstr "Las cerillas no hablan. Arden, que es mejor."
+
+msgid "You pick up the box. Whoever dropped it here never came back for it."
+msgstr "Coges la caja. Quien la perdió aquí nunca volvió a buscarla."
+
+msgid "You would have to pick the box up first."
+msgstr "Tendrías que coger la caja primero."

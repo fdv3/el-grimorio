@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="InventoryItem" format=3 uid="uid://cqwejid1pg4gk"]
+
+[ext_resource type="Texture2D" uid="uid://sk0jbxo1o026" path="res://items/objects/matchbox.png" id="1_g4xv8"]
+[ext_resource type="Script" uid="uid://d25xcfmob34q" path="res://items/inventory_item.gd" id="1_hskj7"]
+
+[resource]
+script = ExtResource("1_hskj7")
+id = "matchbox"
+item_name = "box of matches"
+icon = ExtResource("1_g4xv8")
+description = "A small box of matches. Somehow, the ones inside are still dry."
+open_text_key = "You slide it open just enough to look. The matches are dry."
+close_text_key = "It is closed. Better keep the matches dry."
+give_text_key = "There is nobody to give it to."
+push_text_key = "You squeeze it a little. The cardboard is soft with damp."
+pull_text_key = "You shake the box. A few matches rattle inside."
+talk_to_text_key = "Matches do not talk. They burn, which is better."
+metadata/_custom_type_script = "uid://d25xcfmob34q"
