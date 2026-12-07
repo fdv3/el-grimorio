@@ -978,6 +978,9 @@ msgstr "No vas a meterte a ciegas en esa oscuridad."
 # EAST CAVE - VIEW EAST CAVE
 # ==========================
 
+msgid "The floor is littered with gnawed bones. Some of them are... human!"
+msgstr "El suelo está sembrado de huesos roídos. Algunos son... ¡humanos!"
+
 msgid "box of matches"
 msgstr "caja de cerillas"
 
