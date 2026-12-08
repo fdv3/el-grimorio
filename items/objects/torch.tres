@@ -1,10 +1,15 @@
 [gd_resource type="Resource" script_class="InventoryItem" format=3 uid="uid://c2o4q8v64a1f6"]
 
 [ext_resource type="Texture2D" uid="uid://cmher6em0tba0" path="res://items/objects/torch.png" id="1_5rbye"]
+[ext_resource type="Resource" uid="uid://lvlcgpj7b4sf" path="res://items/objects/lit_torch.tres" id="1_242yq"]
 [ext_resource type="Script" uid="uid://d25xcfmob34q" path="res://items/inventory_item.gd" id="1_rws1n"]
+[ext_resource type="Resource" uid="uid://cqwejid1pg4gk" path="res://items/objects/matchbox.tres" id="2_vy41p"]
 
 [resource]
 script = ExtResource("1_rws1n")
+combines_with = ExtResource("2_vy41p")
+combination_result = ExtResource("1_242yq")
+combination_text_key = "You strike a match and set the torch's rags alight."
 id = "unlit_torch"
 item_name = "unlit torch"
 icon = ExtResource("1_5rbye")

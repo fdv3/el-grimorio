@@ -41,6 +41,15 @@ func remove_item(item_id: String) -> bool:
       return true
   return false
 
+## Puts [param new_item] in the slot of the item with [param item_id], so it keeps its place in the carousel.
+func replace_item(item_id: String, new_item: InventoryItem) -> bool:
+  for i in range(_items.size()):
+    if _items[i].id == item_id:
+      _items[i] = new_item
+      inventory_changed.emit()
+      return true
+  return false
+
 func get_items() -> Array[InventoryItem]:
   return _items.duplicate() # Returns a copy so callers cannot modify the internal list.
 

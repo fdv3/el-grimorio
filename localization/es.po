@@ -870,6 +870,9 @@ msgstr "Aprietas la cabeza carbonizada. Los dedos se te quedan negros de hollín
 msgid "You whisper to the torch. It stays dark and silent."
 msgstr "Le susurras a la antorcha. Sigue oscura y en silencio."
 
+msgid "You strike a match and set the torch's rags alight."
+msgstr "Rascas una cerilla y prendes los trapos de la antorcha."
+
 
 # =========
 # LIT TORCH

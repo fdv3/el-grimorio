@@ -156,7 +156,7 @@ func execute_action_on_item(item: Item) -> void:
   if _selected_item != null:
     if item == _selected_item:
       return
-    show_result(tr("Nothing happens."))
+    show_result(_combine_items(_selected_item, item))
     return
   match _selected_action:
     GameConstants.ACTION_USE, GameConstants.ACTION_OPEN when item is Grimoire:
@@ -193,6 +193,15 @@ func execute_action_on_item(item: Item) -> void:
       return
     _:
       show_result(item.get_response(_selected_action, "You cannot do that with this object."))
+
+## "Use X with Y" between two items of the action bar: if [param item_x] is the item that [param item_y]
+## combines with, [param item_y] is replaced in the inventory by its combination_result.
+func _combine_items(item_x: Item, item_y: Item) -> String:
+  var target := item_y as InventoryItem
+  if target == null or target.combines_with != item_x:
+    return tr("Nothing happens.")
+  _player_character.inventory.replace_item(target.id, target.combination_result)
+  return tr(target.combination_text_key)
 
 func _use_selected_item_on(object: InteractiveObject) -> String:
   # The selection can change while the effect plays, so keep the item used.
