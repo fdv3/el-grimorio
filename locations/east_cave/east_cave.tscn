@@ -9,6 +9,8 @@
 [ext_resource type="Texture2D" uid="uid://dsrf5rly2skab" path="res://locations/east_cave/sky.png" id="4_ru6e0"]
 [ext_resource type="Resource" uid="uid://cqwejid1pg4gk" path="res://items/objects/matchbox.tres" id="5_xhhny"]
 [ext_resource type="Texture2D" uid="uid://bodtuinegw2l6" path="res://locations/east_cave/matchbox.png" id="6_xhhny"]
+[ext_resource type="Script" uid="uid://bs3qr6nmuqna6" path="res://locations/east_cave/shore_waves.gd" id="7_r10j6"]
+[ext_resource type="AudioStream" uid="uid://cgoa23mpqgh6t" path="res://locations/east_cave/cave_wave.wav" id="8_oqlbt"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_lbh7v"]
 atlas = ExtResource("4_ru6e0")
@@ -1170,11 +1172,16 @@ sprite_frames = SubResource("SpriteFrames_efaw3")
 autoplay = "default"
 centered = false
 
-[node name="Waves" type="AnimatedSprite2D" parent="ViewEastCave/Background" unique_id=2025320585]
+[node name="Waves" type="AnimatedSprite2D" parent="ViewEastCave/Background" unique_id=2025320585 node_paths=PackedStringArray("sound")]
 position = Vector2(228, 146)
 sprite_frames = SubResource("SpriteFrames_s2e1h")
-autoplay = "default"
 centered = false
+script = ExtResource("7_r10j6")
+sound = NodePath("WaveSound")
+
+[node name="WaveSound" type="AudioStreamPlayer" parent="ViewEastCave/Background/Waves" unique_id=1594953824]
+stream = ExtResource("8_oqlbt")
+volume_db = -11.0
 
 [node name="InteractiveObjects" type="Node2D" parent="ViewEastCave" unique_id=452702829]
 
