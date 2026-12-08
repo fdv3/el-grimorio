@@ -838,6 +838,9 @@ msgstr "puerta oeste"
 msgid "east door"
 msgstr "puerta este"
 
+msgid "lit torch"
+msgstr "antorcha encendida"
+
 
 # =====
 # TORCH
@@ -866,6 +869,23 @@ msgstr "Aprietas la cabeza carbonizada. Los dedos se te quedan negros de hollín
 
 msgid "You whisper to the torch. It stays dark and silent."
 msgstr "Le susurras a la antorcha. Sigue oscura y en silencio."
+
+
+# =========
+# LIT TORCH
+# =========
+
+msgid "A burning torch. The tar hisses and spits, giving off a warm, flickering light."
+msgstr "Una antorcha encendida. La brea sisea y chisporrotea, y da una luz cálida y temblorosa."
+
+msgid "Touch the flames? Not a chance."
+msgstr "¿Tocar las llamas? Ni hablar."
+
+msgid "Better not tug at it. You would only scatter burning rags."
+msgstr "Mejor no tirar. Solo conseguirías esparcir trapos ardiendo."
+
+msgid "You whisper to the torch. The flames crackle back."
+msgstr "Le susurras a la antorcha. Las llamas te responden con un chasquido."
 
 
 # ===============
