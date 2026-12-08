@@ -126,6 +126,7 @@ func get_item_rejection(item: Item) -> String:
 ## By default, [param item] combines with the inventory_item: the object is taken and becomes its combination_result.
 func receive_item(_item: Item) -> String:
   pick_up()
+  play_sound(inventory_item.combination_sound)
   if combine_text_key.is_empty():
     return tr(inventory_item.combination_text_key)
   return tr(combine_text_key)

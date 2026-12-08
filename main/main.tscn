@@ -17,6 +17,7 @@
 [ext_resource type="PackedScene" uid="uid://0o4k35ql05mn" path="res://locations/east_cave/east_cave.tscn" id="10_n3o0a"]
 [ext_resource type="Script" uid="uid://c3o2vp8fgats8" path="res://ui/pause_menu/pause_menu.gd" id="14_73k8k"]
 [ext_resource type="Script" uid="uid://ta1w4d0fjhr3" path="res://locations/ambience_player.gd" id="17_s758e"]
+[ext_resource type="Script" uid="uid://cvcxod6pjluma" path="res://effects/sound_player.gd" id="18_4hmqs"]
 
 [node name="Main" type="Node2D" unique_id=1552971160]
 script = ExtResource("1_hyk8p")
@@ -123,3 +124,6 @@ position = Vector2(320, 180)
 [node name="AmbiencePlayer" type="AudioStreamPlayer" parent="." unique_id=1695760621]
 volume_db = -11.0
 script = ExtResource("17_s758e")
+
+[node name="SoundPlayer" type="AudioStreamPlayer" parent="." unique_id=1756907751]
+script = ExtResource("18_4hmqs")

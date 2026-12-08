@@ -11,6 +11,7 @@ signal page_requested(page_scene: PackedScene)
 signal page_close_requested
 signal grimoire_opened(spells: Array[Spell])
 signal grimoire_closed
+signal sound_requested(stream: AudioStream)
 
 var _selected_action: String = ""
 ## Item waiting for its target after "Use X with".
@@ -201,6 +202,7 @@ func _combine_items(item_x: Item, item_y: Item) -> String:
   if target == null or target.combines_with != item_x:
     return tr("Nothing happens.")
   _player_character.inventory.replace_item(target.id, target.combination_result)
+  sound_requested.emit(target.combination_sound)
   return tr(target.combination_text_key)
 
 func _use_selected_item_on(object: InteractiveObject) -> String:

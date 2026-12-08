@@ -8,6 +8,7 @@ extends Node2D
 @onready var player_character: PlayerCharacter = $PlayerCharacter
 @onready var overlay: Overlay = %Overlay
 @onready var ambience_player: AmbiencePlayer = $AmbiencePlayer
+@onready var sound_player: SoundPlayer = $SoundPlayer
 
 func _ready() -> void:
   action_bar.set_player_character(player_character)
@@ -27,6 +28,7 @@ func _ready() -> void:
   action_manager.grimoire_opened.connect(action_bar.show_grimoire)
   action_manager.grimoire_closed.connect(action_bar.hide_grimoire)
   action_manager.location_requested.connect(navigation_manager.change_location)
+  action_manager.sound_requested.connect(sound_player.play_sound)
   navigation_manager.view_entered.connect(action_manager.enter_view)
   navigation_manager.location_entered.connect(ambience_player.play_location_ambience)
   overlay.closed.connect(action_manager.clear_open_page)

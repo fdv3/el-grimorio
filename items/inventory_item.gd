@@ -6,3 +6,4 @@ extends Item
 @export var combines_with: InventoryItem
 @export var combination_result: InventoryItem
 @export var combination_text_key: String = ""
+@export var combination_sound: AudioStream
