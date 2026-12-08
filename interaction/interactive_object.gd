@@ -37,6 +37,9 @@ signal object_left_clicked(object: InteractiveObject)
 @export var talk_to_text_key: String = ""
 ## Shown when the player uses Go to on this object and it does not lead anywhere. Empty: Go to ignores the object.
 @export var go_to_text_key: String = ""
+## Shown when the item that inventory_item combines with is used on this object, which takes and combines it in one step.
+## Empty: the combination text of the item.
+@export var combine_text_key: String = ""
 
 var _sound_player: AudioStreamPlayer = null
 
@@ -114,16 +117,24 @@ func pick_up() -> InventoryItem:
 
 ## Returns why [param item] has no effect on this object, or an empty string if it has one.
 ## Separate from receive_item() so the essence (in case of a spell) can be checked before the effect is applied.
-func get_item_rejection(_item: Item) -> String:
+func get_item_rejection(item: Item) -> String:
+  if inventory_item != null and inventory_item.combines_with == item:
+    return ""
   return tr("Nothing happens.")
 
 ## Applies the effect of [param item]. Only called when get_item_rejection() returned an empty string.
+## By default, [param item] combines with the inventory_item: the object is taken and becomes its combination_result.
 func receive_item(_item: Item) -> String:
-  return ""
+  pick_up()
+  if combine_text_key.is_empty():
+    return tr(inventory_item.combination_text_key)
+  return tr(combine_text_key)
 
 ## Item the player gets after receive_item(), or null.
 func release_item() -> InventoryItem:
-  return null
+  if inventory_item == null or is_active:
+    return null
+  return inventory_item.combination_result
 
 ## True if Go to does something with this object: it leads somewhere or explains why it does not.
 func responds_to_go_to() -> bool:

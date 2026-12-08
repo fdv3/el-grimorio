@@ -873,6 +873,9 @@ msgstr "Le susurras a la antorcha. Sigue oscura y en silencio."
 msgid "You strike a match and set the torch's rags alight."
 msgstr "Rascas una cerilla y prendes los trapos de la antorcha."
 
+msgid "You pull the torch from its holder and set its rags alight with a match."
+msgstr "Sacas la antorcha del soporte y prendes los trapos con una cerilla."
+
 
 # =========
 # LIT TORCH

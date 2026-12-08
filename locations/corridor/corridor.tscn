@@ -433,6 +433,7 @@ inventory_item = ExtResource("5_eul4j")
 pull_takes = true
 use_text_key = "You would have to take it from its holder first."
 take_text_key = "You take the torch from its holder. It is cold, but it could still burn."
+combine_text_key = "You pull the torch from its holder and set its rags alight with a match."
 
 [node name="CollisionPolygon2D" parent="ViewCorridor/InteractiveObjects/Torch" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(1, -41, -4, -43, -8, -43, -11, -38, -5, -8, -6, -6, -5, 0, -3, 2, 4, 44, 9, 43, 11, 40, 3, -21, 4, -38)
