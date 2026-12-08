@@ -7,9 +7,9 @@ extends Node2D
 @onready var action_bar: ActionBar = %ActionBar
 @onready var player_character: PlayerCharacter = $PlayerCharacter
 @onready var overlay: Overlay = %Overlay
+@onready var ambience_player: AmbiencePlayer = $AmbiencePlayer
 
 func _ready() -> void:
-  navigation_manager.initialize(current_location.default_view)
   action_bar.set_player_character(player_character)
   action_manager.set_player_character(player_character)
   # Connect systems
@@ -28,9 +28,12 @@ func _ready() -> void:
   action_manager.grimoire_closed.connect(action_bar.hide_grimoire)
   action_manager.location_requested.connect(navigation_manager.change_location)
   navigation_manager.view_entered.connect(action_manager.enter_view)
+  navigation_manager.location_entered.connect(ambience_player.play_location_ambience)
   overlay.closed.connect(action_manager.clear_open_page)
   player_character.humanity_changed.connect(_on_humanity_changed)
   _on_humanity_changed()
+  # After connecting systems, so the first location's ambience starts.
+  navigation_manager.initialize(current_location.default_view)
 
 func _on_go_back_requested() -> void:
   action_manager.show_result(navigation_manager.go_back())

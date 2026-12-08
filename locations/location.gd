@@ -9,6 +9,8 @@ const _GUIDE_COLOR := Color(1, 0, 0, 0.3)
 
 ## View shown when entering this location if no other view is requested.
 @export var default_view: View
+## Sound that loops while the player is in this location. Empty: silence.
+@export var ambience: AudioStream
 
 func _ready() -> void:
   if Engine.is_editor_hint():

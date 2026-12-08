@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://0o4k35ql05mn"]
 
 [ext_resource type="Script" uid="uid://f4scqmpwykk2" path="res://locations/location.gd" id="1_167m1"]
+[ext_resource type="AudioStream" uid="uid://c2uvcymo1aovw" path="res://locations/east_cave/cave_ambience.ogg" id="2_3u65c"]
 [ext_resource type="Script" uid="uid://cl31mt00bj10l" path="res://locations/view.gd" id="2_5x2xg"]
 [ext_resource type="Texture2D" uid="uid://cq4tibplvs56w" path="res://locations/east_cave/view_east_cave.png" id="3_5x2xg"]
 [ext_resource type="Texture2D" uid="uid://byc8e5jucj7v8" path="res://locations/east_cave/waves.png" id="4_1ba11"]
@@ -1148,6 +1149,7 @@ animations = [{
 [node name="EastCave" type="Node2D" unique_id=1120270192 node_paths=PackedStringArray("default_view")]
 script = ExtResource("1_167m1")
 default_view = NodePath("ViewEastCave")
+ambience = ExtResource("2_3u65c")
 
 [node name="ViewEastCave" type="Node2D" parent="." unique_id=196944907]
 visible = false
