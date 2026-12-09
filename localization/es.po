@@ -964,6 +964,9 @@ msgstr "Llamas en voz alta. Una corriente fría se lleva tu voz."
 msgid "darkness"
 msgstr "oscuridad"
 
+msgid "magical darkness"
+msgstr "oscuridad mágica"
+
 
 # ========
 # DARKNESS
@@ -998,6 +1001,9 @@ msgstr "Preguntas quién hay ahí. La oscuridad responde con silencio. Un silenc
 
 msgid "You will not walk blindly into that darkness."
 msgstr "No vas a meterte a ciegas en esa oscuridad."
+
+msgid "The light dies at your fingertips, swallowed by the black. This darkness is not natural."
+msgstr "La luz muere en la punta de tus dedos, engullida por la negrura. Esta oscuridad no es natural."
 
 
 # ==========================

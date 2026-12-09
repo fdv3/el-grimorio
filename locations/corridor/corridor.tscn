@@ -23,6 +23,10 @@
 [ext_resource type="Texture2D" uid="uid://bbw0bx2efmw4c" path="res://locations/corridor/eyes/eyes_vertical_cyan.png" id="20_unbma"]
 [ext_resource type="Texture2D" uid="uid://odws32bu6fk7" path="res://locations/corridor/eyes/eyes_violet_cat.png" id="21_rbdx8"]
 [ext_resource type="Texture2D" uid="uid://do1vfsxnxc8i0" path="res://locations/corridor/eyes/eyes_yellow_slit.png" id="22_ammfd"]
+[ext_resource type="Script" uid="uid://1f7wvoyvyxf3" path="res://locations/corridor/darkness.gd" id="24_dqedx"]
+[ext_resource type="Resource" uid="uid://lvlcgpj7b4sf" path="res://items/objects/lit_torch.tres" id="25_0n8mg"]
+[ext_resource type="Script" uid="uid://d25xcfmob34q" path="res://items/inventory_item.gd" id="25_a8s5t"]
+[ext_resource type="Resource" uid="uid://cqwejid1pg4gk" path="res://items/objects/matchbox.tres" id="27_mmy40"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ji1og"]
 atlas = ExtResource("13_apwq5")
@@ -529,6 +533,8 @@ one_shot = true
 
 [node name="Darkness" parent="ViewDarkness/InteractiveObjects" unique_id=993152042 instance=ExtResource("4_126qg")]
 position = Vector2(320, 135)
+script = ExtResource("24_dqedx")
+light_sources = Array[ExtResource("25_a8s5t")]([ExtResource("25_0n8mg"), ExtResource("27_mmy40")])
 object_name = "darkness"
 examine_text_key = "A darkness so thick it seems solid. The light from the corridor stops dead at the threshold."
 use_text_key = "There is nothing to use. Only darkness."
