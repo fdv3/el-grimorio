@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dp3l7ak2o0ae8"]
+
+[ext_resource type="Script" uid="uid://f4scqmpwykk2" path="res://locations/location.gd" id="1_siwh0"]
+[ext_resource type="Script" uid="uid://cl31mt00bj10l" path="res://locations/view.gd" id="2_0t3q1"]
+[ext_resource type="Texture2D" uid="uid://20c44bsphw1q" path="res://locations/beach/view_beach.png" id="3_kncgu"]
+
+[node name="Beach" type="Node2D" unique_id=1093489762 node_paths=PackedStringArray("default_view")]
+script = ExtResource("1_siwh0")
+default_view = NodePath("ViewBeach")
+
+[node name="ViewBeach" type="Node2D" parent="." unique_id=96800633]
+visible = false
+script = ExtResource("2_0t3q1")
+
+[node name="Background" type="Node2D" parent="ViewBeach" unique_id=1747691905]
+
+[node name="Image" type="Sprite2D" parent="ViewBeach/Background" unique_id=939190330]
+position = Vector2(-160, -114)
+texture = ExtResource("3_kncgu")
+centered = false
+
+[node name="InteractiveObjects" type="Node2D" parent="ViewBeach" unique_id=205141547]

@@ -1202,6 +1202,8 @@ centered = false
 [node name="GapInTheBars" parent="ViewEastCave/InteractiveObjects" unique_id=454267573 instance=ExtResource("4_hqgsv")]
 position = Vector2(323, 152)
 object_name = "gap in the bars"
+is_navigable = true
+destination_location = "Beach"
 examine_text_key = "The bars have been bent apart. It unsettles you to think who, or what, might have got out... or in."
 use_text_key = "Beyond it lies a beach under a storm. You could go through, if you dare."
 take_text_key = "You cannot take a hole with you."
