@@ -1186,3 +1186,40 @@ msgstr "Metes la mano en el agua. Por un momento, algo parece tirar de ella."
 
 msgid "You speak to the sea. The waves answer with a roar."
 msgstr "Le hablas al mar. Las olas responden con un rugido."
+
+
+# ==================
+# CABIN - VIEW CABIN
+# ==================
+
+msgid "metal bucket"
+msgstr "cubo de metal"
+
+
+# ======
+# BUCKET
+# ======
+
+msgid "An old metal bucket, rusty but sound. It does not leak."
+msgstr "Un viejo cubo de metal, oxidado pero entero. No gotea."
+
+msgid "It has no lid. It is as open as a bucket can be."
+msgstr "No tiene tapa. Está todo lo abierto que puede estar un cubo."
+
+msgid "It has no lid to close."
+msgstr "No tiene tapa que cerrar."
+
+msgid "You tap it. It rings hollow."
+msgstr "Le das un golpecito. Suena a hueco."
+
+msgid "You tug at the handle. It holds firm."
+msgstr "Tiras del asa. Aguanta firme."
+
+msgid "You say something into the bucket. Your echo sounds tinny."
+msgstr "Dices algo dentro del cubo. Tu eco suena a lata."
+
+msgid "You take the bucket. It might come in handy."
+msgstr "Coges el cubo. Puede que te sea útil."
+
+msgid "It scrapes along the floor. Better to carry it."
+msgstr "Rasca contra el suelo. Mejor llevarlo."

@@ -5,6 +5,9 @@
 [ext_resource type="Script" uid="uid://cl31mt00bj10l" path="res://locations/view.gd" id="3_wf47q"]
 [ext_resource type="Texture2D" uid="uid://bcl7xpb4imxeh" path="res://locations/cabin/view_cabin.png" id="4_gl2lb"]
 [ext_resource type="Texture2D" uid="uid://drxb2yd8gv04l" path="res://locations/cabin/ember_glow.png" id="5_sytiq"]
+[ext_resource type="PackedScene" uid="uid://c70q51l1xs0rq" path="res://interaction/interactive_object.tscn" id="6_gl2lb"]
+[ext_resource type="Texture2D" uid="uid://dlf6ab20k1plk" path="res://locations/cabin/metal_bucket.png" id="7_501dl"]
+[ext_resource type="Resource" uid="uid://y8ya36i2ctrm" path="res://items/objects/metal_bucket.tres" id="7_osb4j"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_wf47q"]
 atlas = ExtResource("5_sytiq")
@@ -261,3 +264,18 @@ autoplay = "default"
 centered = false
 
 [node name="InteractiveObjects" type="Node2D" parent="ViewCabin" unique_id=83289337]
+
+[node name="Bucket" parent="ViewCabin/InteractiveObjects" unique_id=653375417 instance=ExtResource("6_gl2lb")]
+position = Vector2(589, 235)
+inventory_item = ExtResource("7_osb4j")
+pull_takes = true
+take_text_key = "You take the bucket. It might come in handy."
+push_text_key = "It scrapes along the floor. Better to carry it."
+
+[node name="CollisionPolygon2D" parent="ViewCabin/InteractiveObjects/Bucket" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(0, 19, 13, 16, 21, -12, 8, -18, -6, -18, -20, -14, -14, 17)
+
+[node name="Image" type="Sprite2D" parent="ViewCabin/InteractiveObjects/Bucket" unique_id=545623589]
+texture = ExtResource("7_501dl")
+
+[editable path="ViewCabin/InteractiveObjects/Bucket"]

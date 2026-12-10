@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="InventoryItem" format=3 uid="uid://y8ya36i2ctrm"]
+
+[ext_resource type="Texture2D" uid="uid://cq4hbplcttuwn" path="res://items/objects/metal_bucket.png" id="1_h61r5"]
+[ext_resource type="Script" uid="uid://d25xcfmob34q" path="res://items/inventory_item.gd" id="2_0gosl"]
+
+[resource]
+script = ExtResource("2_0gosl")
+id = "metal_bucket"
+item_name = "metal bucket"
+icon = ExtResource("1_h61r5")
+description = "An old metal bucket, rusty but sound. It does not leak."
+open_text_key = "It has no lid. It is as open as a bucket can be."
+close_text_key = "It has no lid to close."
+give_text_key = "There is nobody here to give it to."
+push_text_key = "You tap it. It rings hollow."
+pull_text_key = "You tug at the handle. It holds firm."
+talk_to_text_key = "You say something into the bucket. Your echo sounds tinny."
+metadata/_custom_type_script = "uid://d25xcfmob34q"
