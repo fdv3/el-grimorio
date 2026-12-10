@@ -8,6 +8,10 @@
 [ext_resource type="PackedScene" uid="uid://c70q51l1xs0rq" path="res://interaction/interactive_object.tscn" id="6_gl2lb"]
 [ext_resource type="Texture2D" uid="uid://dlf6ab20k1plk" path="res://locations/cabin/metal_bucket.png" id="7_501dl"]
 [ext_resource type="Resource" uid="uid://y8ya36i2ctrm" path="res://items/objects/metal_bucket.tres" id="7_osb4j"]
+[ext_resource type="Script" uid="uid://blho3yny2nyv5" path="res://locations/cabin/embers.gd" id="9_pg0bo"]
+[ext_resource type="Resource" uid="uid://c2o4q8v64a1f6" path="res://items/objects/torch.tres" id="10_qbdg8"]
+[ext_resource type="Resource" uid="uid://lvlcgpj7b4sf" path="res://items/objects/lit_torch.tres" id="11_suo0c"]
+[ext_resource type="AudioStream" uid="uid://b501aueme3tfc" path="res://locations/cabin/torch_embers.wav" id="12_qbdg8"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_wf47q"]
 atlas = ExtResource("5_sytiq")
@@ -280,6 +284,10 @@ texture = ExtResource("7_501dl")
 
 [node name="Embers" parent="ViewCabin/InteractiveObjects" unique_id=1927451527 instance=ExtResource("6_gl2lb")]
 position = Vector2(512, 141)
+script = ExtResource("9_pg0bo")
+unlit_torch = ExtResource("10_qbdg8")
+lit_torch = ExtResource("11_suo0c")
+light_sound = ExtResource("12_qbdg8")
 object_name = "embers"
 examine_text_key = "A heap of glowing embers. Something lies among them, untouched by the heat."
 use_text_key = "You hold your hands to the embers. The warmth is welcome after the storm."

@@ -1273,3 +1273,6 @@ msgstr "Queman demasiado para tocarlas."
 
 msgid "The embers crackle softly, as if they were whispering."
 msgstr "Las brasas crepitan bajito, como si susurraran."
+
+msgid "You manage to light the torch with the embers."
+msgstr "Consigues encender la antorcha con las brasas."
