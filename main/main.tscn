@@ -16,6 +16,7 @@
 [ext_resource type="Script" uid="uid://cfkp8fj3bxi74" path="res://ui/fade_in/fade_in.gd" id="7_5xyti"]
 [ext_resource type="PackedScene" uid="uid://0o4k35ql05mn" path="res://locations/east_cave/east_cave.tscn" id="10_n3o0a"]
 [ext_resource type="PackedScene" uid="uid://dp3l7ak2o0ae8" path="res://locations/beach/beach.tscn" id="11_piupu"]
+[ext_resource type="PackedScene" uid="uid://ctwabxfkqfsiy" path="res://locations/cabin/cabin.tscn" id="12_q0sk7"]
 [ext_resource type="Script" uid="uid://c3o2vp8fgats8" path="res://ui/pause_menu/pause_menu.gd" id="14_73k8k"]
 [ext_resource type="Script" uid="uid://ta1w4d0fjhr3" path="res://locations/ambience_player.gd" id="17_s758e"]
 [ext_resource type="Script" uid="uid://cvcxod6pjluma" path="res://effects/sound_player.gd" id="18_4hmqs"]
@@ -101,6 +102,8 @@ center_on_screen = true
 [node name="EastCave" parent="Locations" unique_id=1120270192 instance=ExtResource("10_n3o0a")]
 
 [node name="Beach" parent="Locations" unique_id=1093489762 instance=ExtResource("11_piupu")]
+
+[node name="Cabin" parent="Locations" unique_id=1964951345 instance=ExtResource("12_q0sk7")]
 
 [node name="PlayerCharacter" type="Node" parent="." unique_id=2098959476]
 script = ExtResource("4_ow5a4")

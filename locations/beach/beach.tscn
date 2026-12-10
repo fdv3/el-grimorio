@@ -1215,6 +1215,8 @@ polygon = PackedVector2Array(-288, 83, 160, 23, 276, -1, 414, -33, 407, -39, 162
 [node name="CabinDoor" parent="ViewBeach/InteractiveObjects" unique_id=1433767911 instance=ExtResource("7_2wws5")]
 position = Vector2(521, 89)
 object_name = "cabin door"
+is_navigable = true
+destination_location = "Cabin"
 examine_text_key = "The cabin door stands open. Inside it is dark, but you can make out a faint red glow."
 use_text_key = "If you want to go in, just walk through."
 take_text_key = "It is part of the cabin. You are not taking it with you."
