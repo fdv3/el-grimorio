@@ -224,6 +224,9 @@ func _use_selected_item_on(object: InteractiveObject) -> String:
   var released: InventoryItem = object.release_item()
   if released != null:
     _player_character.inventory.add_item(released)
+  var replacement: InventoryItem = object.get_replacement_after_use(item)
+  if replacement != null:
+    _player_character.inventory.replace_item(item.id, replacement)
   if spell != null and spell.essence_cost > 0:
     result += " " + tr("You have spent {cost} essence.").format({"cost": spell.essence_cost})
   return result

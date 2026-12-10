@@ -137,6 +137,11 @@ func release_item() -> InventoryItem:
     return null
   return inventory_item.combination_result
 
+## Returns the item that replaces [param item] after being used on this object.
+## Null: [param item] stays as it is.
+func get_replacement_after_use(_item: Item) -> InventoryItem:
+  return null
+
 ## True if Go to does something with this object: it leads somewhere or explains why it does not.
 func responds_to_go_to() -> bool:
   return is_navigable or not go_to_text_key.is_empty()

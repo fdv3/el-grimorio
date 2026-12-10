@@ -1187,6 +1187,9 @@ msgstr "Metes la mano en el agua. Por un momento, algo parece tirar de ella."
 msgid "You speak to the sea. The waves answer with a roar."
 msgstr "Le hablas al mar. Las olas responden con un rugido."
 
+msgid "You fill the bucket with freezing seawater."
+msgstr "Llenas el cubo de agua de mar helada."
+
 
 # ==================
 # CABIN - VIEW CABIN
@@ -1223,3 +1226,15 @@ msgstr "Coges el cubo. Puede que te sea útil."
 
 msgid "It scrapes along the floor. Better to carry it."
 msgstr "Rasca contra el suelo. Mejor llevarlo."
+
+msgid "bucket of water"
+msgstr "cubo de agua"
+
+msgid "The metal bucket, full of freezing seawater. It is heavy."
+msgstr "El cubo de metal, lleno de agua de mar helada. Pesa bastante."
+
+msgid "The water sloshes and nearly spills over the brim."
+msgstr "El agua se agita y casi se derrama por el borde."
+
+msgid "You speak into the water. Your reflection trembles."
+msgstr "Le hablas al agua. Tu reflejo tiembla."

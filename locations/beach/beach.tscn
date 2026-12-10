@@ -10,6 +10,10 @@
 [ext_resource type="PackedScene" uid="uid://c70q51l1xs0rq" path="res://interaction/interactive_object.tscn" id="7_2wws5"]
 [ext_resource type="Script" uid="uid://bs3qr6nmuqna6" path="res://locations/shore_waves.gd" id="8_83fbi"]
 [ext_resource type="AudioStream" uid="uid://pfida3q8qjvb" path="res://locations/beach/beach_wave.wav" id="9_ftaxm"]
+[ext_resource type="Script" uid="uid://byqjpqffgo358" path="res://locations/beach/shore.gd" id="11_sob66"]
+[ext_resource type="Resource" uid="uid://y8ya36i2ctrm" path="res://items/objects/metal_bucket.tres" id="12_qefry"]
+[ext_resource type="Resource" uid="uid://bbke45c7x3vja" path="res://items/objects/metal_bucket_full.tres" id="13_6mmia"]
+[ext_resource type="AudioStream" uid="uid://bnenix3bp3ieg" path="res://locations/beach/bucket_fill.wav" id="14_qefry"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ejpdd"]
 atlas = ExtResource("4_ntmo4")
@@ -1198,6 +1202,10 @@ volume_db = -11.0
 
 [node name="Shore" parent="ViewBeach/InteractiveObjects" unique_id=653375417 instance=ExtResource("7_2wws5")]
 position = Vector2(130, 185)
+script = ExtResource("11_sob66")
+empty_bucket = ExtResource("12_qefry")
+full_bucket = ExtResource("13_6mmia")
+fill_sound = ExtResource("14_qefry")
 object_name = "shore"
 examine_text_key = "Black, freezing water rushes up the sand and draws back. The storm does not let it rest."
 use_text_key = "You cup some water in your hands, but it runs through your fingers."
