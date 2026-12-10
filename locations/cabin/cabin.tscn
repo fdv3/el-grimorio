@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ctwabxfkqfsiy"]
 
 [ext_resource type="Script" uid="uid://f4scqmpwykk2" path="res://locations/location.gd" id="1_ewkje"]
-[ext_resource type="AudioStream" uid="uid://bncpj7ftp6q3w" path="res://locations/beach/beach_ambience.ogg" id="2_sytiq"]
+[ext_resource type="AudioStream" uid="uid://ewqxd5clklcb" path="res://locations/cabin/cabin_ambience.ogg" id="2_501dl"]
 [ext_resource type="Script" uid="uid://cl31mt00bj10l" path="res://locations/view.gd" id="3_wf47q"]
 [ext_resource type="Texture2D" uid="uid://bcl7xpb4imxeh" path="res://locations/cabin/view_cabin.png" id="4_gl2lb"]
 [ext_resource type="Texture2D" uid="uid://drxb2yd8gv04l" path="res://locations/cabin/ember_glow.png" id="5_sytiq"]
@@ -244,7 +244,7 @@ animations = [{
 [node name="Cabin" type="Node2D" unique_id=1964951345 node_paths=PackedStringArray("default_view")]
 script = ExtResource("1_ewkje")
 default_view = NodePath("ViewCabin")
-ambience = ExtResource("2_sytiq")
+ambience = ExtResource("2_501dl")
 
 [node name="ViewCabin" type="Node2D" parent="." unique_id=410778315]
 visible = false
