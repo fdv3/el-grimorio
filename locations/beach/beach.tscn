@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://rdh3s3k6dare" path="res://locations/beach/shore.png" id="4_0t3q1"]
 [ext_resource type="Texture2D" uid="uid://cl0jh5j7n41pq" path="res://locations/beach/sky.png" id="4_kncgu"]
 [ext_resource type="Texture2D" uid="uid://dwp78g7m8ijod" path="res://locations/beach/smoke.png" id="4_ntmo4"]
+[ext_resource type="PackedScene" uid="uid://c70q51l1xs0rq" path="res://interaction/interactive_object.tscn" id="7_2wws5"]
 [ext_resource type="Script" uid="uid://bs3qr6nmuqna6" path="res://locations/shore_waves.gd" id="8_83fbi"]
 [ext_resource type="AudioStream" uid="uid://pfida3q8qjvb" path="res://locations/beach/beach_wave.wav" id="9_ftaxm"]
 
@@ -1194,3 +1195,56 @@ stream = ExtResource("9_ftaxm")
 volume_db = -11.0
 
 [node name="InteractiveObjects" type="Node2D" parent="ViewBeach" unique_id=205141547]
+
+[node name="Shore" parent="ViewBeach/InteractiveObjects" unique_id=653375417 instance=ExtResource("7_2wws5")]
+position = Vector2(130, 185)
+object_name = "shore"
+examine_text_key = "Black, freezing water rushes up the sand and draws back. The storm does not let it rest."
+use_text_key = "You cup some water in your hands, but it runs through your fingers."
+take_text_key = "You cannot carry water in your bare hands."
+open_text_key = "There is nothing to open, only water and sand."
+close_text_key = "You cannot close the sea."
+give_text_key = "The sea gives nothing back. Better not give it anything."
+push_text_key = "You push the water back. It comes again, colder."
+pull_text_key = "You put your hand in the water. For a moment, something seems to pull back."
+talk_to_text_key = "You speak to the sea. The waves answer with a roar."
+
+[node name="CollisionPolygon2D" parent="ViewBeach/InteractiveObjects/Shore" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(-288, 83, 160, 23, 276, -1, 414, -33, 407, -39, 162, -73, 155, -51, 248, -39, -288, 37)
+
+[node name="CabinDoor" parent="ViewBeach/InteractiveObjects" unique_id=1433767911 instance=ExtResource("7_2wws5")]
+position = Vector2(521, 89)
+object_name = "cabin door"
+examine_text_key = "The cabin door stands open. Inside it is dark, but you can make out a faint red glow."
+use_text_key = "If you want to go in, just walk through."
+take_text_key = "It is part of the cabin. You are not taking it with you."
+open_text_key = "It is already open."
+close_text_key = "Better leave it open. You may want to get out in a hurry."
+give_text_key = "There is nobody at the door. Or nobody who shows themselves."
+push_text_key = "It is already open as far as it goes."
+pull_text_key = "You would only close it. Better not."
+talk_to_text_key = "Better not say anything in this wind."
+
+[node name="CollisionPolygon2D" parent="ViewBeach/InteractiveObjects/CabinDoor" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(-8, 12, 7, 12, 7, -11, -8, -11)
+
+[node name="Tentacles" parent="ViewBeach/InteractiveObjects" unique_id=388903083 instance=ExtResource("7_2wws5")]
+position = Vector2(658, 218)
+object_name = "stone with creepy tentacles"
+essence = 4
+examine_text_key = "A stone with tentacles growing out of it. Something alive is in them, and it does not seem to be of this world."
+use_text_key = "You would rather not lay a finger on those tentacles."
+take_text_key = "Both the stone and the tentacles are much bigger than they look. Something is buried under the beach."
+open_text_key = "There is nothing to open. Only stone and cold, wet flesh."
+close_text_key = "The tentacles are not going to close around you. You hope."
+give_text_key = "You have nothing they could want. Or nothing you would give them."
+push_text_key = "You push the stone. It does not move, but something stirs under the sand."
+pull_text_key = "Pull the tentacles out? Whatever is at the other end might pull back."
+talk_to_text_key = "You whisper a greeting. The tentacles do not answer, but you feel watched."
+
+[node name="CollisionPolygon2D" parent="ViewBeach/InteractiveObjects/Tentacles" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(-170, 51, 141, 51, 141, -56, 123, -56, 106, -41, 100, -61, 88, -73, 73, -80, 60, -79, 47, -68, 47, -59, 51, -54, 56, -58, 57, -63, 62, -66, 70, -67, 85, -51, 83, -35, 77, -25, 76, -32, 68, -41, 59, -41, 52, -32, 51, -26, 57, -23, 47, -14, 37, -30, 43, -39, 43, -49, 31, -60, 22, -60, 18, -56, 20, -51, 25, -54, 31, -45, 28, -38, 21, -45, 12, -45, -8, -30, -13, -29, -2, -54, -2, -71, -18, -87, -32, -87, -36, -82, -34, -77, -25, -78, -19, -70, -19, -59, -33, -35, -33, -24, -45, -15, -45, -24, -40, -39, -41, -50, -48, -63, -63, -73, -77, -73, -90, -64, -90, -53, -86, -50, -77, -61, -70, -61, -64, -56, -59, -49, -59, -41, -69, -24, -69, -8, -75, -3, -82, -14, -95, -22, -107, -22, -115, -16, -119, -21, -120, -29, -114, -33, -109, -31, -106, -33, -109, -39, -120, -39, -129, -30, -131, -16, -122, -4, -121, 0, -117, 2, -118, 8, -128, 24, -129, 19, -125, 14, -125, 6, -132, -2, -142, -2, -147, 4, -147, 11, -143, 11, -138, 5, -135, 7, -135, 13, -141, 22, -144, 27)
+
+[editable path="ViewBeach/InteractiveObjects/Shore"]
+[editable path="ViewBeach/InteractiveObjects/CabinDoor"]
+[editable path="ViewBeach/InteractiveObjects/Tentacles"]

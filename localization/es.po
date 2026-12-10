@@ -1079,3 +1079,110 @@ msgstr "Lo que los dobló era mucho más fuerte que tú."
 
 msgid "You shout into the storm. The wind tears the words from your mouth."
 msgstr "Gritas hacia la tormenta. El viento te arranca las palabras de la boca."
+
+
+# ==================
+# BEACH - VIEW BEACH
+# ==================
+
+msgid "stone with creepy tentacles"
+msgstr "piedra con tentáculos espeluznantes"
+
+msgid "shore"
+msgstr "orilla"
+
+msgid "cabin door"
+msgstr "puerta de la cabaña"
+
+
+# ===========================
+# STONE WITH CREEPY TENTACLES
+# ===========================
+
+msgid "A stone with tentacles growing out of it. Something alive is in them, and it does not seem to be of this world."
+msgstr "Una piedra de la que brotan tentáculos. Hay algo vivo en ellos, y no parece de este mundo."
+
+msgid "You would rather not lay a finger on those tentacles."
+msgstr "Prefieres no ponerles un dedo encima a esos tentáculos."
+
+msgid "Both the stone and the tentacles are much bigger than they look. Something is buried under the beach."
+msgstr "La piedra y los tentáculos son mucho más grandes de lo que parecen. Hay algo enterrado bajo la playa."
+
+msgid "There is nothing to open. Only stone and cold, wet flesh."
+msgstr "No hay nada que abrir. Solo piedra y carne fría y húmeda."
+
+msgid "The tentacles are not going to close around you. You hope."
+msgstr "Los tentáculos no van a cerrarse a tu alrededor. Eso esperas."
+
+msgid "You have nothing they could want. Or nothing you would give them."
+msgstr "No tienes nada que puedan querer. O nada que quieras darles."
+
+msgid "You push the stone. It does not move, but something stirs under the sand."
+msgstr "Empujas la piedra. No se mueve, pero algo se agita bajo la arena."
+
+msgid "Pull the tentacles out? Whatever is at the other end might pull back."
+msgstr "¿Arrancar los tentáculos? Lo que haya al otro lado podría tirar también."
+
+msgid "You whisper a greeting. The tentacles do not answer, but you feel watched."
+msgstr "Murmuras un saludo. Los tentáculos no responden, pero te sientes observado."
+
+
+# ==========
+# CABIN DOOR
+# ==========
+
+msgid "The cabin door stands open. Inside it is dark, but you can make out a faint red glow."
+msgstr "La puerta de la cabaña está abierta. Dentro está oscuro, pero distingues un débil resplandor rojizo."
+
+msgid "If you want to go in, just walk through."
+msgstr "Si quieres entrar, basta con cruzarla."
+
+msgid "It is part of the cabin. You are not taking it with you."
+msgstr "Es parte de la cabaña. No vas a llevártela."
+
+msgid "It is already open."
+msgstr "Ya está abierta."
+
+msgid "Better leave it open. You may want to get out in a hurry."
+msgstr "Mejor dejarla abierta. Puede que quieras salir con prisa."
+
+msgid "There is nobody at the door. Or nobody who shows themselves."
+msgstr "No hay nadie en la puerta. O nadie que se deje ver."
+
+msgid "You would only close it. Better not."
+msgstr "Solo conseguirías cerrarla. Mejor no."
+
+msgid "Better not say anything in this wind."
+msgstr "Mejor no decir nada con este viento."
+
+
+# =====
+# SHORE
+# =====
+
+msgid "Black, freezing water rushes up the sand and draws back. The storm does not let it rest."
+msgstr "El agua, negra y helada, sube por la arena y se retira. La tormenta no la deja descansar."
+
+msgid "You cup some water in your hands, but it runs through your fingers."
+msgstr "Coges agua con las manos, pero se te escurre entre los dedos."
+
+msgid "You cannot carry water in your bare hands."
+msgstr "No puedes llevarte el agua con las manos."
+
+msgid "There is nothing to open, only water and sand."
+msgstr "No hay nada que abrir, solo agua y arena."
+
+msgid "You cannot close the sea."
+msgstr "No puedes cerrar el mar."
+
+msgid "The sea gives nothing back. Better not give it anything."
+msgstr "El mar no devuelve nada. Mejor no darle nada."
+
+msgid "You push the water back. It comes again, colder."
+msgstr "Empujas el agua. Vuelve, más fría."
+
+msgid "You put your hand in the water. For a moment, something seems to pull back."
+msgstr "Metes la mano en el agua. Por un momento, algo parece tirar de ella."
+
+msgid "You speak to the sea. The waves answer with a roar."
+msgstr "Le hablas al mar. Las olas responden con un rugido."
