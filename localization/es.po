@@ -1198,6 +1198,9 @@ msgstr "Llenas el cubo de agua de mar helada."
 msgid "metal bucket"
 msgstr "cubo de metal"
 
+msgid "embers"
+msgstr "brasas"
+
 
 # ======
 # BUCKET
@@ -1238,3 +1241,35 @@ msgstr "El agua se agita y casi se derrama por el borde."
 
 msgid "You speak into the water. Your reflection trembles."
 msgstr "Le hablas al agua. Tu reflejo tiembla."
+
+
+# ======
+# EMBERS
+# ======
+
+msgid "A heap of glowing embers. Something lies among them, untouched by the heat."
+msgstr "Un montón de brasas incandescentes. Entre ellas hay algo que el calor no toca."
+
+msgid "You hold your hands to the embers. The warmth is welcome after the storm."
+msgstr "Acercas las manos a las brasas. Se agradece el calor después de la tormenta."
+
+msgid "You would burn your hands."
+msgstr "Te quemarías las manos."
+
+msgid "There is nothing to open in a fire."
+msgstr "No hay nada que abrir en un fuego."
+
+msgid "You cannot close a fire."
+msgstr "Un fuego no se puede cerrar."
+
+msgid "The fire keeps whatever it is given. Better not."
+msgstr "El fuego se queda con todo lo que le das. Mejor no."
+
+msgid "You lean in to push them, but the heat drives you back."
+msgstr "Te inclinas para empujarlas, pero el calor te hace retroceder."
+
+msgid "They are far too hot to touch."
+msgstr "Queman demasiado para tocarlas."
+
+msgid "The embers crackle softly, as if they were whispering."
+msgstr "Las brasas crepitan bajito, como si susurraran."

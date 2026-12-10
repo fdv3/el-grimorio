@@ -278,4 +278,21 @@ polygon = PackedVector2Array(0, 19, 13, 16, 21, -12, 8, -18, -6, -18, -20, -14, 
 [node name="Image" type="Sprite2D" parent="ViewCabin/InteractiveObjects/Bucket" unique_id=545623589]
 texture = ExtResource("7_501dl")
 
+[node name="Embers" parent="ViewCabin/InteractiveObjects" unique_id=1927451527 instance=ExtResource("6_gl2lb")]
+position = Vector2(512, 141)
+object_name = "embers"
+examine_text_key = "A heap of glowing embers. Something lies among them, untouched by the heat."
+use_text_key = "You hold your hands to the embers. The warmth is welcome after the storm."
+take_text_key = "You would burn your hands."
+open_text_key = "There is nothing to open in a fire."
+close_text_key = "You cannot close a fire."
+give_text_key = "The fire keeps whatever it is given. Better not."
+push_text_key = "You lean in to push them, but the heat drives you back."
+pull_text_key = "They are far too hot to touch."
+talk_to_text_key = "The embers crackle softly, as if they were whispering."
+
+[node name="CollisionPolygon2D" parent="ViewCabin/InteractiveObjects/Embers" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(-64, 19, 65, 19, 64, 9, 56, 0, 38, -12, 16, -15, -21, -15, -36, -11, -49, -7, -64, 8)
+
 [editable path="ViewCabin/InteractiveObjects/Bucket"]
+[editable path="ViewCabin/InteractiveObjects/Embers"]
