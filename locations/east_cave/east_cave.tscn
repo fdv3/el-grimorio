@@ -9,7 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://dsrf5rly2skab" path="res://locations/east_cave/sky.png" id="4_ru6e0"]
 [ext_resource type="Resource" uid="uid://cqwejid1pg4gk" path="res://items/objects/matchbox.tres" id="5_xhhny"]
 [ext_resource type="Texture2D" uid="uid://bodtuinegw2l6" path="res://locations/east_cave/matchbox.png" id="6_xhhny"]
-[ext_resource type="Script" uid="uid://bs3qr6nmuqna6" path="res://locations/east_cave/shore_waves.gd" id="7_r10j6"]
+[ext_resource type="Script" uid="uid://bs3qr6nmuqna6" path="res://locations/shore_waves.gd" id="7_r10j6"]
 [ext_resource type="AudioStream" uid="uid://cgoa23mpqgh6t" path="res://locations/east_cave/cave_wave.wav" id="8_oqlbt"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_lbh7v"]
