@@ -1330,6 +1330,9 @@ msgstr "Le hablas al pergamino. Por un momento, las brasas a su alrededor brilla
 msgid "The scroll stirs, but the embers hold it fast."
 msgstr "El pergamino se agita, pero las brasas lo retienen."
 
+msgid "Better throw it over the embers. The water could ruin the scroll."
+msgstr "Mejor échala sobre las brasas. El agua podría estropear el pergamino."
+
 
 # ======
 # SCROLL

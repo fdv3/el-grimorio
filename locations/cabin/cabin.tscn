@@ -933,6 +933,7 @@ push_text_key = "Pushing it deeper into the embers would not help."
 pull_text_key = "It is firmly stuck among the embers, and they burn."
 talk_to_text_key = "You speak to the scroll. For a moment, the embers around it glow brighter."
 item_rejections = Dictionary[String, String]({
+"metal_bucket_full": "Better throw it over the embers. The water could ruin the scroll.",
 "telekinesis": "The scroll stirs, but the embers hold it fast."
 })
 
