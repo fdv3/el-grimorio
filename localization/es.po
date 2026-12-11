@@ -1329,3 +1329,14 @@ msgstr "Le hablas al pergamino. Por un momento, las brasas a su alrededor brilla
 
 msgid "The scroll stirs, but the embers hold it fast."
 msgstr "El pergamino se agita, pero las brasas lo retienen."
+
+
+# ======
+# SCROLL
+# ======
+
+msgid "An old scroll tied with a red ribbon. The fire has not even singed it."
+msgstr "Un viejo pergamino atado con una cinta roja. El fuego ni siquiera lo ha chamuscado."
+
+msgid "You whisper to the scroll. For a moment, you feel it is listening."
+msgstr "Le susurras al pergamino. Por un momento, sientes que te escucha."
