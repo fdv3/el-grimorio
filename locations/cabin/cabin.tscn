@@ -947,6 +947,7 @@ visible = false
 position = Vector2(510, 128)
 is_active = false
 inventory_item = ExtResource("18_p1be4")
+pull_takes = true
 take_text_key = "You pick the scroll out of the wet ashes. It is dry, and cold to the touch."
 open_text_key = "You would rather take it out of the ashes first."
 
