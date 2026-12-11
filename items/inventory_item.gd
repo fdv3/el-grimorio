@@ -7,3 +7,5 @@ extends Item
 @export var combination_result: InventoryItem
 @export var combination_text_key: String = ""
 @export var combination_sound: AudioStream
+## Custom answers for items used with this item that have no effect on it (item id → text key).
+@export var item_rejections: Dictionary[String, String] = {}

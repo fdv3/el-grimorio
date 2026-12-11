@@ -5,6 +5,10 @@
 
 [resource]
 script = ExtResource("1_e0lqd")
+item_rejections = Dictionary[String, String]({
+"matchbox": "It is already lit.",
+"metal_bucket_full": "Better not. The water would put it out and could leave it useless."
+})
 id = "lit_torch"
 item_name = "lit torch"
 icon = ExtResource("1_bvx4v")

@@ -298,6 +298,9 @@ give_text_key = "The fire keeps whatever it is given. Better not."
 push_text_key = "You lean in to push them, but the heat drives you back."
 pull_text_key = "They are far too hot to touch."
 talk_to_text_key = "The embers crackle softly, as if they were whispering."
+item_rejections = Dictionary[String, String]({
+"lit_torch": "It is already lit."
+})
 
 [node name="CollisionPolygon2D" parent="ViewCabin/InteractiveObjects/Embers" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-64, 19, 65, 19, 64, 9, 56, 0, 38, -12, 16, -15, -21, -15, -36, -11, -49, -7, -64, 8)

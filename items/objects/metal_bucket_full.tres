@@ -5,6 +5,11 @@
 
 [resource]
 script = ExtResource("1_rdmn2")
+item_rejections = Dictionary[String, String]({
+"lit_torch": "Better not. The water would put it out and could leave it useless.",
+"matchbox": "Better not. The water could leave the matches useless.",
+"unlit_torch": "Better not. The water could leave it useless."
+})
 id = "metal_bucket_full"
 item_name = "bucket of water"
 icon = ExtResource("1_n6sfa")
@@ -15,4 +20,5 @@ give_text_key = "There is nobody here to give it to."
 push_text_key = "The water sloshes and nearly spills over the brim."
 pull_text_key = "You tug at the handle. It holds firm."
 talk_to_text_key = "You speak into the water. Your reflection trembles."
+no_effect_text_key = "Better not."
 metadata/_custom_type_script = "uid://d25xcfmob34q"

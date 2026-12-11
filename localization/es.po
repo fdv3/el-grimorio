@@ -896,6 +896,9 @@ msgstr "Mejor no tirar. Solo conseguirías esparcir trapos ardiendo."
 msgid "You whisper to the torch. The flames crackle back."
 msgstr "Le susurras a la antorcha. Las llamas te responden con un chasquido."
 
+msgid "It is already lit."
+msgstr "Ya está encendida."
+
 
 # ===============
 # SINISTER FIGURE
@@ -1051,6 +1054,9 @@ msgstr "Coges la caja. Quien la perdió aquí nunca volvió a buscarla."
 msgid "You would have to pick the box up first."
 msgstr "Tendrías que coger la caja primero."
 
+msgid "Better not. The water could leave the matches useless."
+msgstr "Mejor no, podría dejar las cerillas inservibles."
+
 
 # ===============
 # GAP IN THE BARS
@@ -1192,6 +1198,12 @@ msgstr "Le hablas al mar. Las olas responden con un rugido."
 
 msgid "You fill the bucket with freezing seawater."
 msgstr "Llenas el cubo de agua de mar helada."
+
+msgid "Better not. The water could leave it useless."
+msgstr "Mejor no, podría dejarla inservible."
+
+msgid "Better not. The water would put it out and could leave it useless."
+msgstr "Mejor no, la apagaría y podría dejarla inservible."
 
 
 # ==================

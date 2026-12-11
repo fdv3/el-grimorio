@@ -12,6 +12,9 @@ combines_with = ExtResource("2_vy41p")
 combination_result = ExtResource("1_242yq")
 combination_text_key = "You strike a match and set the torch's rags alight."
 combination_sound = ExtResource("2_lh1cn")
+item_rejections = Dictionary[String, String]({
+"metal_bucket_full": "Better not. The water could leave it useless."
+})
 id = "unlit_torch"
 item_name = "unlit torch"
 icon = ExtResource("1_5rbye")

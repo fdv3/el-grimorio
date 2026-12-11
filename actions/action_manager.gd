@@ -199,11 +199,13 @@ func execute_action_on_item(item: Item) -> void:
 ## combines with, [param item_y] is replaced in the inventory by its combination_result.
 func _combine_items(item_x: Item, item_y: Item) -> String:
   var target := item_y as InventoryItem
-  if target == null or target.combines_with != item_x:
-    return item_x.get_no_effect_text()
-  _player_character.inventory.replace_item(target.id, target.combination_result)
-  sound_requested.emit(target.combination_sound)
-  return tr(target.combination_text_key)
+  if target != null and target.combines_with == item_x:
+    _player_character.inventory.replace_item(target.id, target.combination_result)
+    sound_requested.emit(target.combination_sound)
+    return tr(target.combination_text_key)
+  if target != null and target.item_rejections.has(item_x.id):
+    return tr(target.item_rejections[item_x.id])
+  return item_x.get_no_effect_text()
 
 func _use_selected_item_on(object: InteractiveObject) -> String:
   # The selection can change while the effect plays, so keep the item used.

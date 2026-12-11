@@ -1216,6 +1216,11 @@ give_text_key = "The sea gives nothing back. Better not give it anything."
 push_text_key = "You push the water back. It comes again, colder."
 pull_text_key = "You put your hand in the water. For a moment, something seems to pull back."
 talk_to_text_key = "You speak to the sea. The waves answer with a roar."
+item_rejections = Dictionary[String, String]({
+"lit_torch": "Better not. The water would put it out and could leave it useless.",
+"matchbox": "Better not. The water could leave the matches useless.",
+"unlit_torch": "Better not. The water could leave it useless."
+})
 
 [node name="CollisionPolygon2D" parent="ViewBeach/InteractiveObjects/Shore" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-288, 83, 160, 23, 276, -1, 414, -33, 407, -39, 162, -73, 155, -51, 248, -39, -288, 37)

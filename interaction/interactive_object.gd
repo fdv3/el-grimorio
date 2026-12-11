@@ -40,6 +40,8 @@ signal object_left_clicked(object: InteractiveObject)
 ## Shown when the item that inventory_item combines with is used on this object, which takes and combines it in one step.
 ## Empty: the combination text of the item.
 @export var combine_text_key: String = ""
+## Custom answers for items used on this object that have no effect on it (item id → text key).
+@export var item_rejections: Dictionary[String, String] = {}
 
 var _sound_player: AudioStreamPlayer = null
 
@@ -120,6 +122,10 @@ func pick_up() -> InventoryItem:
 func get_item_rejection(item: Item) -> String:
   if inventory_item != null and inventory_item.combines_with == item:
     return ""
+  if item_rejections.has(item.id):
+    return tr(item_rejections[item.id])
+  if inventory_item != null and inventory_item.item_rejections.has(item.id):
+    return tr(inventory_item.item_rejections[item.id])
   return item.get_no_effect_text()
 
 ## Applies the effect of [param item]. Only called when get_item_rejection() returned an empty string.

@@ -5,6 +5,9 @@
 
 [resource]
 script = ExtResource("1_hskj7")
+item_rejections = Dictionary[String, String]({
+"metal_bucket_full": "Better not. The water could leave the matches useless."
+})
 id = "matchbox"
 item_name = "box of matches"
 icon = ExtResource("1_g4xv8")
