@@ -1216,6 +1216,9 @@ msgstr "cubo de metal"
 msgid "embers"
 msgstr "brasas"
 
+msgid "scroll"
+msgstr "pergamino"
+
 
 # ======
 # BUCKET
@@ -1291,3 +1294,35 @@ msgstr "Las brasas crepitan bajito, como si susurraran."
 
 msgid "You manage to light the torch with the embers."
 msgstr "Consigues encender la antorcha con las brasas."
+
+
+# ======================
+# SCROLL (IN THE EMBERS)
+# ======================
+
+msgid "A rolled-up scroll, half buried in the embers. The fire does not even blacken it."
+msgstr "Un pergamino enrollado, medio enterrado entre las brasas. El fuego ni siquiera lo ennegrece."
+
+msgid "You cannot even reach it. The embers are too hot."
+msgstr "Ni siquiera llegas a tocarlo. Las brasas queman demasiado."
+
+msgid "You reach for it, but the heat drives your hand back."
+msgstr "Alargas la mano, pero el calor te obliga a retirarla."
+
+msgid "Open it there, among the embers? You would have to take it out first."
+msgstr "¿Abrirlo ahí, entre las brasas? Primero tendrías que sacarlo."
+
+msgid "It is already rolled up tight."
+msgstr "Ya está bien enrollado."
+
+msgid "Pushing it deeper into the embers would not help."
+msgstr "Hundirlo más entre las brasas no serviría de nada."
+
+msgid "It is firmly stuck among the embers, and they burn."
+msgstr "Está bien atrapado entre las brasas, y queman."
+
+msgid "You speak to the scroll. For a moment, the embers around it glow brighter."
+msgstr "Le hablas al pergamino. Por un momento, las brasas a su alrededor brillan más."
+
+msgid "The scroll stirs, but the embers hold it fast."
+msgstr "El pergamino se agita, pero las brasas lo retienen."
