@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bio4bkeesei7f" path="res://items/objects/scroll.png" id="1_crg24"]
 [ext_resource type="Script" uid="uid://d25xcfmob34q" path="res://items/inventory_item.gd" id="1_v8a2l"]
+[ext_resource type="PackedScene" uid="uid://c6hk6fe0k6kuf" path="res://items/objects/scroll_page.tscn" id="2_507fq"]
 
 [resource]
 script = ExtResource("1_v8a2l")
@@ -9,6 +10,7 @@ id = "scroll"
 item_name = "scroll"
 icon = ExtResource("1_crg24")
 description = "An old scroll tied with a red ribbon. The fire has not even singed it."
+page_scene = ExtResource("2_507fq")
 close_text_key = "It is already rolled up tight."
 give_text_key = "There is nobody here to give it to."
 push_text_key = "You smooth it out a little. It curls up again at once."

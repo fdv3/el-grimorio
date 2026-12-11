@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://c6hk6fe0k6kuf"]
+
+[ext_resource type="Texture2D" uid="uid://d1ynqm4as72fi" path="res://items/objects/scroll_paper.png" id="1_kn3if"]
+[ext_resource type="FontFile" uid="uid://7sn6qx04w0fv" path="res://assets/fonts/grimorio_5x8_primigenio_ojos_sangrante.ttf" id="2_j1ig7"]
+
+[node name="ScrollPage" type="TextureRect" unique_id=544646121]
+mouse_filter = 0
+texture = ExtResource("1_kn3if")
+
+[node name="Text" type="Label" parent="." unique_id=124480507]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 8.0
+offset_right = -16.0
+offset_bottom = -8.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.11372549, 0.08627451, 0.14117648, 1)
+theme_override_fonts/font = ExtResource("2_j1ig7")
+text = "Magic it breaks, and frees us from the spell
+
+All of the essence: it is cast and spent (4)
+
+Half of it: copied, and kept as well (2)"
+horizontal_alignment = 1
+vertical_alignment = 1

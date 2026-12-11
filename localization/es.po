@@ -1354,3 +1354,21 @@ msgstr "Sacas el pergamino de la ceniza mojada. Está seco y frío al tacto."
 
 msgid "You would rather take it out of the ashes first."
 msgstr "Prefieres sacarlo de la ceniza primero."
+
+
+# =====================
+# SCROLL (DISPEL MAGIC)
+# =====================
+
+msgid ""
+"Magic it breaks, and frees us from the spell\n"
+"\n"
+"All of the essence: it is cast and spent (4)\n"
+"\n"
+"Half of it: copied, and kept as well (2)"
+msgstr ""
+"La magia disipa y del hechizo nos libra\n"
+"\n"
+"Toda la esencia, lo usa y lo gasta (4)\n"
+"\n"
+"La mitad, lo escribe y lo guarda (2)"
