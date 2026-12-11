@@ -1,11 +1,13 @@
-[gd_resource type="Resource" script_class="InventoryItem" format=3 uid="uid://crjygweigjn0d"]
+[gd_resource type="Resource" script_class="SpellScroll" format=3 uid="uid://crjygweigjn0d"]
 
 [ext_resource type="Texture2D" uid="uid://bio4bkeesei7f" path="res://items/objects/scroll.png" id="1_crg24"]
-[ext_resource type="Script" uid="uid://d25xcfmob34q" path="res://items/inventory_item.gd" id="1_v8a2l"]
 [ext_resource type="PackedScene" uid="uid://c6hk6fe0k6kuf" path="res://items/objects/scroll_page.tscn" id="2_507fq"]
+[ext_resource type="Script" uid="uid://b1xb7v68vjvle" path="res://items/spell_scroll.gd" id="3_krav3"]
+[ext_resource type="Resource" uid="uid://bd0bmnbsksvw2" path="res://items/spells/dispel_magic.tres" id="4_vq55p"]
 
 [resource]
-script = ExtResource("1_v8a2l")
+script = ExtResource("3_krav3")
+spell = ExtResource("4_vq55p")
 id = "scroll"
 item_name = "scroll"
 icon = ExtResource("1_crg24")
