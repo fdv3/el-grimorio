@@ -18,6 +18,7 @@
 [ext_resource type="Texture2D" uid="uid://cojcbj61mex4p" path="res://locations/cabin/extinguished_smoke.png" id="14_quwdc"]
 [ext_resource type="AudioStream" uid="uid://cu5sbfrm6244y" path="res://locations/cabin/extinguish_hiss.wav" id="15_p1be4"]
 [ext_resource type="Texture2D" uid="uid://dupg8rj4hfdcf" path="res://locations/cabin/steam.png" id="16_quwdc"]
+[ext_resource type="Resource" uid="uid://crjygweigjn0d" path="res://items/objects/scroll.tres" id="18_p1be4"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_mmtrc"]
 atlas = ExtResource("14_quwdc")
@@ -707,10 +708,6 @@ animations = [{
 "speed": 8.0
 }]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_bsdxe"]
-atlas = ExtResource("16_quwdc")
-region = Rect2(0, 0, 157, 83)
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_htcbk"]
 atlas = ExtResource("16_quwdc")
 region = Rect2(157, 0, 157, 83)
@@ -782,9 +779,6 @@ region = Rect2(2669, 0, 157, 83)
 [sub_resource type="SpriteFrames" id="SpriteFrames_efaw3"]
 animations = [{
 "frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_bsdxe")
-}, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_htcbk")
 }, {
@@ -867,6 +861,7 @@ texture = ExtResource("13_b6gqi")
 centered = false
 
 [node name="Smoke" type="AnimatedSprite2D" parent="ViewCabin/Background/ExtinguishedEmbers" unique_id=2078562211]
+visible = false
 position = Vector2(-37, -74)
 sprite_frames = SubResource("SpriteFrames_s2e1h")
 autoplay = "default"
@@ -887,7 +882,7 @@ polygon = PackedVector2Array(0, 19, 13, 16, 21, -12, 8, -18, -6, -18, -20, -14, 
 [node name="Image" type="Sprite2D" parent="ViewCabin/InteractiveObjects/Bucket" unique_id=545623589]
 texture = ExtResource("7_501dl")
 
-[node name="Embers" parent="ViewCabin/InteractiveObjects" unique_id=1927451527 node_paths=PackedStringArray("extinguished_embers", "steam") instance=ExtResource("6_gl2lb")]
+[node name="Embers" parent="ViewCabin/InteractiveObjects" unique_id=1927451527 node_paths=PackedStringArray("extinguished_embers", "steam", "trapped_scroll", "released_scroll", "extinguished_smoke") instance=ExtResource("6_gl2lb")]
 position = Vector2(512, 141)
 script = ExtResource("9_pg0bo")
 unlit_torch = ExtResource("10_qbdg8")
@@ -898,6 +893,10 @@ empty_bucket = ExtResource("7_osb4j")
 extinguish_sound = ExtResource("15_p1be4")
 extinguished_embers = NodePath("../../Background/ExtinguishedEmbers")
 steam = NodePath("../../Steam")
+trapped_scroll = NodePath("../Scroll")
+released_scroll = NodePath("../ReleasedScroll")
+extinguished_smoke = NodePath("../../Background/ExtinguishedEmbers/Smoke")
+smoke_delay = 0.5
 object_name = "embers"
 examine_text_key = "A heap of glowing embers. Something lies among them, untouched by the heat."
 use_text_key = "You hold your hands to the embers. The warmth is welcome after the storm."
@@ -943,6 +942,20 @@ polygon = PackedVector2Array(7, 4, 10, 4, 10, 1, 4, -2, -4, -4, -8, -4, -10, -2,
 [node name="Image" type="Sprite2D" parent="ViewCabin/InteractiveObjects/Scroll" unique_id=1956734511]
 texture = ExtResource("13_suo0c")
 
+[node name="ReleasedScroll" parent="ViewCabin/InteractiveObjects" unique_id=1619094300 instance=ExtResource("6_gl2lb")]
+visible = false
+position = Vector2(510, 128)
+is_active = false
+inventory_item = ExtResource("18_p1be4")
+take_text_key = "You pick the scroll out of the wet ashes. It is dry, and cold to the touch."
+open_text_key = "You would rather take it out of the ashes first."
+
+[node name="CollisionPolygon2D" parent="ViewCabin/InteractiveObjects/ReleasedScroll" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(7, 4, 10, 4, 10, 1, 4, -2, -4, -4, -8, -4, -10, -2, -10, 1, 1, 3)
+
+[node name="Image" type="Sprite2D" parent="ViewCabin/InteractiveObjects/ReleasedScroll" unique_id=1138256049]
+texture = ExtResource("13_suo0c")
+
 [node name="Steam" type="AnimatedSprite2D" parent="ViewCabin" unique_id=1134303492]
 visible = false
 position = Vector2(438, 62)
@@ -952,3 +965,4 @@ centered = false
 [editable path="ViewCabin/InteractiveObjects/Bucket"]
 [editable path="ViewCabin/InteractiveObjects/Embers"]
 [editable path="ViewCabin/InteractiveObjects/Scroll"]
+[editable path="ViewCabin/InteractiveObjects/ReleasedScroll"]

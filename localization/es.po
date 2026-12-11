@@ -1340,3 +1340,14 @@ msgstr "Un viejo pergamino atado con una cinta roja. El fuego ni siquiera lo ha 
 
 msgid "You whisper to the scroll. For a moment, you feel it is listening."
 msgstr "Le susurras al pergamino. Por un momento, sientes que te escucha."
+
+
+# =====================
+# SCROLL (IN THE ASHES)
+# =====================
+
+msgid "You pick the scroll out of the wet ashes. It is dry, and cold to the touch."
+msgstr "Sacas el pergamino de la ceniza mojada. Está seco y frío al tacto."
+
+msgid "You would rather take it out of the ashes first."
+msgstr "Prefieres sacarlo de la ceniza primero."

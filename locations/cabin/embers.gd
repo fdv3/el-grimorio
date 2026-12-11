@@ -10,6 +10,11 @@ extends InteractiveObject
 @export var extinguish_sound: AudioStream
 @export var extinguished_embers: Node2D
 @export var steam: AnimatedSprite2D
+@export var trapped_scroll: InteractiveObject
+@export var released_scroll: InteractiveObject
+@export var extinguished_smoke: AnimatedSprite2D
+## Seconds after the water hits before the smoke shows.
+@export var smoke_delay: float = 0.5
 
 func _ready() -> void:
   super()
@@ -41,3 +46,9 @@ func _extinguish() -> void:
   play_sound(extinguish_sound)
   steam.show()
   steam.play()
+  trapped_scroll.is_active = false
+  trapped_scroll.hide()
+  released_scroll.is_active = true
+  released_scroll.show()
+  await get_tree().create_timer(smoke_delay, false).timeout
+  extinguished_smoke.show()
