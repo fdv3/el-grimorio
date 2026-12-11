@@ -230,6 +230,12 @@ msgstr "Absorber esencia"
 msgid "It draws out the essence that dwells in things. Something from you goes with it."
 msgstr "Extrae la esencia que habita en las cosas. Algo de ti se va con ella."
 
+msgid "Dispel Magic"
+msgstr "Disipar magia"
+
+msgid "It undoes the magic that affects a place or a thing."
+msgstr "Deshace la magia que afecta a un lugar o a una cosa."
+
 msgid "A cold current flows into you."
 msgstr "Una corriente fría fluye hacia ti."
 
