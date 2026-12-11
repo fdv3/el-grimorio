@@ -200,7 +200,7 @@ func execute_action_on_item(item: Item) -> void:
 func _combine_items(item_x: Item, item_y: Item) -> String:
   var target := item_y as InventoryItem
   if target == null or target.combines_with != item_x:
-    return tr("Nothing happens.")
+    return item_x.get_no_effect_text()
   _player_character.inventory.replace_item(target.id, target.combination_result)
   sound_requested.emit(target.combination_sound)
   return tr(target.combination_text_key)

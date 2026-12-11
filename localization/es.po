@@ -145,6 +145,9 @@ msgstr "Pierdes {amount} de humanidad."
 msgid "You recover {amount} humanity."
 msgstr "Recuperas {amount} de humanidad."
 
+msgid "Better not."
+msgstr "Mejor no."
+
 
 # ==
 # UI

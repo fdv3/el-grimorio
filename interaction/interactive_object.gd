@@ -120,7 +120,7 @@ func pick_up() -> InventoryItem:
 func get_item_rejection(item: Item) -> String:
   if inventory_item != null and inventory_item.combines_with == item:
     return ""
-  return tr("Nothing happens.")
+  return item.get_no_effect_text()
 
 ## Applies the effect of [param item]. Only called when get_item_rejection() returned an empty string.
 ## By default, [param item] combines with the inventory_item: the object is taken and becomes its combination_result.

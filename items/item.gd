@@ -23,6 +23,8 @@ extends Resource
 @export var push_text_key: String = ""
 @export var pull_text_key: String = ""
 @export var talk_to_text_key: String = ""
+## Shown when this item is used on something it has no effect on. Empty: "Nothing happens."
+@export var no_effect_text_key: String = ""
 
 ## Answer to [param action_id] on this item in the action bar. Examine uses the description instead.
 func get_response(action_id: String, default_text: String) -> String:
@@ -55,3 +57,6 @@ func use_alone(_player: PlayerCharacter) -> String:
 ## Numbers shown in the slot's tooltip. Empty: no tooltip.
 func get_stats_text() -> String:
   return ""
+
+func get_no_effect_text() -> String:
+  return tr("Nothing happens.") if no_effect_text_key.is_empty() else tr(no_effect_text_key)
