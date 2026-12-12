@@ -157,7 +157,10 @@ func execute_action_on_item(item: Item) -> void:
   if _selected_item != null:
     if item == _selected_item:
       return
-    show_result(_combine_items(_selected_item, item))
+    if _selected_item is SpellScroll and item is Grimoire:
+      show_result(_copy_scroll(_selected_item as SpellScroll, item as Grimoire))
+    else:
+      show_result(_combine_items(_selected_item, item))
     return
   match _selected_action:
     GameConstants.ACTION_USE, GameConstants.ACTION_OPEN when item is Grimoire:
@@ -208,6 +211,24 @@ func _combine_items(item_x: Item, item_y: Item) -> String:
   if target != null and target.item_rejections.has(item_x.id):
     return tr(target.item_rejections[item_x.id])
   return item_x.get_no_effect_text()
+
+## Copies the spell of [param scroll] into [param grimoire] for half its essence cost, rounded up.
+## Here and not in the grimoire because it charges the player. The scroll is spent.
+func _copy_scroll(scroll: SpellScroll, grimoire: Grimoire) -> String:
+  var cost: int = ceili(scroll.spell.essence_cost / 2.0)
+  if not _player_character.spend_essence(cost):
+    return tr("You do not have enough essence.")
+  grimoire.add_spell(scroll.spell)
+  _player_character.inventory.remove_item(scroll.id)
+  # Shows the new spell if the grimoire is open.
+  if grimoire == _open_grimoire:
+    grimoire_opened.emit(grimoire.spells)
+  var parts: PackedStringArray = [
+    tr("You copy the spell into the book."),
+    tr("You have spent {cost} essence.").format({"cost": cost}),
+    tr("The scroll crumbles to dust."),
+  ]
+  return " ".join(parts)
 
 func _use_selected_item_on(object: InteractiveObject) -> String:
   # The selection can change while the effect plays, so keep the item used.

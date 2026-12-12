@@ -151,6 +151,9 @@ msgstr "Mejor no."
 msgid "The scroll crumbles to dust."
 msgstr "El pergamino se deshace en polvo."
 
+msgid "You copy the spell into the book."
+msgstr "Copias el hechizo en el libro."
+
 
 # ==
 # UI

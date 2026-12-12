@@ -7,6 +7,7 @@
 [ext_resource type="Resource" uid="uid://dlvv8fxmg3x48" path="res://items/spells/absorb_essence.tres" id="5_htm7g"]
 
 [resource]
+resource_local_to_scene = true
 script = ExtResource("2_je72h")
 spells = Array[ExtResource("3_htm7g")]([ExtResource("4_vk6ln"), ExtResource("5_htm7g")])
 id = "book"
