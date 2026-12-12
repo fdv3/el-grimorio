@@ -4,8 +4,11 @@
 [ext_resource type="Script" uid="uid://cl31mt00bj10l" path="res://locations/view.gd" id="2_f470n"]
 [ext_resource type="Texture2D" uid="uid://dqgfmwckq63mn" path="res://locations/house_corridor/view_house_corridor.png" id="3_f470n"]
 [ext_resource type="PackedScene" uid="uid://c70q51l1xs0rq" path="res://interaction/interactive_object.tscn" id="4_1xec3"]
+[ext_resource type="PackedScene" uid="uid://okoyuq0dggqm" path="res://interaction/door.tscn" id="5_ajm5o"]
 [ext_resource type="Script" uid="uid://1f7wvoyvyxf3" path="res://locations/house_corridor/darkness.gd" id="5_jbw58"]
 [ext_resource type="Script" uid="uid://d25xcfmob34q" path="res://items/inventory_item.gd" id="6_ajm5o"]
+[ext_resource type="AudioStream" uid="uid://cbj7k8hieqfcd" path="res://interaction/corridor_door_creak.wav" id="6_o1nsj"]
+[ext_resource type="Texture2D" uid="uid://bixb6shkihlrn" path="res://locations/house_corridor/end_door_open.png" id="6_q6kk4"]
 [ext_resource type="Resource" uid="uid://lvlcgpj7b4sf" path="res://items/objects/lit_torch.tres" id="7_q6kk4"]
 [ext_resource type="Resource" uid="uid://cqwejid1pg4gk" path="res://items/objects/matchbox.tres" id="8_o1nsj"]
 [ext_resource type="Texture2D" uid="uid://dl8tm0nobtm11" path="res://locations/house_corridor/view_darkness.png" id="9_gstm5"]
@@ -420,10 +423,33 @@ centered = false
 
 [node name="InteractiveObjects" type="Node2D" parent="ViewHouseCorridor" unique_id=344691113]
 
+[node name="EndDoor" parent="ViewHouseCorridor/InteractiveObjects" unique_id=1362426443 node_paths=PackedStringArray("open_image") instance=ExtResource("5_ajm5o")]
+position = Vector2(321, 104)
+open_image = NodePath("Open")
+hinge_sound = ExtResource("6_o1nsj")
+object_name = "far door"
+examine_text_key = "A plain wooden door at the end of the corridor. A faint draught comes from under it."
+use_text_key = "Doors are for opening and going through."
+take_text_key = "A door is not something you carry around."
+give_text_key = "There is nobody at the door to give anything to."
+push_text_key = "It will not open any further."
+pull_text_key = "It opens inwards. Pulling will not help."
+talk_to_text_key = "You call out. The house creaks, as if something were listening."
+
+[node name="CollisionPolygon2D" parent="ViewHouseCorridor/InteractiveObjects/EndDoor" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(-40, 73, 39, 73, 39, -72, -40, -72)
+
+[node name="Open" type="Sprite2D" parent="ViewHouseCorridor/InteractiveObjects/EndDoor" unique_id=2000712950]
+visible = false
+position = Vector2(-40, -71)
+texture = ExtResource("6_q6kk4")
+centered = false
+
 [node name="Darkness" parent="ViewHouseCorridor/InteractiveObjects" unique_id=653375417 instance=ExtResource("4_1xec3")]
 position = Vector2(320, 135)
 script = ExtResource("5_jbw58")
 light_sources = Array[ExtResource("6_ajm5o")]([ExtResource("7_q6kk4"), ExtResource("8_o1nsj")])
+fade_time = 1.5
 object_name = "darkness"
 examine_text_key = "A darkness so thick it seems solid. The light from the corridor stops dead at the threshold."
 use_text_key = "There is nothing to use. Only darkness."
@@ -452,4 +478,5 @@ eye_frames = SubResource("SpriteFrames_44ivd")
 [node name="Timer" type="Timer" parent="ViewHouseCorridor/InteractiveObjects/Darkness/Eyes" unique_id=79809751]
 one_shot = true
 
+[editable path="ViewHouseCorridor/InteractiveObjects/EndDoor"]
 [editable path="ViewHouseCorridor/InteractiveObjects/Darkness"]

@@ -972,15 +972,32 @@ msgid "You call out. A cold draught carries your voice away."
 msgstr "Llamas en voz alta. Una corriente fría se lleva tu voz."
 
 
-# ==============
-# HOUSE CORRIDOR
-# ==============
+# ====================================
+# HOUSE CORRIDOR - VIEW HOUSE CORRIDOR
+# ====================================
 
 msgid "darkness"
 msgstr "oscuridad"
 
 msgid "magical darkness"
 msgstr "oscuridad mágica"
+
+msgid "far door"
+msgstr "puerta del fondo"
+
+
+# ========
+# FAR DOOR
+# ========
+
+msgid "A plain wooden door at the end of the corridor. A faint draught comes from under it."
+msgstr "Una sencilla puerta de madera al fondo del pasillo. Por debajo se cuela una leve corriente."
+
+msgid "It will not open any further."
+msgstr "No se abre más."
+
+msgid "You call out. The house creaks, as if something were listening."
+msgstr "Llamas en voz alta. La casa cruje, como si algo escuchara."
 
 
 # ========
