@@ -179,6 +179,8 @@ func execute_action_on_item(item: Item) -> void:
       page_close_requested.emit()
     GameConstants.ACTION_EXAMINE:
       show_result(tr(item.description))
+    GameConstants.ACTION_USE when item is SpellScroll and not _player_character.knows((item as SpellScroll).fact):
+      show_result(tr("You should read it first."))
     GameConstants.ACTION_USE:
       if item.needs_target:
         _selected_item = item

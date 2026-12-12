@@ -35,9 +35,11 @@ const EFFECT_DISPEL_MAGIC: String = "dispel_magic"
 ## Tag that marks the result of an action, so the message bar can color it apart from the context line.
 const MESSAGE_TAG_RESULT: String = "result"
 const FACT_BOTTLE_RESTORES_ESSENCE: String = "bottle_restores_essence"
+const FACT_DISPEL_MAGIC_SCROLL_READ: String = "dispel_magic_scroll_read"
 ## Every fact the player can find out. Character warns about any fact not listed here.
 const FACTS: Array[String] = [
-  FACT_BOTTLE_RESTORES_ESSENCE
+  FACT_BOTTLE_RESTORES_ESSENCE,
+  FACT_DISPEL_MAGIC_SCROLL_READ
 ]
 ## Group of the nodes that react to the player's corruption level. They have a corruption_level property, set when the player's humanity changes.
 const GROUP_CORRUPTION: String = "corruption"

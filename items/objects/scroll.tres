@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_krav3")
 spell = ExtResource("4_vq55p")
+fact = "dispel_magic_scroll_read"
 id = "scroll"
 item_name = "scroll"
 icon = ExtResource("1_crg24")

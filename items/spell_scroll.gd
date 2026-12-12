@@ -1,5 +1,5 @@
 class_name SpellScroll
-extends InventoryItem
-## Scroll with a spell written on it. The spell can be cast once from the scroll, which is spent.
+extends Note
+## Scroll with a spell written on it. It must be read before the spell can be cast from it; then the scroll is spent.
 
 @export var spell: Spell

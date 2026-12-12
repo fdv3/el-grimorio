@@ -1356,6 +1356,9 @@ msgstr "Un viejo pergamino atado con una cinta roja. El fuego ni siquiera lo ha 
 msgid "You whisper to the scroll. For a moment, you feel it is listening."
 msgstr "Le susurras al pergamino. Por un momento, sientes que te escucha."
 
+msgid "You should read it first."
+msgstr "Antes deberías leerlo."
+
 
 # =====================
 # SCROLL (IN THE ASHES)
