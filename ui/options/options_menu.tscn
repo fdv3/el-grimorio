@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://kdbyh11nvqhv" path="res://ui/options/options_menu.gd" id="1_gacm8"]
 [ext_resource type="PackedScene" uid="uid://ebqf5k01ihtx" path="res://ui/options/option_selector.tscn" id="1_o42co"]
+[ext_resource type="Script" uid="uid://r76g483brlvo" path="res://ui/main_menu/main_menu_button.gd" id="3_8hrnt"]
 
 [node name="OptionsMenu" type="PanelContainer" unique_id=1567847656]
 anchors_preset = -1
@@ -53,3 +54,4 @@ layout_mode = 2
 size_flags_horizontal = 4
 theme_type_variation = &"ActionButton"
 text = "Main menu"
+script = ExtResource("3_8hrnt")
