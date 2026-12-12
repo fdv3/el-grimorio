@@ -38,7 +38,10 @@ func _ready() -> void:
   _refresh()
 
 ## Accepts arrays of any Item subclass. GDScript does not accept Array[Spell] where Array[Item] is expected even if Spell inherits from Item.
+## If the list grows, it scrolls to the end, so the new item, added last, is visible.
 func set_items(items: Array) -> void:
+  if items.size() > _items.size():
+    _scroll_index = maxi(0, items.size() - _slots.size())
   _items.assign(items)
   _refresh()
 
