@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bufv12lnxqwfl"
-path="res://.godot/imported/eyes_crimson_cluster.png-2829c95f7a4cec4e595467dd7028ef8e.ctex"
+uid="uid://odws32bu6fk7"
+path="res://.godot/imported/eyes_violet_cat.png-a57939c6073585ed400aba6b42977a79.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://locations/corridor/eyes/eyes_crimson_cluster.png"
-dest_files=["res://.godot/imported/eyes_crimson_cluster.png-2829c95f7a4cec4e595467dd7028ef8e.ctex"]
+source_file="res://locations/house_corridor/eyes/eyes_violet_cat.png"
+dest_files=["res://.godot/imported/eyes_violet_cat.png-a57939c6073585ed400aba6b42977a79.ctex"]
 
 [params]
 

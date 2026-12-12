@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://hrloxwq4ijea"
-path="res://.godot/imported/eyes_single_great.png-b9ac63e8ad0986051371b2c7263f3146.ctex"
+uid="uid://dkvqmmdywygmk"
+path="res://.godot/imported/eyes_milky_blind.png-b54c759c4945fb501df5bbbc0b3a24f2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://locations/corridor/eyes/eyes_single_great.png"
-dest_files=["res://.godot/imported/eyes_single_great.png-b9ac63e8ad0986051371b2c7263f3146.ctex"]
+source_file="res://locations/house_corridor/eyes/eyes_milky_blind.png"
+dest_files=["res://.godot/imported/eyes_milky_blind.png-b54c759c4945fb501df5bbbc0b3a24f2.ctex"]
 
 [params]
 

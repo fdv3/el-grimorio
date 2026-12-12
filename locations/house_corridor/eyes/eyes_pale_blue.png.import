@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://elsmwvww17qi"
-path="res://.godot/imported/eyes_pale_blue.png-6b34a10bf53277e01264e284d82d60e6.ctex"
+path="res://.godot/imported/eyes_pale_blue.png-b908afb43ea07fa6e9a4d000168b8e48.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://locations/corridor/eyes/eyes_pale_blue.png"
-dest_files=["res://.godot/imported/eyes_pale_blue.png-6b34a10bf53277e01264e284d82d60e6.ctex"]
+source_file="res://locations/house_corridor/eyes/eyes_pale_blue.png"
+dest_files=["res://.godot/imported/eyes_pale_blue.png-b908afb43ea07fa6e9a4d000168b8e48.ctex"]
 
 [params]
 

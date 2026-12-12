@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://odws32bu6fk7"
-path="res://.godot/imported/eyes_violet_cat.png-87eded3659976c1e223498cbe8d724a2.ctex"
+uid="uid://bbw0bx2efmw4c"
+path="res://.godot/imported/eyes_vertical_cyan.png-e21a447e3809e667b71fe46919af2c3d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://locations/corridor/eyes/eyes_violet_cat.png"
-dest_files=["res://.godot/imported/eyes_violet_cat.png-87eded3659976c1e223498cbe8d724a2.ctex"]
+source_file="res://locations/house_corridor/eyes/eyes_vertical_cyan.png"
+dest_files=["res://.godot/imported/eyes_vertical_cyan.png-e21a447e3809e667b71fe46919af2c3d.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://rgdd4gh4br47"
-path="res://.godot/imported/eyes_amber_goat.png-e67288a9fc892631871249b1ddd61604.ctex"
+uid="uid://dg58in6k6g7m4"
+path="res://.godot/imported/eyes_spider_green.png-a8a0fdb038a1088db6dbb1253901fd16.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://locations/corridor/eyes/eyes_amber_goat.png"
-dest_files=["res://.godot/imported/eyes_amber_goat.png-e67288a9fc892631871249b1ddd61604.ctex"]
+source_file="res://locations/house_corridor/eyes/eyes_spider_green.png"
+dest_files=["res://.godot/imported/eyes_spider_green.png-a8a0fdb038a1088db6dbb1253901fd16.ctex"]
 
 [params]
 

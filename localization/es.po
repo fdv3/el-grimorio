@@ -972,9 +972,9 @@ msgid "You call out. A cold draught carries your voice away."
 msgstr "Llamas en voz alta. Una corriente fría se lleva tu voz."
 
 
-# ========================
-# CORRIDOR - VIEW DARKNESS
-# ========================
+# ==============
+# HOUSE CORRIDOR
+# ==============
 
 msgid "darkness"
 msgstr "oscuridad"
@@ -1019,6 +1019,9 @@ msgstr "No vas a meterte a ciegas en esa oscuridad."
 
 msgid "The light dies at your fingertips, swallowed by the black. This darkness is not natural."
 msgstr "La luz muere en la punta de tus dedos, engullida por la negrura. Esta oscuridad no es natural."
+
+msgid "The darkness fades away like smoke."
+msgstr "La oscuridad se disipa como humo."
 
 
 # ==========================
