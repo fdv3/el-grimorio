@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://f4scqmpwykk2" path="res://locations/location.gd" id="1_xxdvv"]
 [ext_resource type="Script" uid="uid://cl31mt00bj10l" path="res://locations/view.gd" id="2_f470n"]
+[ext_resource type="AudioStream" uid="uid://cvhr0fxhrw0ho" path="res://locations/house_corridor/house_ambience.ogg" id="2_o1nsj"]
 [ext_resource type="Texture2D" uid="uid://dqgfmwckq63mn" path="res://locations/house_corridor/view_house_corridor.png" id="3_f470n"]
 [ext_resource type="PackedScene" uid="uid://c70q51l1xs0rq" path="res://interaction/interactive_object.tscn" id="4_1xec3"]
 [ext_resource type="PackedScene" uid="uid://okoyuq0dggqm" path="res://interaction/door.tscn" id="5_ajm5o"]
@@ -409,6 +410,7 @@ animations = [{
 [node name="HouseCorridor" type="Node2D" unique_id=2050183119 node_paths=PackedStringArray("default_view")]
 script = ExtResource("1_xxdvv")
 default_view = NodePath("ViewHouseCorridor")
+ambience = ExtResource("2_o1nsj")
 
 [node name="ViewHouseCorridor" type="Node2D" parent="." unique_id=690352233]
 visible = false
