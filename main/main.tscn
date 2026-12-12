@@ -19,6 +19,7 @@
 [ext_resource type="PackedScene" uid="uid://ctwabxfkqfsiy" path="res://locations/cabin/cabin.tscn" id="12_q0sk7"]
 [ext_resource type="PackedScene" uid="uid://wvyt7ns0bxe6" path="res://locations/house_corridor/house_corridor.tscn" id="13_vapsy"]
 [ext_resource type="Script" uid="uid://c3o2vp8fgats8" path="res://ui/pause_menu/pause_menu.gd" id="14_73k8k"]
+[ext_resource type="PackedScene" uid="uid://b8vyuvs66qfgb" path="res://locations/hall/hall.tscn" id="14_jofbb"]
 [ext_resource type="Script" uid="uid://ta1w4d0fjhr3" path="res://locations/ambience_player.gd" id="17_s758e"]
 [ext_resource type="Script" uid="uid://cvcxod6pjluma" path="res://effects/sound_player.gd" id="18_4hmqs"]
 
@@ -107,6 +108,8 @@ center_on_screen = true
 [node name="Cabin" parent="Locations" unique_id=1964951345 instance=ExtResource("12_q0sk7")]
 
 [node name="HouseCorridor" parent="Locations" unique_id=2050183119 instance=ExtResource("13_vapsy")]
+
+[node name="Hall" parent="Locations" unique_id=621567067 instance=ExtResource("14_jofbb")]
 
 [node name="PlayerCharacter" type="Node" parent="." unique_id=2098959476]
 script = ExtResource("4_ow5a4")

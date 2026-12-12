@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://b8vyuvs66qfgb"]
+
+[ext_resource type="Script" uid="uid://f4scqmpwykk2" path="res://locations/location.gd" id="1_burkf"]
+[ext_resource type="Script" uid="uid://cl31mt00bj10l" path="res://locations/view.gd" id="2_825ok"]
+[ext_resource type="Script" uid="uid://r76g483brlvo" path="res://ui/main_menu/main_menu_button.gd" id="3_825ok"]
+
+[node name="Hall" type="Node2D" unique_id=621567067 node_paths=PackedStringArray("default_view")]
+script = ExtResource("1_burkf")
+default_view = NodePath("ViewHall")
+
+[node name="ViewHall" type="Node2D" parent="." unique_id=2054196]
+visible = false
+script = ExtResource("2_825ok")
+
+[node name="Ending" type="VBoxContainer" parent="ViewHall" unique_id=1479134750]
+offset_right = 640.0
+offset_bottom = 270.0
+mouse_filter = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="Text" type="Label" parent="ViewHall/Ending" unique_id=73902086]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9098039, 0.84705883, 0.65882355, 1)
+theme_override_font_sizes/font_size = 24
+text = "To be continued..."
+horizontal_alignment = 1
+
+[node name="MainMenuButton" type="Button" parent="ViewHall/Ending" unique_id=848655197]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_type_variation = &"ActionButton"
+theme_override_font_sizes/font_size = 24
+text = "Main menu"
+script = ExtResource("3_825ok")
