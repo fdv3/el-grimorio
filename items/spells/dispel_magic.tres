@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="Spell" format=3 uid="uid://bd0bmnbsksvw2"]
 
-[ext_resource type="PackedScene" uid="uid://do0j7pta0thhj" path="res://effects/spell_sparkles/spell_sparkles.tscn" id="1_0tpaq"]
+[ext_resource type="PackedScene" uid="uid://dfasx45cf6u01" path="res://effects/spell_dispel/spell_dispel.tscn" id="1_0tpaq"]
 [ext_resource type="Script" uid="uid://dbb1f3la5rvex" path="res://items/spell.gd" id="1_77bk1"]
 [ext_resource type="Texture2D" uid="uid://xnik32ygw0fo" path="res://items/spells/dispel_magic.png" id="2_ltspg"]
 
