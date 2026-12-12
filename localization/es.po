@@ -209,9 +209,9 @@ msgid "Main menu"
 msgstr "Menú principal"
 
 
-# =====
-# INTRO
-# =====
+# ==========
+# GAME START
+# ==========
 
 msgid "You wake up on the cold stone floor. You have a terrible headache, and your pockets have been emptied."
 msgstr "Despiertas sobre la piedra fría. Tienes un dolor de cabeza terrible y te han vaciado los bolsillos."
