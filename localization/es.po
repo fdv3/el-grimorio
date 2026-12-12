@@ -148,6 +148,9 @@ msgstr "Recuperas {amount} de humanidad."
 msgid "Better not."
 msgstr "Mejor no."
 
+msgid "The scroll crumbles to dust."
+msgstr "El pergamino se deshace en polvo."
+
 
 # ==
 # UI

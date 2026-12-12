@@ -168,7 +168,7 @@ func execute_action_on_item(item: Item) -> void:
       _open_grimoire = null
       show_result("")
       grimoire_closed.emit()
-    GameConstants.ACTION_USE, GameConstants.ACTION_OPEN when item.page_scene != null:
+    GameConstants.ACTION_USE, GameConstants.ACTION_OPEN when item.page_scene != null and (_selected_action == GameConstants.ACTION_OPEN or not item.needs_target):
       _open_page_item = item
       if item is Note:
         _player_character.learn_fact((item as Note).fact)
@@ -210,6 +210,10 @@ func _combine_items(item_x: Item, item_y: Item) -> String:
 func _use_selected_item_on(object: InteractiveObject) -> String:
   # The selection can change while the effect plays, so keep the item used.
   var item: Item = _selected_item
+  # A scroll is cast as the spell written on it, and spent if the spell takes effect.
+  var scroll := item as SpellScroll
+  if scroll != null:
+    item = scroll.spell
   var spell := item as Spell
   if spell != null and spell.effect == GameConstants.EFFECT_ABSORB_ESSENCE:
     return await _absorb_essence(object, spell)
@@ -231,6 +235,9 @@ func _use_selected_item_on(object: InteractiveObject) -> String:
     _player_character.inventory.replace_item(item.id, replacement)
   if spell != null and spell.essence_cost > 0:
     result += " " + tr("You have spent {cost} essence.").format({"cost": spell.essence_cost})
+  if scroll != null:
+    _player_character.inventory.remove_item(scroll.id)
+    result += " " + tr("The scroll crumbles to dust.")
   return result
 
 ## Takes all the essence of [param object] and charges its humanity cost.
