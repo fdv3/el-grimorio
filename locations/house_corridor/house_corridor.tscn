@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://wvyt7ns0bxe6"]
+
+[ext_resource type="Script" uid="uid://f4scqmpwykk2" path="res://locations/location.gd" id="1_xxdvv"]
+[ext_resource type="Script" uid="uid://cl31mt00bj10l" path="res://locations/view.gd" id="2_f470n"]
+[ext_resource type="Texture2D" uid="uid://dqgfmwckq63mn" path="res://locations/house_corridor/view_house_corridor.png" id="3_f470n"]
+
+[node name="HouseCorridor" type="Node2D" unique_id=2050183119 node_paths=PackedStringArray("default_view")]
+script = ExtResource("1_xxdvv")
+default_view = NodePath("ViewHouseCorridor")
+
+[node name="ViewHouseCorridor" type="Node2D" parent="." unique_id=690352233]
+visible = false
+script = ExtResource("2_f470n")
+
+[node name="Background" type="Node2D" parent="ViewHouseCorridor" unique_id=1306341662]
+
+[node name="Image" type="Sprite2D" parent="ViewHouseCorridor/Background" unique_id=348373891]
+position = Vector2(-160, -114)
+texture = ExtResource("3_f470n")
+centered = false
