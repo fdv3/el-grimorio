@@ -5,9 +5,9 @@ extends InteractiveObject
 @export var light_sources: Array[InventoryItem] = []
 
 func get_item_rejection(item: Item) -> String:
-  if item not in light_sources:
-    return super(item)
-  return ""
+  if item is InventoryItem and item in light_sources:
+    return ""
+  return super(item)
 
 func receive_item(_item: Item) -> String:
   object_name = "magical darkness"
