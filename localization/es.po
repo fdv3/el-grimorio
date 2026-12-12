@@ -182,6 +182,9 @@ msgstr "Opciones"
 msgid "Quit"
 msgstr "Salir"
 
+msgid "Made with Godot Engine · godotengine.org/license"
+msgstr "Hecho con Godot Engine · godotengine.org/license"
+
 
 # =======
 # OPTIONS
