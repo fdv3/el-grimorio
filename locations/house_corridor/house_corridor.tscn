@@ -447,7 +447,23 @@ position = Vector2(-40, -71)
 texture = ExtResource("6_q6kk4")
 centered = false
 
-[node name="Darkness" parent="ViewHouseCorridor/InteractiveObjects" unique_id=653375417 instance=ExtResource("4_1xec3")]
+[node name="CreepyPortrait" parent="ViewHouseCorridor/InteractiveObjects" unique_id=653375417 instance=ExtResource("4_1xec3")]
+position = Vector2(565, 51)
+object_name = "creepy portrait"
+examine_text_key = "Her smile is empty, and her eyes seem to follow you wherever you go."
+use_text_key = "You would rather not touch it. She might bite you."
+take_text_key = "It will not come off the wall. It is as if it were holding on."
+open_text_key = "You do not want to know what is behind it."
+close_text_key = "If only you could close those eyes."
+give_text_key = "She already has what she wants: your attention."
+push_text_key = "You straighten the frame. When you look again, it is crooked."
+pull_text_key = "You tug at the frame. The nail does not give, and her smile seems wider."
+talk_to_text_key = "You ask her who she is. In the silence, you could swear she laughs."
+
+[node name="CollisionPolygon2D" parent="ViewHouseCorridor/InteractiveObjects/CreepyPortrait" index="0" unique_id=1098636323]
+polygon = PackedVector2Array(-27, 76, 60, 54, 31, -85, -52, -47)
+
+[node name="Darkness" parent="ViewHouseCorridor/InteractiveObjects" unique_id=1796173606 instance=ExtResource("4_1xec3")]
 position = Vector2(320, 135)
 script = ExtResource("5_jbw58")
 light_sources = Array[ExtResource("6_ajm5o")]([ExtResource("7_q6kk4"), ExtResource("8_o1nsj")])
@@ -481,4 +497,5 @@ eye_frames = SubResource("SpriteFrames_44ivd")
 one_shot = true
 
 [editable path="ViewHouseCorridor/InteractiveObjects/EndDoor"]
+[editable path="ViewHouseCorridor/InteractiveObjects/CreepyPortrait"]
 [editable path="ViewHouseCorridor/InteractiveObjects/Darkness"]

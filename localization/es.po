@@ -985,6 +985,9 @@ msgstr "oscuridad mágica"
 msgid "far door"
 msgstr "puerta del fondo"
 
+msgid "creepy portrait"
+msgstr "retrato inquietante"
+
 
 # ========
 # FAR DOOR
@@ -998,6 +1001,38 @@ msgstr "No se abre más."
 
 msgid "You call out. The house creaks, as if something were listening."
 msgstr "Llamas en voz alta. La casa cruje, como si algo escuchara."
+
+
+# ===============
+# CREEPY PORTRAIT
+# ===============
+
+msgid "Her smile is empty, and her eyes seem to follow you wherever you go."
+msgstr "Su sonrisa está vacía y sus ojos parecen seguirte a todas partes."
+
+msgid "You would rather not touch it. She might bite you."
+msgstr "Prefieres no tocarlo. Ella podría morderte."
+
+msgid "It will not come off the wall. It is as if it were holding on."
+msgstr "No se despega de la pared. Es como si se aferrara a ella."
+
+msgid "You do not want to know what is behind it."
+msgstr "No quieres saber lo que hay detrás."
+
+msgid "If only you could close those eyes."
+msgstr "Ojalá pudieras cerrar esos ojos."
+
+msgid "She already has what she wants: your attention."
+msgstr "Ya tiene lo que quiere: tu atención."
+
+msgid "You straighten the frame. When you look again, it is crooked."
+msgstr "Enderezas el marco. Cuando vuelves a mirar, está torcido otra vez."
+
+msgid "You tug at the frame. The nail does not give, and her smile seems wider."
+msgstr "Tiras del marco. El clavo no cede, y su sonrisa parece más amplia."
+
+msgid "You ask her who she is. In the silence, you could swear she laughs."
+msgstr "Le preguntas quién es. En el silencio, jurarías que se ríe."
 
 
 # ========
