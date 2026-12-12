@@ -13,6 +13,9 @@
 [ext_resource type="Resource" uid="uid://lvlcgpj7b4sf" path="res://items/objects/lit_torch.tres" id="7_q6kk4"]
 [ext_resource type="Resource" uid="uid://cqwejid1pg4gk" path="res://items/objects/matchbox.tres" id="8_o1nsj"]
 [ext_resource type="Texture2D" uid="uid://dl8tm0nobtm11" path="res://locations/house_corridor/view_darkness.png" id="9_gstm5"]
+[ext_resource type="Script" uid="uid://duyg2gqr7t70k" path="res://locations/house_corridor/portrait_face.gd" id="9_pgyho"]
+[ext_resource type="Texture2D" uid="uid://03np360837q2" path="res://locations/house_corridor/portrait_faces.png" id="9_v1gyn"]
+[ext_resource type="Texture2D" uid="uid://bti8hd6mvrjkc" path="res://locations/house_corridor/portrait_eyes.png" id="10_pgyho"]
 [ext_resource type="Script" uid="uid://ctoqwfbjbpkb1" path="res://locations/house_corridor/darkness_eyes.gd" id="10_v1gyn"]
 [ext_resource type="Texture2D" uid="uid://rgdd4gh4br47" path="res://locations/house_corridor/eyes/eyes_amber_goat.png" id="11_pgyho"]
 [ext_resource type="Texture2D" uid="uid://bufv12lnxqwfl" path="res://locations/house_corridor/eyes/eyes_crimson_cluster.png" id="12_huftr"]
@@ -24,6 +27,91 @@
 [ext_resource type="Texture2D" uid="uid://bbw0bx2efmw4c" path="res://locations/house_corridor/eyes/eyes_vertical_cyan.png" id="18_6jgbq"]
 [ext_resource type="Texture2D" uid="uid://odws32bu6fk7" path="res://locations/house_corridor/eyes/eyes_violet_cat.png" id="19_rlt8e"]
 [ext_resource type="Texture2D" uid="uid://do1vfsxnxc8i0" path="res://locations/house_corridor/eyes/eyes_yellow_slit.png" id="20_l365r"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_huftr"]
+atlas = ExtResource("10_pgyho")
+region = Rect2(0, 0, 38, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3v2n4"]
+atlas = ExtResource("10_pgyho")
+region = Rect2(38, 0, 38, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x2y2m"]
+atlas = ExtResource("10_pgyho")
+region = Rect2(76, 0, 38, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n4a0h"]
+atlas = ExtResource("10_pgyho")
+region = Rect2(114, 0, 38, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m20yc"]
+atlas = ExtResource("10_pgyho")
+region = Rect2(152, 0, 38, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jq0wh"]
+atlas = ExtResource("10_pgyho")
+region = Rect2(190, 0, 38, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6jgbq"]
+atlas = ExtResource("10_pgyho")
+region = Rect2(228, 0, 38, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rlt8e"]
+atlas = ExtResource("10_pgyho")
+region = Rect2(266, 0, 38, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l365r"]
+atlas = ExtResource("10_pgyho")
+region = Rect2(304, 0, 38, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_44ivd"]
+atlas = ExtResource("10_pgyho")
+region = Rect2(342, 0, 38, 40)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6ccrt"]
+atlas = ExtResource("10_pgyho")
+region = Rect2(380, 0, 38, 40)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s2e1h"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_huftr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3v2n4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x2y2m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n4a0h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m20yc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jq0wh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6jgbq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rlt8e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l365r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_44ivd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6ccrt")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 8.0
+}]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ji1og"]
 atlas = ExtResource("11_pgyho")
@@ -462,6 +550,22 @@ talk_to_text_key = "You ask her who she is. In the silence, you could swear she 
 
 [node name="CollisionPolygon2D" parent="ViewHouseCorridor/InteractiveObjects/CreepyPortrait" index="0" unique_id=1098636323]
 polygon = PackedVector2Array(-27, 76, 60, 54, 31, -85, -52, -47)
+
+[node name="PortraitFace" type="Node2D" parent="ViewHouseCorridor/InteractiveObjects/CreepyPortrait" unique_id=1654459638]
+position = Vector2(-21, -23)
+script = ExtResource("9_pgyho")
+
+[node name="Face" type="Sprite2D" parent="ViewHouseCorridor/InteractiveObjects/CreepyPortrait/PortraitFace" unique_id=1260911626]
+texture = ExtResource("9_v1gyn")
+centered = false
+hframes = 6
+
+[node name="Eyes" type="AnimatedSprite2D" parent="ViewHouseCorridor/InteractiveObjects/CreepyPortrait/PortraitFace" unique_id=1606129559]
+sprite_frames = SubResource("SpriteFrames_s2e1h")
+centered = false
+
+[node name="Timer" type="Timer" parent="ViewHouseCorridor/InteractiveObjects/CreepyPortrait/PortraitFace" unique_id=1020814952]
+one_shot = true
 
 [node name="Darkness" parent="ViewHouseCorridor/InteractiveObjects" unique_id=1796173606 instance=ExtResource("4_1xec3")]
 position = Vector2(320, 135)
