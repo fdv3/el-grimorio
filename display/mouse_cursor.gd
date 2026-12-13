@@ -30,7 +30,10 @@ func _refresh_system_cursor() -> void:
   DisplayServer.cursor_set_shape(DisplayServer.CURSOR_ARROW)
 
 func _process(_delta: float) -> void:
-  cursor.position = get_viewport().get_mouse_position().floor()
+  var mouse_position: Vector2 = get_viewport().get_mouse_position().floor()
+  # Setting the same position still counts as a change and would redraw the screen every frame.
+  if cursor.position != mouse_position:
+    cursor.position = mouse_position
 
 ## mouse_entered only arrives when the mouse moves, so returning to the game without moving it
 ## would leave the cursor hidden.

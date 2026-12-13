@@ -22,6 +22,7 @@
 [ext_resource type="PackedScene" uid="uid://b8vyuvs66qfgb" path="res://locations/hall/hall.tscn" id="14_jofbb"]
 [ext_resource type="Script" uid="uid://ta1w4d0fjhr3" path="res://locations/ambience_player.gd" id="17_s758e"]
 [ext_resource type="Script" uid="uid://cvcxod6pjluma" path="res://effects/sound_player.gd" id="18_4hmqs"]
+[ext_resource type="Script" uid="uid://dw0ewid63rp1q" path="res://display/fixed_camera.gd" id="21_re7it"]
 
 [node name="Main" type="Node2D" unique_id=1552971160]
 script = ExtResource("1_hyk8p")
@@ -152,8 +153,8 @@ script = ExtResource("7_4dugh")
 metadata/_custom_type_script = "uid://rq006inhpet2"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=160282107]
-process_mode = 3
 position = Vector2(320, 180)
+script = ExtResource("21_re7it")
 
 [node name="AmbiencePlayer" type="AudioStreamPlayer" parent="." unique_id=1695760621]
 volume_db = -11.0
