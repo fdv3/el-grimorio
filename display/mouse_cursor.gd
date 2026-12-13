@@ -14,6 +14,7 @@ func _ready() -> void:
     Input.set_custom_mouse_cursor(blank_texture, shape)
   get_window().mouse_exited.connect(cursor.hide)
   get_window().mouse_entered.connect(cursor.show)
+  get_window().focus_entered.connect(_on_window_focus_entered)
 
 func _input(event: InputEvent) -> void:
   var motion: InputEventMouseMotion = event as InputEventMouseMotion
@@ -30,3 +31,9 @@ func _refresh_system_cursor() -> void:
 
 func _process(_delta: float) -> void:
   cursor.position = get_viewport().get_mouse_position().floor()
+
+## mouse_entered only arrives when the mouse moves, so returning to the game without moving it
+## would leave the cursor hidden.
+func _on_window_focus_entered() -> void:
+  if get_viewport().get_visible_rect().has_point(get_viewport().get_mouse_position()):
+    cursor.show()
