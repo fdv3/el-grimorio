@@ -1,10 +1,10 @@
 # El Grimorio
 
-Aventura gráfica en primera persona con elementos de rol: una historia de terror cósmico ambientada en los años veinte. Desarrollada en Godot 4.7 como Trabajo Final de Grado.
+Aventura gráfica en primera persona con elementos de rol: una historia de terror cósmico ambientada en los años veinte. Desarrollada en Godot 4.7 como Trabajo de Fin de Grado.
 
 ## El juego
 
-Un investigador de lo oculto encuentra un viejo grimorio en un desván. Poco después lo atacan y despierta encerrado en una mazmorra, sin sus pertenencias. Para escapar tendrá que explorar, resolver rompecabezas y recurrir a una magia que tiene un precio.
+Un investigador especializado en ocultismo encuentra un viejo grimorio en un desván. Poco después lo atacan y despierta encerrado en una mazmorra, sin sus pertenencias. Para escapar tendrá que explorar, resolver rompecabezas y recurrir a una magia que tiene un precio.
 
 - **Verbo + objeto**: elige una acción (Examinar, Usar, Coger, Dar, Abrir, Cerrar, Empujar, Tirar de, Hablar con) y haz clic en un objeto del escenario o del inventario.
 - **Hechizos**: se lanzan con «Usar» y gastan **esencia**. Solo se cobran si tienen efecto, para que no te quedes sin esencia por probar.
@@ -73,7 +73,7 @@ localization/  Traducciones
 
 ## Autor
 
-Fernando David Vicente Márquez. Trabajo Final de Grado del Grado en Ingeniería Informática, Universitat Oberta de Catalunya (UOC), 2026.
+Fernando David Vicente Márquez. Trabajo de Fin de Grado del Grado en Ingeniería Informática, área de Videojuegos, Universitat Oberta de Catalunya (UOC), 2026.
 
 ## Licencia
 
